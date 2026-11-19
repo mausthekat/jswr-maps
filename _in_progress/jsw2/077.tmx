@@ -77,9 +77,10 @@
   <object id="104" name="crypt_switch" gid="597" x="128" y="32" width="8" height="8">
    <properties>
     <property name="Action" propertytype="Action" value="ToggleSwitch"/>
-    <property name="Comment" value="ROM $853E: cell (col 16, row 3) type 5; each touch adds 16 to guardian 0's patrol counter-reset (and flips the cell to ConvR). Modelled as a two-state switch driving the alternate route below."/>
+    <property name="Comment" value="ROM $853E (34110): head-row cell (col 16, row 3) code 5 (ConvL); a touch rewrites it to code 8 (ConvR, no longer matched: one touch per visit), adds 16 to guardian 0's counter-reset (15 -&gt; 31) and, if it is moving left, to its current countdown. Room re-init restores both. Modelled as a one-shot switch (RearmOnRoomExit: off again when the room is set up) driving the alternate route below."/>
     <property name="Name" value="crypt_switch"/>
     <property name="OnTile" type="int" value="598"/>
+    <property name="RearmOnRoomExit" type="bool" value="true"/>
     <property name="SessionType" type="int" propertytype="SessionType" value="3"/>
     <property name="TriggerType" propertytype="TriggerType" value="CollisionWith"/>
    </properties>
