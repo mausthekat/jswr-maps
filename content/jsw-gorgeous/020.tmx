@@ -53,7 +53,7 @@
     <property name="Flags" propertytype="GuardianFlags" value="" />
    </properties>
   </object>
-  <object id="104" name="Duck Priest 3" type="Guardian" gid="14353" x="88" y="88" width="16" height="16">
+  <object id="104" name="Duck Priest 3" type="Guardian" gid="14353" x="90" y="88" width="16" height="16">
    <properties>
     <property name="Color" type="color" value="#ffff0000" />
     <property name="Flags" propertytype="GuardianFlags" value="" />
@@ -65,19 +65,19 @@
     <property name="Flags" propertytype="GuardianFlags" value="" />
    </properties>
   </object>
-  <object id="108" name="Duck Priest 5" type="Guardian" gid="14353" x="56" y="120" width="16" height="16">
+  <object id="108" name="Duck Priest 5" type="Guardian" gid="14353" x="58" y="120" width="16" height="16">
    <properties>
     <property name="Color" type="color" value="#ffd7d700" />
     <property name="Flags" propertytype="GuardianFlags" value="" />
    </properties>
   </object>
-  <object id="110" name="Duck Priest 6" type="Guardian" gid="14353" x="96" y="120" width="16" height="16">
+  <object id="110" name="Duck Priest 6" type="Guardian" gid="14353" x="100" y="120" width="16" height="16">
    <properties>
     <property name="Color" type="color" value="#ff0000ff" />
     <property name="Flags" propertytype="GuardianFlags" value="" />
    </properties>
   </object>
-  <object id="112" name="Duck Priest 7" type="Guardian" gid="14353" x="144" y="120" width="16" height="16">
+  <object id="112" name="Duck Priest 7" type="Guardian" gid="14353" x="150" y="120" width="16" height="16">
    <properties>
     <property name="Color" type="color" value="#ff00d700" />
     <property name="Flags" propertytype="GuardianFlags" value="" />
