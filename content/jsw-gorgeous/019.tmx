@@ -43,7 +43,7 @@
   <object id="1" gid="12461" x="200" y="104" width="8" height="8" />
  </objectgroup>
  <objectgroup id="3" name="Enemies">
-  <object id="100" name="Pirouetting Bunny" type="Guardian" gid="14367" x="176" y="120" width="16" height="16">
+  <object id="100" name="Pirouetting Bunny" type="Guardian" gid="14351" x="176" y="120" width="16" height="16">
    <properties>
     <property name="Color" type="color" value="#ff00d7d7" />
    </properties>

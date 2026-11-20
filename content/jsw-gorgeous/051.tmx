@@ -46,7 +46,7 @@
     <property name="Color" type="color" value="#ffd700d7" />
    </properties>
   </object>
-  <object id="102" name="Coin" type="Guardian" gid="14366" x="72" y="88" width="16" height="16">
+  <object id="102" name="Swiss Army Knife" type="Guardian" gid="14354" x="72" y="88" width="16" height="16">
    <properties>
     <property name="Color" type="color" value="#ffd7d700" />
    </properties>

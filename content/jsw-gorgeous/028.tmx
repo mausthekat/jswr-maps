@@ -62,6 +62,7 @@
   <object id="114" name="Duck Priest" type="Guardian" gid="1049" x="96" y="112" width="16" height="16">
    <properties>
     <property name="Color" type="color" value="#ffd700d7"/>
+    <property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/>
    </properties>
   </object>
  </objectgroup>
