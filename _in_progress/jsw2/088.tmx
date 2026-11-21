@@ -50,6 +50,7 @@
   </object>
   <object id="102" name="Razor Blade" type="Guardian" gid="894" x="192" y="56" width="16" height="16">
    <properties>
+    <property name="AnimMask" type="int" propertytype="AnimMask" value="1"/>
     <property name="Color" type="color" value="#ff00ff00"/>
     <property name="Flags" propertytype="GuardianFlags" value=""/>
    </properties>

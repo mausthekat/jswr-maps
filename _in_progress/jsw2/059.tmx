@@ -60,6 +60,7 @@
   </object>
   <object id="106" name="Beetle" type="Guardian" gid="14364" x="88" y="91" width="16" height="16">
    <properties>
+    <property name="AnimMask" type="int" propertytype="AnimMask" value="4"/>
     <property name="Color" type="color" value="#ffffff00"/>
     <property name="Flags" propertytype="GuardianFlags" value=""/>
    </properties>

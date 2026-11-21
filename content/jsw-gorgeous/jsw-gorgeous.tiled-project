@@ -604,6 +604,20 @@
                 "Miner"
             ],
             "valuesAsFlags": false
+        },
+        {
+            "id": 28,
+            "name": "AnimMask",
+            "storageType": "int",
+            "type": "enum",
+            "values": [
+                "Sprite's",
+                "0",
+                "1",
+                "2",
+                "3"
+            ],
+            "valuesAsFlags": false
         }
     ]
 }

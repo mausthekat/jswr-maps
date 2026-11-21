@@ -319,4 +319,7 @@
  <tile id="104">
   <image source="guardians/guardian_104.png" width="16" height="16"/>
  </tile>
+ <tile id="105">
+  <image source="guardians/guardian_105.png" width="16" height="16"/>
+ </tile>
 </tileset>

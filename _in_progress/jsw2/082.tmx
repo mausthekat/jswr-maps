@@ -48,7 +48,7 @@
     <property name="Flags" propertytype="GuardianFlags" value=""/>
    </properties>
   </object>
-  <object id="102" name="Sun Face" type="Guardian" gid="14360" x="80" y="56" width="16" height="16">
+  <object id="102" name="Sun Face" type="Guardian" gid="14442" x="80" y="56" width="16" height="16">
    <properties>
     <property name="Color" type="color" value="#ff00ffff"/>
     <property name="Flags" propertytype="GuardianFlags" value=""/>
