@@ -58,14 +58,14 @@
     <property name="Flags" propertytype="GuardianFlags" value=""/>
    </properties>
   </object>
-  <object id="106" name="Arrow" type="Arrow" gid="14408" x="38" y="48" width="16" height="16">
+  <object id="106" name="Arrow" type="Arrow" gid="14408" x="38" y="53" width="16" height="16">
    <properties>
     <property name="Color" type="color" value="#ffd7d7d7"/>
     <property name="FlightDirection" type="int" propertytype="FlightDirection" value="0"/>
     <property name="Speed" type="int" propertytype="Speed" value="7"/>
    </properties>
   </object>
-  <object id="107" name="Arrow" type="Arrow" gid="14409" x="210" y="40" width="16" height="16">
+  <object id="107" name="Arrow" type="Arrow" gid="14409" x="210" y="45" width="16" height="16">
    <properties>
     <property name="Color" type="color" value="#ffd7d7d7"/>
     <property name="FlightDirection" type="int" propertytype="FlightDirection" value="1"/>

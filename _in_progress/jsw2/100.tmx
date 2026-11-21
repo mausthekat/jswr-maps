@@ -43,13 +43,13 @@
   <object id="1" gid="12289" x="232" y="40" width="8" height="8"/>
  </objectgroup>
  <objectgroup id="3" name="Enemies">
-  <object id="100" name="Computer II" type="Guardian" gid="14389" x="212" y="24" width="16" height="16">
+  <object id="100" name="Computer II" type="Guardian" gid="14389" x="208" y="24" width="16" height="16">
    <properties>
     <property name="Color" type="color" value="#ffd7d7d7"/>
     <property name="Flags" propertytype="GuardianFlags" value=""/>
    </properties>
   </object>
-  <object id="101" name="Computer I" type="Guardian" gid="14380" x="212" y="40" width="16" height="16">
+  <object id="101" name="Computer I" type="Guardian" gid="14380" x="208" y="40" width="16" height="16">
    <properties>
     <property name="Color" type="color" value="#ffd7d7d7"/>
     <property name="Flags" propertytype="GuardianFlags" value=""/>

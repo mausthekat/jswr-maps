@@ -40,13 +40,13 @@
  </layer>
  <objectgroup id="2" name="Collectables"/>
  <objectgroup id="3" name="Enemies">
-  <object id="100" name="Tear" type="Guardian" gid="14344" x="138" y="23" width="16" height="16">
+  <object id="100" name="Tear" type="Guardian" gid="14344" x="136" y="23" width="16" height="16">
    <properties>
     <property name="Color" type="color" value="#ffffff00"/>
     <property name="Flags" propertytype="GuardianFlags" value=""/>
    </properties>
   </object>
-  <object id="102" name="Tear" type="Guardian" gid="14344" x="138" y="99" width="16" height="16">
+  <object id="102" name="Tear" type="Guardian" gid="14344" x="136" y="99" width="16" height="16">
    <properties>
     <property name="Color" type="color" value="#ff00ff00"/>
     <property name="Flags" propertytype="GuardianFlags" value=""/>
@@ -60,7 +60,7 @@
   </object>
  </objectgroup>
  <objectgroup color="#00ffff" id="4" name="Routes">
-  <object id="101" type="Route" x="146" y="11">
+  <object id="101" type="Route" x="144" y="11">
    <properties>
     <property name="Direction" type="int" propertytype="Direction" value="1"/>
     <property name="Guardian" type="object" value="100"/>
@@ -70,7 +70,7 @@
    </properties>
    <polyline points="0,0 0,89"/>
   </object>
-  <object id="103" type="Route" x="146" y="11">
+  <object id="103" type="Route" x="144" y="11">
    <properties>
     <property name="Direction" type="int" propertytype="Direction" value="1"/>
     <property name="Guardian" type="object" value="102"/>

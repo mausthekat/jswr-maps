@@ -53,6 +53,7 @@
   </object>
   <object id="102" name="Maria" type="Guardian" gid="2147497987" x="88" y="32" width="16" height="16">
    <properties>
+    <property name="AnimMask" type="int" propertytype="AnimMask" value="2"/>
     <property name="Color" type="color" value="#ff00ff00"/>
     <property name="Flags" propertytype="GuardianFlags" value=""/>
    </properties>
@@ -71,12 +72,14 @@
   </object>
   <object id="108" name="Maria" type="Guardian" gid="2147497987" x="184" y="32" width="16" height="16">
    <properties>
+    <property name="AnimMask" type="int" propertytype="AnimMask" value="2"/>
     <property name="Color" type="color" value="#ffd7d7d7"/>
     <property name="Flags" propertytype="GuardianFlags" value=""/>
    </properties>
   </object>
   <object id="110" name="Maria" type="Guardian" gid="2147497987" x="224" y="88" width="16" height="16">
    <properties>
+    <property name="AnimMask" type="int" propertytype="AnimMask" value="1"/>
     <property name="Color" type="color" value="#ff00ffff"/>
     <property name="Flags" propertytype="GuardianFlags" value=""/>
    </properties>

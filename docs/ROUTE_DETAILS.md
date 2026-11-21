@@ -385,7 +385,7 @@ The strip renders beneath the guardian sprite and is derived entirely
 from the guardian's synced state - late joiners see the same trail.
 
 **The Foot Room recipe** (all-items-collected releases a descending
-smear guardian): a vertical `START_FROZEN` guardian with `Trail=smear`,
+smear guardian): a vertical `START_FROZEN_L` guardian with `Trail=smear`,
 `TrailDeadly=true`, a One-Way-Stop route running down over the exit, and
 a trigger `RoomAllCollected -> StartGuardian` with
 `RearmOnRoomExit=true` so the foot re-descends on every visit once the

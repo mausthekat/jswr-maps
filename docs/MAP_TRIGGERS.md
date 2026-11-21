@@ -137,8 +137,8 @@ These complete immediately.
 | `Complete` | - | No visible effect. Immediately marks this trigger as complete. Useful as a dependency gate. |
 | `HideGuardian` | `Target` (object ref to guardian) | Hides the guardian. It stops rendering and is no longer collidable. |
 | `ShowGuardian` | `Target` (object ref to guardian) | Un-hides a previously hidden guardian. |
-| `StartGuardian` | `Target` (object ref to guardian) | Releases a guardian authored with the `START_FROZEN` flag (guardian `Flags` property): it has been holding its spawn pose, visible but motionless and unanimated, and starts patrolling the moment this fires (JSW2 Rigor Mortis corpses, the Foot). The release is anchored to the room tick the trigger fired at, so every player computes the same positions; a released guardian re-freezes when its room resets (per-visit, matching JSW2's per-entry state rebuild) - pair with `RearmOnRoomExit = true` so re-entry re-releases it. Spectrum Next: unported (transcodes to `Complete`; a `START_FROZEN` guardian patrols normally on the Next for now). |
-| `StopGuardian` | `Target` (object ref to guardian) | Re-freezes a `START_FROZEN` guardian at its spawn pose (a spawn reset, NOT a pause-in-place). Spectrum Next: unported (transcodes to `Complete`). |
+| `StartGuardian` | `Target` (object ref to guardian) | Releases a guardian authored with the `START_FROZEN_L` or `START_FROZEN_R` flag (guardian `Flags` property): it has been holding its spawn pose, visible but motionless and unanimated, facing left or right, and starts patrolling the moment this fires (JSW2 Rigor Mortis corpses, the Foot). The release is anchored to the room tick the trigger fired at, so every player computes the same positions; a released guardian re-freezes when its room resets (per-visit, matching JSW2's per-entry state rebuild) - pair with `RearmOnRoomExit = true` so re-entry re-releases it. Spectrum Next: unported (transcodes to `Complete`; a `START_FROZEN` guardian patrols normally on the Next for now). |
+| `StopGuardian` | `Target` (object ref to guardian) | Re-freezes a `START_FROZEN_L` / `START_FROZEN_R` guardian at its spawn pose (a spawn reset, NOT a pause-in-place). Spectrum Next: unported (transcodes to `Complete`). |
 | `ReplaceGuardian` | `Target` (object ref to guardian) | Replaces the guardian's sprite with this object's tile graphic (GID). |
 | `ShowTile` | - | Places this object's tile graphic at its position as a tile overlay. |
 | `HideTile` | - | Restores the original tile at this object's position, removing a `ShowTile` overlay. |
@@ -318,8 +318,10 @@ Target               = (same guardian ref)
 
 #### StartGuardian - Release a frozen guardian (JSW2 Rigor Mortis / Foot Room)
 
-The guardian is authored with `Flags = START_FROZEN` (it holds its spawn
-pose, visible but motionless), plus a normal route. Collecting the room's
+The guardian is authored with `Flags = START_FROZEN_L` or `START_FROZEN_R`
+(it holds its spawn pose, visible but motionless, facing left or right -
+Rigor Mortis's Duck Priests face right, as the original draws them), plus a
+normal route. Released, it faces the way it moves. Collecting the room's
 last item wakes it:
 
 ```

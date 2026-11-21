@@ -43,18 +43,23 @@
  <objectgroup id="3" name="Enemies">
   <object id="100" name="Flying Pig" type="Guardian" gid="14355" x="88" y="120" width="16" height="16">
    <properties>
+    <property name="AnimOffset" type="int" value="1"/>
+    <property name="AnimMask" type="int" propertytype="AnimMask" value="1"/>
     <property name="Color" type="color" value="#ff00ffff"/>
     <property name="Flags" propertytype="GuardianFlags" value=""/>
    </properties>
   </object>
   <object id="102" name="Flying Pig" type="Guardian" gid="14355" x="152" y="96" width="16" height="16">
    <properties>
+    <property name="AnimOffset" type="int" value="1"/>
+    <property name="AnimMask" type="int" propertytype="AnimMask" value="1"/>
     <property name="Color" type="color" value="#ffffff00"/>
     <property name="Flags" propertytype="GuardianFlags" value=""/>
    </properties>
   </object>
   <object id="104" name="Flying Pig" type="Guardian" gid="14355" x="120" y="72" width="16" height="16">
    <properties>
+    <property name="AnimOffset" type="int" value="1"/>
     <property name="Color" type="color" value="#ff00ff00"/>
     <property name="Flags" propertytype="GuardianFlags" value=""/>
    </properties>

@@ -46,7 +46,7 @@
  <objectgroup id="3" name="Enemies">
   <object id="100" name="The Foot" type="Guardian" gid="884" x="128" y="24" width="16" height="16">
    <properties>
-    <property name="Flags" propertytype="GuardianFlags" value="START_FROZEN"/>
+    <property name="Flags" propertytype="GuardianFlags" value="START_FROZEN_L"/>
     <property name="Trail" value="smear"/>
     <property name="TrailDeadly" type="bool" value="true"/>
     <property name="TrailOffset" value="-2"/>

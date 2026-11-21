@@ -56,14 +56,14 @@
     <property name="Flags" propertytype="GuardianFlags" value=""/>
    </properties>
   </object>
-  <object id="104" name="Arrow" type="Arrow" gid="14408" x="62" y="41" width="16" height="16">
+  <object id="104" name="Arrow" type="Arrow" gid="14408" x="62" y="46" width="16" height="16">
    <properties>
     <property name="Color" type="color" value="#ffd7d7d7"/>
     <property name="FlightDirection" type="int" propertytype="FlightDirection" value="0"/>
     <property name="Speed" type="int" propertytype="Speed" value="7"/>
    </properties>
   </object>
-  <object id="105" name="Arrow" type="Arrow" gid="14408" x="78" y="41" width="16" height="16">
+  <object id="105" name="Arrow" type="Arrow" gid="14408" x="78" y="46" width="16" height="16">
    <properties>
     <property name="Color" type="color" value="#ffd7d7d7"/>
     <property name="FlightDirection" type="int" propertytype="FlightDirection" value="0"/>
@@ -79,7 +79,7 @@
     <property name="Speed" type="int" propertytype="Speed" value="2"/>
     <property name="Traversal" type="int" propertytype="Traversal" value="0"/>
    </properties>
-   <polyline points="0,0 0,78"/>
+   <polyline points="0,0 0,86"/>
   </object>
   <object id="103" type="Route" x="136" y="42">
    <properties>
@@ -88,7 +88,7 @@
     <property name="Speed" type="int" propertytype="Speed" value="2"/>
     <property name="Traversal" type="int" propertytype="Traversal" value="0"/>
    </properties>
-   <polyline points="0,0 0,78"/>
+   <polyline points="0,0 0,86"/>
   </object>
  </objectgroup>
 </map>

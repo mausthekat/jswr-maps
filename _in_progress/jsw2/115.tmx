@@ -95,7 +95,7 @@
     <property name="Speed" type="int" propertytype="Speed" value="2"/>
     <property name="Traversal" type="int" propertytype="Traversal" value="0"/>
    </properties>
-   <polyline points="0,0 0,88"/>
+   <polyline points="0,0 0,96"/>
   </object>
   <object id="107" type="Route" x="64" y="32">
    <properties>
@@ -104,7 +104,7 @@
     <property name="Speed" type="int" propertytype="Speed" value="2"/>
     <property name="Traversal" type="int" propertytype="Traversal" value="0"/>
    </properties>
-   <polyline points="0,0 0,88"/>
+   <polyline points="0,0 0,96"/>
   </object>
  </objectgroup>
 </map>

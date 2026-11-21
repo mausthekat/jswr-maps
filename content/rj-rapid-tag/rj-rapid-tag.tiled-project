@@ -174,8 +174,9 @@
             "values": [
                 "HARMLESS",
                 "ALWAYS_DEADLY",
-                "START_FROZEN",
-                "FIXED_FACING"
+                "START_FROZEN_L",
+                "FIXED_FACING",
+                "START_FROZEN_R"
             ],
             "valuesAsFlags": true
         },

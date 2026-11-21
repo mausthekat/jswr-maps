@@ -46,13 +46,13 @@
   <object id="100" name="Duck Priest" type="Guardian" gid="14353" x="86" y="96" width="16" height="16">
    <properties>
     <property name="Color" type="color" value="#ffd7d7d7"/>
-    <property name="Flags" propertytype="GuardianFlags" value="START_FROZEN"/>
+    <property name="Flags" propertytype="GuardianFlags" value="START_FROZEN_R"/>
    </properties>
   </object>
   <object id="101" name="Duck Priest" type="Guardian" gid="14353" x="168" y="96" width="16" height="16">
    <properties>
     <property name="Color" type="color" value="#ffd7d7d7"/>
-    <property name="Flags" propertytype="GuardianFlags" value="START_FROZEN"/>
+    <property name="Flags" propertytype="GuardianFlags" value="START_FROZEN_R"/>
    </properties>
   </object>
   <object id="102" name="Scroll" type="Guardian" gid="14341" x="96" y="40" width="16" height="16">
