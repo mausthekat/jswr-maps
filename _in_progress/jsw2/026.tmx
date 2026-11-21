@@ -51,7 +51,7 @@
   <object id="102" name="Duck Priest" type="Guardian" gid="14353" x="96" y="112" width="16" height="16">
    <properties>
     <property name="Color" type="color" value="#ffffff00"/>
-    <property name="Flags" propertytype="GuardianFlags" value=""/>
+    <property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/>
    </properties>
   </object>
   <object id="104" name="Scroll" type="Guardian" gid="14341" x="48" y="80" width="16" height="16">

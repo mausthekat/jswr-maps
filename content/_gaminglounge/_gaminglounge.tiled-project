@@ -228,7 +228,11 @@
                 "9",
                 "10",
                 "11",
-                "12 (Very Fast)"
+                "12 (Very Fast)",
+                "13",
+                "14",
+                "15",
+                "16 (Cell per tick)"
             ],
             "valuesAsFlags": false
         },

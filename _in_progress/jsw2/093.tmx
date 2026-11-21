@@ -72,7 +72,7 @@
     <property name="Speed" type="int" propertytype="Speed" value="12"/>
     <property name="Traversal" type="int" propertytype="Traversal" value="0"/>
    </properties>
-   <polyline points="0,0 142,0"/>
+   <polyline points="0,0 160,0"/>
   </object>
  </objectgroup>
 </map>

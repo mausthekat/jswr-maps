@@ -42,7 +42,7 @@
   <object id="1" gid="857" x="216" y="80" width="8" height="8"/>
  </objectgroup>
  <objectgroup id="3" name="Enemies">
-  <object id="100" name="Razor Blade" type="Guardian" gid="894" x="160" y="120" width="16" height="16">
+  <object id="100" name="Razor Blade" type="Guardian" gid="894" x="192" y="120" width="16" height="16">
    <properties>
     <property name="Color" type="color" value="#ffffff00"/>
     <property name="Flags" propertytype="GuardianFlags" value=""/>
@@ -60,10 +60,10 @@
    <properties>
     <property name="Direction" type="int" propertytype="Direction" value="2"/>
     <property name="Guardian" type="object" value="100"/>
-    <property name="Speed" type="int" propertytype="Speed" value="12"/>
+    <property name="Speed" type="int" propertytype="Speed" value="16"/>
     <property name="Traversal" type="int" propertytype="Traversal" value="0"/>
    </properties>
-   <polyline points="0,0 120,0"/>
+   <polyline points="0,0 144,0"/>
   </object>
   <object id="103" type="Route" x="200" y="40">
    <properties>

@@ -43,7 +43,7 @@
   <object id="1" gid="797" x="176" y="88" width="8" height="8"/>
  </objectgroup>
  <objectgroup id="3" name="Enemies">
-  <object id="100" name="Periscope Tank" type="Guardian" gid="946" x="114" y="108" width="16" height="32">
+  <object id="100" name="Periscope Tank" type="Guardian" gid="946" x="116" y="108" width="16" height="32">
    <properties>
     <property name="Color" type="color" value="#ffd7d7d7"/>
     <property name="Flags" propertytype="GuardianFlags" value=""/>
@@ -87,9 +87,9 @@
   </object>
  </objectgroup>
  <objectgroup color="#00ffff" id="4" name="Routes">
-  <object id="101" type="Route" x="122" y="92">
+  <object id="101" type="Route" x="124" y="92">
    <properties>
-    <property name="Direction" type="int" propertytype="Direction" value="3"/>
+    <property name="Direction" type="int" propertytype="Direction" value="2"/>
     <property name="Guardian" type="object" value="100"/>
     <property name="Speed" type="int" propertytype="Speed" value="4"/>
     <property name="Traversal" type="int" propertytype="Traversal" value="0"/>

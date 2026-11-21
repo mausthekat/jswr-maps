@@ -65,19 +65,19 @@
    <properties>
     <property name="Direction" type="int" propertytype="Direction" value="3"/>
     <property name="Guardian" type="object" value="100"/>
-    <property name="Speed" type="int" propertytype="Speed" value="12"/>
+    <property name="Speed" type="int" propertytype="Speed" value="16"/>
     <property name="Traversal" type="int" propertytype="Traversal" value="0"/>
    </properties>
-   <polyline points="0,0 232,0"/>
+   <polyline points="0,0 256,0"/>
   </object>
   <object id="103" type="Route" x="0" y="88">
    <properties>
     <property name="Direction" type="int" propertytype="Direction" value="2"/>
     <property name="Guardian" type="object" value="102"/>
-    <property name="Speed" type="int" propertytype="Speed" value="12"/>
+    <property name="Speed" type="int" propertytype="Speed" value="16"/>
     <property name="Traversal" type="int" propertytype="Traversal" value="0"/>
    </properties>
-   <polyline points="0,0 232,0"/>
+   <polyline points="0,0 256,0"/>
   </object>
   <object id="105" type="Route" x="0" y="64">
    <properties>
@@ -86,7 +86,7 @@
     <property name="Speed" type="int" propertytype="Speed" value="8"/>
     <property name="Traversal" type="int" propertytype="Traversal" value="0"/>
    </properties>
-   <polyline points="0,0 240,0"/>
+   <polyline points="0,0 252,0"/>
   </object>
  </objectgroup>
 </map>

@@ -69,7 +69,7 @@
   </object>
  </objectgroup>
  <objectgroup color="#00ffff" id="4" name="Routes">
-  <object id="101" type="Route" x="118" y="34">
+  <object id="101" type="Route" x="116" y="36">
    <properties>
     <property name="Direction" type="int" propertytype="Direction" value="2"/>
     <property name="Guardian" type="object" value="100"/>
@@ -79,7 +79,7 @@
    </properties>
    <polyline points="0,0 -72,72"/>
   </object>
-  <object id="103" type="Route" x="110" y="32">
+  <object id="103" type="Route" x="108" y="32">
    <properties>
     <property name="Direction" type="int" propertytype="Direction" value="2"/>
     <property name="Guardian" type="object" value="102"/>

@@ -60,15 +60,15 @@
   </object>
  </objectgroup>
  <objectgroup color="#00ffff" id="4" name="Routes">
-  <object id="101" type="Route" x="2" y="104">
+  <object id="101" type="Route" x="0" y="104">
    <properties>
     <property name="Direction" type="int" propertytype="Direction" value="2"/>
     <property name="Guardian" type="object" value="100"/>
-    <property name="ResetDelay" type="int" value="127"/>
+    <property name="ResetDelay" type="int" value="128"/>
     <property name="Speed" type="int" propertytype="Speed" value="4"/>
     <property name="Traversal" type="int" propertytype="Traversal" value="1"/>
    </properties>
-   <polyline points="0,0 254,0"/>
+   <polyline points="0,0 252,0"/>
   </object>
   <object id="103" type="Route" x="0" y="32">
    <properties>
