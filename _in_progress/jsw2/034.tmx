@@ -65,7 +65,7 @@
     <property name="DependsOnCompletion" value="score_gate"/>
     <property name="Name" value="replay"/>
     <property name="SessionType" type="int" propertytype="SessionType" value="1"/>
-    <property name="Target" value="rec6a50-317f.jsr"/>
+    <property name="Target" value="rec6a50-317f-rebaked.jsr"/>
     <property name="TriggerType" propertytype="TriggerType" value="CollisionWith"/>
    </properties>
   </object>
