@@ -82,6 +82,7 @@
     <property name="OnTile" type="int" value="598"/>
     <property name="RearmOnRoomExit" type="bool" value="true"/>
     <property name="SessionType" type="int" propertytype="SessionType" value="3"/>
+    <property name="TriggerMode" propertytype="TriggerMode" value="PerPlayer"/>
     <property name="TriggerType" propertytype="TriggerType" value="CollisionWith"/>
    </properties>
   </object>
