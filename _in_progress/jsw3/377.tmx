@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="7" nextobjectid="67">
+ <properties>
+  <property name="Name" value="Window To The Heavens"/>
+  <property name="Up" value="002.tmx"/>
+  <property name="Right" value=""/>
+  <property name="Down" value="077.tmx"/>
+  <property name="Left" value=""/>
+  <property name="Music" type="int" value="3"/>
+  <property name="WillySuit" type="int" propertytype="WillySuit" value="1"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="6145" source="tiles_hazard.tsx" />
+ <tileset firstgid="8193" source="tiles_decoration.tsx" />
+ <tileset firstgid="12289" source="collectibles.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+0,0,0,0,0,0,6263,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6263,0,0,0,0,0,0,
+0,0,0,0,0,0,6263,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6263,0,0,0,0,0,0,
+0,0,0,0,0,0,6263,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6263,0,0,0,0,0,0,
+0,0,0,0,0,0,6213,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6213,0,0,0,0,0,0,
+0,0,0,0,0,0,215,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,215,0,0,0,0,0,0,
+0,0,0,0,0,215,215,215,215,215,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,215,215,0,0,0,0,0,
+0,0,0,0,215,215,215,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,215,215,215,215,215,215,0,0,0,0,
+0,0,0,215,215,215,215,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,215,215,215,215,0,0,0,
+0,0,215,215,215,215,215,215,215,215,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,215,215,215,215,215,0,0,
+0,215,215,215,215,215,215,0,0,0,0,0,0,0,0,0,0,0,0,4379,4379,0,215,215,215,215,215,215,215,215,215,0,
+215,215,215,215,215,215,215,0,0,0,0,0,0,0,0,4379,4379,0,0,8391,8395,0,0,0,0,215,215,215,215,215,215,215,
+215,215,215,215,215,215,215,215,215,215,0,4379,4379,0,0,8391,8395,0,0,8391,8395,0,0,0,0,215,215,215,215,215,215,215,
+215,215,215,215,215,215,215,215,215,215,0,8391,8395,0,0,8391,8395,0,0,8391,8395,0,215,215,215,215,215,215,215,215,215,215,
+215,215,215,215,215,215,215,215,215,215,0,8391,8395,0,0,8391,8395,0,0,8391,8395,0,215,215,215,215,215,215,215,215,215,215,
+215,215,215,215,215,215,215,215,215,215,215,215,215,0,0,8391,8395,0,0,215,215,215,215,215,215,215,215,215,215,215,215,215,
+215,215,215,215,215,215,215,215,215,215,215,215,215,0,0,215,215,0,0,215,215,215,215,215,215,215,215,215,215,215,215,215
+  </data>
+ </layer>
+ <objectgroup id="6" name="Special-Switched">
+  <object id="19" gid="4379" x="144" y="40" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window3"/></properties></object>
+  <object id="20" gid="4379" x="152" y="40" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window3"/></properties></object>
+  <object id="21" gid="4379" x="160" y="40" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window3"/></properties></object>
+  <object id="22" gid="4379" x="168" y="40" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window3"/></properties></object>
+  <object id="23" gid="4379" x="112" y="48" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window2"/></properties></object>
+  <object id="24" gid="4379" x="120" y="48" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window2"/></properties></object>
+  <object id="25" gid="4379" x="128" y="48" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window2"/></properties></object>
+  <object id="26" gid="4379" x="136" y="48" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window2"/></properties></object>
+  <object id="27" gid="8391" x="152" y="48" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window3"/></properties></object>
+  <object id="28" gid="8395" x="160" y="48" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window3"/></properties></object>
+  <object id="29" gid="4379" x="80" y="56" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window1"/></properties></object>
+  <object id="30" gid="4379" x="88" y="56" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window1"/></properties></object>
+  <object id="31" gid="4379" x="96" y="56" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window1"/></properties></object>
+  <object id="32" gid="4379" x="104" y="56" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window1"/></properties></object>
+  <object id="33" gid="8391" x="120" y="56" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window2"/></properties></object>
+  <object id="34" gid="8395" x="128" y="56" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window2"/></properties></object>
+  <object id="35" gid="8391" x="152" y="56" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window3"/></properties></object>
+  <object id="36" gid="8395" x="160" y="56" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window3"/></properties></object>
+  <object id="37" gid="8391" x="88" y="64" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window1"/></properties></object>
+  <object id="38" gid="8395" x="96" y="64" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window1"/></properties></object>
+  <object id="39" gid="8391" x="120" y="64" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window2"/></properties></object>
+  <object id="40" gid="8395" x="128" y="64" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window2"/></properties></object>
+  <object id="41" gid="8391" x="152" y="64" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window3"/></properties></object>
+  <object id="42" gid="8395" x="160" y="64" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window3"/></properties></object>
+  <object id="43" gid="8391" x="88" y="72" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window1"/></properties></object>
+  <object id="44" gid="8395" x="96" y="72" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window1"/></properties></object>
+  <object id="45" gid="8391" x="120" y="72" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window2"/></properties></object>
+  <object id="46" gid="8395" x="128" y="72" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window2"/></properties></object>
+  <object id="47" gid="8391" x="152" y="72" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window3"/></properties></object>
+  <object id="48" gid="8395" x="160" y="72" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window3"/></properties></object>
+  <object id="49" gid="8391" x="88" y="80" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window1"/></properties></object>
+  <object id="50" gid="8395" x="96" y="80" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window1"/></properties></object>
+  <object id="51" gid="8391" x="120" y="80" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window2"/></properties></object>
+  <object id="52" gid="8395" x="128" y="80" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window2"/></properties></object>
+  <object id="53" gid="4379" x="144" y="80" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_sw_Window3"/></properties></object>
+  <object id="54" gid="8391" x="152" y="80" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window3"/></properties></object>
+  <object id="55" gid="8395" x="160" y="80" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window3"/></properties></object>
+  <object id="56" gid="4379" x="168" y="80" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_sw_Window3"/></properties></object>
+  <object id="57" gid="8391" x="88" y="88" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window1"/></properties></object>
+  <object id="58" gid="8395" x="96" y="88" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window1"/></properties></object>
+  <object id="59" gid="4379" x="112" y="88" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_sw_Window2"/></properties></object>
+  <object id="60" gid="8391" x="120" y="88" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window2"/></properties></object>
+  <object id="61" gid="8395" x="128" y="88" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window2"/></properties></object>
+  <object id="62" gid="4379" x="136" y="88" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_sw_Window2"/></properties></object>
+  <object id="63" gid="4379" x="80" y="96" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_sw_Window1"/></properties></object>
+  <object id="64" gid="8391" x="88" y="96" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window1"/></properties></object>
+  <object id="65" gid="8395" x="96" y="96" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Window1"/></properties></object>
+  <object id="66" gid="4379" x="104" y="96" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_sw_Window1"/></properties></object>
+ </objectgroup>
+ <objectgroup id="3" name="Collectables">
+  <object id="1" gid="12677" x="184" y="96" width="8" height="8" />
+  <object id="2" gid="12677" x="184" y="72" width="8" height="8" />
+  <object id="3" gid="12677" x="184" y="48" width="8" height="8" />
+  <object id="4" gid="12677" x="64" y="40" width="8" height="8" />
+  <object id="5" gid="12677" x="64" y="64" width="8" height="8" />
+  <object id="6" gid="12677" x="64" y="88" width="8" height="8" />
+ </objectgroup>
+</map>

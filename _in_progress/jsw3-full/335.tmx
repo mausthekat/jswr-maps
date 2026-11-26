@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="8" nextobjectid="26">
+ <properties>
+  <property name="Name" value="Tycho Magnetic Anomaly"/>
+  <property name="Up" value=""/>
+  <property name="Right" value=""/>
+  <property name="Down" value="256.tmx"/>
+  <property name="Left" value=""/>
+  <property name="Music" type="int" value="3"/>
+  <property name="WillySuit" type="int" propertytype="WillySuit" value="1"/>
+ </properties>
+ <tileset firstgid="2049" source="tiles_stairs.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="6145" source="tiles_hazard.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,6206,6206,6206,6206,6206,6206,6206,6206,6206,6206,6206,6206,6206,6206,6206,6206,0,0,0,0,0,0,0,0,
+0,6206,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6206,0,
+0,6206,0,0,0,0,4363,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6206,0,
+0,6206,0,0,0,0,0,0,0,0,0,0,0,2071,4363,0,4363,0,4363,0,0,0,0,0,0,0,0,0,0,0,6206,0,
+0,6206,0,0,0,0,0,0,0,0,0,0,4363,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6206,0,
+0,6206,0,0,0,4363,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4363,0,6206,0,
+0,0,6206,0,0,0,0,0,0,4363,0,0,0,0,0,0,0,0,0,4363,0,0,0,4363,0,0,0,0,0,6206,0,0,
+0,0,6206,0,0,0,0,0,0,0,0,0,4363,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6206,0,0,
+0,0,6206,0,4363,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4363,0,0,6206,0,0,
+0,0,0,6206,0,0,0,0,0,0,0,0,4363,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6206,0,0,0,
+0,0,0,6206,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4363,0,0,0,6206,0,0,0,
+0,0,0,0,6206,4363,0,0,0,0,0,0,4363,0,0,0,0,0,0,0,0,0,0,0,0,0,4363,6206,0,0,0,0,
+0,0,0,0,0,6206,0,4363,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6206,0,0,0,0,0,
+0,0,0,0,0,0,6206,6206,0,0,0,0,0,0,0,0,0,0,0,0,2071,4363,0,0,6206,6206,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,6206,6206,6206,0,0,0,0,0,0,4363,0,4363,0,6206,6206,6206,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,6206,6206,6206,0,0,0,0,6206,6206,6206,0,0,0,0,0,0,0,0,0,0,0
+  </data>
+ </layer>
+ <objectgroup id="4" name="Enemies">
+  <object id="1" name="Obelisk 130" type="Guardian" gid="16449" x="112" y="96" width="32" height="64"><properties><property name="NightmareOn" type="int" value="-1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="2" name="Coctonic 131" type="Guardian" gid="16407" x="48" y="56" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="4" name="Coctonic 132" type="Guardian" gid="16407" x="80" y="80" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="6" name="Coctonic 133" type="Guardian" gid="16407" x="160" y="80" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="8" name="Coctonic 134" type="Guardian" gid="16407" x="192" y="56" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="3" name="Route Coctonic 131" type="Route" x="56" y="24"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="2"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,56"/></object>
+  <object id="5" name="Route Coctonic 132" type="Route" x="88" y="104"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="4"/><property name="Speed" type="int" propertytype="Speed" value="6"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,-88"/></object>
+  <object id="7" name="Route Coctonic 133" type="Route" x="168" y="104"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="6"/><property name="Speed" type="int" propertytype="Speed" value="6"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,-88"/></object>
+  <object id="9" name="Route Coctonic 134" type="Route" x="200" y="24"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="8"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,56"/></object>
+ </objectgroup>
+ <objectgroup id="6" name="Enemies-Nightmare">
+  <object id="10" name="Nook 190" type="Guardian" gid="16447" x="120" y="48" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="12" name="Nook 191" type="Guardian" gid="16447" x="120" y="64" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="14" name="Nook 192" type="Guardian" gid="16447" x="120" y="80" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="16" name="Nook 193" type="Guardian" gid="16447" x="120" y="96" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="18" name="Varja 194" type="Guardian" gid="2147498010" x="120" y="49" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="20" name="Varja 195" type="Guardian" gid="14362" x="120" y="65" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="22" name="Varja 196" type="Guardian" gid="2147498010" x="120" y="81" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="24" name="Varja 197" type="Guardian" gid="14362" x="120" y="97" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="7" name="Routes-Nightmare">
+  <object id="11" name="Route Nook 190" type="Route" x="18" y="40"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="10"/><property name="Speed" type="int" propertytype="Speed" value="12"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 220,0"/></object>
+  <object id="13" name="Route Nook 191" type="Route" x="231" y="56"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="12"/><property name="Speed" type="int" propertytype="Speed" value="10"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -206,0"/></object>
+  <object id="15" name="Route Nook 192" type="Route" x="32" y="72"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="14"/><property name="Speed" type="int" propertytype="Speed" value="8"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 192,0"/></object>
+  <object id="17" name="Route Nook 193" type="Route" x="216" y="88"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="16"/><property name="Speed" type="int" propertytype="Speed" value="6"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -176,0"/></object>
+  <object id="19" name="Route Varja 194" type="Route" x="18" y="41"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="18"/><property name="Speed" type="int" propertytype="Speed" value="12"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 220,0"/></object>
+  <object id="21" name="Route Varja 195" type="Route" x="231" y="57"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="20"/><property name="Speed" type="int" propertytype="Speed" value="10"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -206,0"/></object>
+  <object id="23" name="Route Varja 196" type="Route" x="32" y="73"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="22"/><property name="Speed" type="int" propertytype="Speed" value="8"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 192,0"/></object>
+  <object id="25" name="Route Varja 197" type="Route" x="216" y="89"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="24"/><property name="Speed" type="int" propertytype="Speed" value="6"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -176,0"/></object>
+ </objectgroup>
+</map>

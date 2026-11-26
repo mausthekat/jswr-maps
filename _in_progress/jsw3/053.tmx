@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="8" nextobjectid="56">
+ <properties>
+  <property name="Name" value="Bubbles Be Bubbling"/>
+  <property name="Up" value=""/>
+  <property name="Right" value="187.tmx"/>
+  <property name="Down" value="048.tmx"/>
+  <property name="Left" value="284.tmx"/>
+  <property name="Music" type="int" value="5"/>
+  <property name="Flags" propertytype="RoomFlags" value="UNDERWATER"/>
+  <property name="WillySuit" type="int" propertytype="WillySuit" value="2"/>
+ </properties>
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="6145" source="tiles_hazard.tsx" />
+ <tileset firstgid="8193" source="tiles_decoration.tsx" />
+ <tileset firstgid="12289" source="collectibles.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="7" name="Background" width="32" height="16">
+  <data encoding="csv">
+0,0,8392,0,0,0,0,8392,0,0,0,0,8392,8392,0,0,0,8392,0,8392,0,0,0,8392,0,0,0,0,0,0,0,0,
+0,0,0,0,8392,0,0,0,0,8392,0,0,0,0,0,0,8392,0,0,0,0,0,8392,0,8392,0,0,0,0,8392,0,0,
+0,0,0,0,0,0,8392,0,0,0,0,0,0,0,8392,0,0,0,0,0,8392,0,0,0,0,0,8392,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,8392,0,8392,0,0,0,0,0,0,0,0,0,0,0,0,8392,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8392,8392,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+8392,8392,8392,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+  </data>
+ </layer>
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+8392,8392,6302,8392,8392,8392,8392,6302,8392,8392,8392,8392,6302,6302,8392,8392,8392,6302,8392,6302,8392,8392,8392,6302,8392,8392,8392,8392,8392,8392,8392,8392,
+8392,8392,8392,8392,6302,8392,8392,8392,8392,6302,8392,8392,8392,8392,8392,8392,6302,8392,8392,8392,8392,8392,6302,8392,6302,8392,8392,8392,8392,6302,8392,8392,
+8392,8392,8392,8392,8392,8392,6302,8392,8392,8392,8392,8392,8392,8392,6302,8392,8392,8392,8392,8392,6302,8392,8392,8392,8392,8392,6302,8392,8392,8392,8392,8392,
+8392,8392,8392,8392,8392,8392,8392,8392,8392,6302,8392,6302,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,6302,8392,8392,8392,8392,8392,8392,8392,
+8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,
+8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,
+8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,
+8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,
+8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,
+8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,4353,4353,8392,8392,
+8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,
+8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,
+8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,
+4353,4353,4353,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,
+8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,
+8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392,8392
+  </data>
+ </layer>
+ <objectgroup id="3" name="Collectables">
+  <object id="1" gid="12765" x="128" y="32" width="8" height="8" />
+ </objectgroup>
+ <objectgroup id="4" name="Enemies">
+  <object id="48" name="Lift 74" type="Guardian" gid="14407" x="52" y="80" width="16" height="8"><properties></properties></object>
+  <object id="50" name="Lift 75" type="Guardian" gid="14407" x="132" y="64" width="16" height="8"><properties></properties></object>
+  <object id="52" name="Lift 76" type="Guardian" gid="14407" x="180" y="120" width="16" height="8"><properties></properties></object>
+  <object id="54" name="Lift 97" type="Guardian" gid="14407" x="100" y="128" width="16" height="8"><properties></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="49" name="Route Lift 74" type="Route" x="60" y="128"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="48"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="1"/></properties><polyline points="0,0 0,-121"/></object>
+  <object id="51" name="Route Lift 75" type="Route" x="140" y="128"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="50"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="1"/></properties><polyline points="0,0 0,-121"/></object>
+  <object id="53" name="Route Lift 76" type="Route" x="188" y="128"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="52"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="1"/></properties><polyline points="0,0 0,-121"/></object>
+  <object id="55" name="Route Lift 97" type="Route" x="108" y="128"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="54"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="1"/></properties><polyline points="0,0 0,-121"/></object>
+ </objectgroup>
+</map>

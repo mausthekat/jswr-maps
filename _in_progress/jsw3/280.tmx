@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="8" nextobjectid="28">
+ <properties>
+  <property name="Name" value="Seedy Hole"/>
+  <property name="Up" value="246.tmx"/>
+  <property name="Right" value="384.tmx"/>
+  <property name="Down" value=""/>
+  <property name="Left" value="374.tmx"/>
+  <property name="Music" type="int" value="4"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="2049" source="tiles_stairs.tsx" />
+ <tileset firstgid="10241" source="tiles_conveyor.tsx" />
+ <tileset firstgid="12289" source="collectibles.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+0,0,0,0,348,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,348,0,0,0,0,
+0,0,0,0,348,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,348,0,0,0,0,
+0,0,0,0,348,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,348,0,0,0,0,
+0,0,0,0,348,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,348,0,0,0,0,
+0,0,0,0,348,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,348,0,0,0,0,
+0,0,0,0,348,348,348,348,348,348,348,348,348,348,348,348,348,348,348,348,348,348,348,348,348,0,0,348,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2209,2254,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2209,143,143,2254,0,0,0,0,0,0,348,348,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,2209,143,143,143,143,2254,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,2209,143,143,143,143,143,143,2254,0,0,0,0,0,0,0,0,0,0,0,
+348,348,348,348,0,0,0,0,0,0,0,0,2209,143,143,143,143,143,143,143,143,2254,0,0,0,0,0,0,0,0,0,0,
+348,348,348,348,0,0,10265,10265,10265,0,0,2209,143,143,143,143,143,143,143,143,143,143,2254,0,0,0,0,348,348,0,0,0,
+348,348,348,348,0,0,0,0,0,0,2209,143,143,143,143,143,143,143,143,143,143,143,143,2254,0,0,0,348,348,0,0,0,
+348,348,348,348,348,348,348,348,348,348,348,348,348,348,348,348,348,348,348,348,348,348,348,348,348,348,348,348,348,348,348,348
+  </data>
+ </layer>
+ <objectgroup id="3" name="Collectables">
+  <object id="1" gid="12349" x="56" y="80" width="8" height="8" />
+ </objectgroup>
+ <objectgroup id="4" name="Enemies">
+  <object id="2" name="Mumpty 74" type="Guardian" gid="14338" x="108" y="78" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/></properties></object>
+  <object id="4" name="Imhangand 75" type="Guardian" gid="14376" x="120" y="40" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="3" name="Route Mumpty 74" type="Route" x="130" y="56"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="2"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -52,52"/></object>
+  <object id="5" name="Route Imhangand 75" type="Route" x="116" y="32"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="4"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 96,0"/></object>
+ </objectgroup>
+</map>

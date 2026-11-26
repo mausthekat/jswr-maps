@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="7" nextobjectid="37">
+ <properties>
+  <property name="Name" value="The TROUBLE With TRIBBLES Is..."/>
+  <property name="Up" value="297.tmx"/>
+  <property name="Right" value=""/>
+  <property name="Down" value="286.tmx"/>
+  <property name="Left" value=""/>
+  <property name="Music" type="int" value="2"/>
+  <property name="WillySuit" type="int" propertytype="WillySuit" value="1"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+250,0,0,0,0,0,0,0,0,0,0,0,0,0,0,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,250,
+163,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,163,
+163,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,163,
+163,0,0,0,0,0,4365,4365,4365,4365,4365,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,163,
+4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,
+163,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,163,
+163,4365,4365,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,163,
+4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,
+163,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,163,
+163,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4365,4365,163,
+4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,
+163,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,163,
+163,4365,4365,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,163,
+4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,4396,
+163,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,163,
+250,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4365,163
+  </data>
+ </layer>
+ <objectgroup id="2" name="Special">
+  <object id="1" name="Hole 74" type="Decoration" gid="16426" x="144" y="40" width="40" height="8"></object>
+  <object id="2" name="Hole 75" type="Decoration" gid="16426" x="144" y="40" width="40" height="8"></object>
+  <object id="3" name="Hole 78" type="Decoration" gid="16426" x="224" y="88" width="40" height="8"></object>
+  <object id="4" name="Hole 79" type="Decoration" gid="16426" x="184" y="64" width="40" height="8"></object>
+  <object id="5" name="Hole 83" type="Decoration" gid="16426" x="184" y="64" width="40" height="8"></object>
+  <object id="6" name="Hole 84" type="Decoration" gid="16426" x="224" y="88" width="40" height="8"></object>
+ </objectgroup>
+ <objectgroup id="4" name="Enemies">
+  <object id="7" name="Tribble 85" type="Guardian" gid="14391" x="24" y="80" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="9" name="Tribble 86" type="Guardian" gid="14391" x="216" y="56" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="11" name="Tribble 87" type="Guardian" gid="14391" x="216" y="104" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="8" name="Route Tribble 85" type="Route" x="22" y="72"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="7"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 212,0"/></object>
+  <object id="10" name="Route Tribble 86" type="Route" x="234" y="48"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="9"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -212,0"/></object>
+  <object id="12" name="Route Tribble 87" type="Route" x="234" y="96"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="11"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -212,0"/></object>
+ </objectgroup>
+</map>

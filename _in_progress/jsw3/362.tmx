@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="8" nextobjectid="23">
+ <properties>
+  <property name="Name" value="West Bedroom"/>
+  <property name="Up" value="005.tmx"/>
+  <property name="Right" value="365.tmx"/>
+  <property name="Down" value="129.tmx"/>
+  <property name="Left" value=""/>
+  <property name="Music" type="int" value="1"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="2049" source="tiles_stairs.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="10241" source="tiles_conveyor.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,4254,0,0,0,0,0,59,59,0,0,4254,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59,59,0,0,4254,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,4254,0,0,0,0,0,0,59,59,0,0,4254,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59,59,0,0,4254,0,0,0,0,0,10251,10251,10251,4254,4254,4254,
+0,0,0,0,0,0,0,0,0,0,4254,0,0,0,0,0,59,59,0,0,4254,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59,59,0,0,4254,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,4254,0,0,59,59,0,0,4254,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59,59,0,0,4254,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,4254,0,0,0,0,0,0,0,0,0,4254,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4254,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,4254,0,0,0,0,0,0,0,0,0,0,4254,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,59,0,0,0,0,0,0,0,0,0,4254,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,59,4254,4254,4254,4254,4254,4254,4254,2145,4254,4254,4254,4254,4254,4254,4254,4254,4254,4254,4254,4254,4254,
+0,0,0,0,0,0,0,0,0,0,59,59,59,59,59,59,59,59,0,2145,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59,59,0,0,2145,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59,59,0,0,0,2145,0,0,0,0,0,0,0,0,0,0
+  </data>
+ </layer>
+ <objectgroup id="4" name="Enemies">
+  <object id="1" name="Glastein 73" type="Guardian" gid="14400" x="112" y="40" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/></properties></object>
+  <object id="3" name="Raddigun 74" type="Guardian" gid="14358" x="88" y="48" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="2" name="Route Glastein 73" type="Route" x="120" y="0"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="1"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,96"/></object>
+  <object id="4" name="Route Raddigun 74" type="Route" x="96" y="80"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="3"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,-80"/></object>
+ </objectgroup>
+</map>

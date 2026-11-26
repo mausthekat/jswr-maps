@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="9" nextobjectid="54">
+ <properties>
+  <property name="Name" value="The Lift - Fourth Floor"/>
+  <property name="Up" value=""/>
+  <property name="Right" value="368.tmx"/>
+  <property name="Down" value="185.tmx"/>
+  <property name="Left" value="001.tmx"/>
+  <property name="Music" type="int" value="1"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="2049" source="tiles_stairs.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="8193" source="tiles_decoration.tsx" />
+ <tileset firstgid="12289" source="collectibles.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,18,18,18,18,18,18,18,18,18,18,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,18,18,18,18,18,18,18,18,18,18,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,18,18,127,18,127,18,0,0,18,18,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,18,18,18,18,18,18,18,18,18,18,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4214,4214,4214,0,0,0,0,4214,4214,4214,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4214,4214,4214,0,0,0,0,4214,4214,4214,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2086,18,18,18,18,18,18,18,18,18,18,4214,4214,4214,4214,4214,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2086,0,18,18,18,18,18,18,18,18,18,18,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,2086,0,0,0,0,18,0,0,0,0,18,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,2086,0,0,0,0,0,18,0,0,0,0,18,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,2086,0,0,0,0,0,0,18,0,0,0,0,18,0,8351,8352,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,2086,0,0,0,0,0,0,0,18,0,0,0,0,18,0,8355,8356,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,18,0,0,0,0,18,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+4214,4214,4214,4214,4214,4214,4214,4214,4214,4214,4214,4214,4214,4214,4214,4214,4214,4214,4214,4214,4368,0,0,4368,4214,4214,4214,4214,4214,4214,4214,4214
+  </data>
+ </layer>
+ <objectgroup id="2" name="Special">
+  <object id="50" name="Start Lift 77" x="168" y="120" width="8" height="8"><properties><property name="Action" propertytype="Action" value="StartGuardian"/><property name="Name" value="jsw3_lift_R182_77"/><property name="Target" type="object" value="49"/><property name="TriggerType" propertytype="TriggerType" value="CollisionWith"/><property name="WholeRoom" type="bool" value="true"/><property name="DependsOnAll" value="jsw3_sw_Lift1,jsw3_sw_Lift2"/><property name="RearmOnRoomExit" type="bool" value="true"/></properties></object>
+ </objectgroup>
+ <objectgroup id="8" name="Special-Switched">
+  <object id="52" gid="191" x="152" y="24" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Lift1"/></properties></object>
+  <object id="53" gid="191" x="168" y="24" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Lift2"/></properties></object>
+ </objectgroup>
+ <objectgroup id="3" name="Collectables">
+  <object id="1" gid="12421" x="160" y="40" width="8" height="8" />
+  <object id="2" gid="12421" x="168" y="40" width="8" height="8" />
+  <object id="3" gid="12421" x="176" y="40" width="8" height="8" />
+  <object id="4" gid="12421" x="184" y="40" width="8" height="8" />
+ </objectgroup>
+ <objectgroup id="4" name="Enemies">
+  <object id="49" name="Lift 77" type="Guardian" gid="14407" x="168" y="128" width="16" height="8"><properties><property name="Flags" propertytype="GuardianFlags" value="START_FROZEN_L"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="51" name="Route Lift 77" type="Route" x="176" y="136"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="49"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,-28"/></object>
+ </objectgroup>
+</map>

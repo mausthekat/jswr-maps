@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="8" nextobjectid="27">
+ <properties>
+  <property name="Name" value="Antisocial Network"/>
+  <property name="Up" value="383.tmx"/>
+  <property name="Right" value="229.tmx"/>
+  <property name="Down" value=""/>
+  <property name="Left" value="116.tmx"/>
+  <property name="Music" type="int" value="4"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="2049" source="tiles_stairs.tsx" />
+ <tileset firstgid="12289" source="collectibles.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+261,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2139,0,0,0,0,0,0,0,2139,0,0,0,0,0,0,0,261,
+261,0,0,0,0,0,2139,0,0,0,0,0,0,0,0,0,2139,0,0,0,0,0,0,0,2139,0,0,0,0,0,0,261,
+261,0,0,0,0,0,0,2139,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2139,0,0,0,0,0,261,
+261,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2139,0,0,0,2092,261,
+261,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2092,0,261,
+2139,0,0,0,2139,0,0,0,0,2092,0,0,0,0,2139,0,0,0,0,2092,0,0,0,0,0,0,0,0,2092,0,0,261,
+0,0,0,0,0,2139,0,0,2092,0,0,0,0,0,0,2139,0,0,0,0,0,0,0,0,0,0,0,2092,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2092,0,0,0,0,0,
+0,0,0,2092,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2092,0,0,0,0,0,0,2092,0,0,0,2092,261,261,
+0,0,0,0,0,0,0,0,0,0,0,0,2139,0,0,0,0,2092,0,0,0,0,0,0,2092,0,0,0,2092,0,261,261,
+261,261,2139,0,0,0,0,0,0,0,0,0,0,2139,0,0,0,0,0,0,0,0,0,0,0,0,0,2092,0,0,261,261,
+261,261,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2092,0,0,0,261,261,
+261,261,0,0,0,0,0,2092,0,0,0,0,0,0,2092,0,0,0,0,0,0,0,0,2139,0,0,0,0,0,0,261,261,
+261,261,0,0,0,0,2092,0,0,0,0,0,0,2092,0,0,0,0,0,0,0,0,0,0,2139,0,0,0,0,0,261,261,
+261,261,0,0,0,2092,0,0,0,0,0,0,2092,0,0,0,0,0,0,0,0,0,0,0,0,2139,0,0,0,0,261,261,
+261,261,261,261,261,261,261,261,261,261,261,261,261,261,261,261,261,261,261,261,261,261,261,261,261,261,261,261,261,261,261,261
+  </data>
+ </layer>
+ <objectgroup id="3" name="Collectables">
+  <object id="1" gid="12785" x="152" y="8" width="8" height="8" />
+ </objectgroup>
+ <objectgroup id="4" name="Enemies">
+  <object id="2" name="Saguan 73" type="Guardian" gid="16463" x="128" y="104" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/></properties></object>
+  <object id="4" name="Drect 74" type="Guardian" gid="16412" x="56" y="80" width="16" height="16"><properties><property name="Color" type="color" value="#ffFF0000"/></properties></object>
+  <object id="6" name="Drect 75" type="Guardian" gid="16412" x="176" y="80" width="16" height="16"><properties><property name="Color" type="color" value="#ffFF0000"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="3" name="Route Saguan 73" type="Route" x="144" y="104"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="2"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -48,-48"/></object>
+  <object id="5" name="Route Drect 74" type="Route" x="120" y="16"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="4"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -96,96"/></object>
+  <object id="7" name="Route Drect 75" type="Route" x="240" y="16"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="6"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -96,96"/></object>
+ </objectgroup>
+</map>

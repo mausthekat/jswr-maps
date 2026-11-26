@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="8" nextobjectid="37">
+ <properties>
+  <property name="Name" value="Docking Bay"/>
+  <property name="Up" value=""/>
+  <property name="Right" value="214.tmx"/>
+  <property name="Down" value=""/>
+  <property name="Left" value="061.tmx"/>
+  <property name="Music" type="int" value="2"/>
+  <property name="WillySuit" type="int" propertytype="WillySuit" value="1"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="6145" source="tiles_hazard.tsx" />
+ <tileset firstgid="8193" source="tiles_decoration.tsx" />
+ <tileset firstgid="10241" source="tiles_conveyor.tsx" />
+ <tileset firstgid="12289" source="collectibles.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+8235,8258,8258,8258,8258,8258,8258,8258,8258,8258,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,
+237,0,0,237,0,0,237,0,0,237,0,0,0,0,0,0,0,0,0,4296,4296,0,0,0,0,0,0,0,0,0,0,0,
+237,0,0,237,0,0,237,0,0,237,0,0,0,0,0,0,0,0,4296,4296,0,0,0,0,0,0,0,0,0,0,0,0,
+237,0,0,237,0,0,237,0,0,237,0,0,0,0,0,0,0,0,0,4296,4296,0,0,0,0,0,0,0,0,0,0,0,
+237,0,0,237,0,0,237,0,0,237,0,0,0,0,0,0,0,0,4296,4296,0,0,0,0,0,0,0,0,0,0,0,0,
+237,0,0,237,0,0,237,0,0,237,0,0,0,0,0,0,0,0,0,4296,4296,0,0,0,0,0,0,0,0,0,0,0,
+237,0,0,237,0,0,237,0,0,237,0,0,0,0,0,0,0,0,4296,4296,0,0,0,0,0,10306,10306,10306,10306,0,0,0,
+237,0,0,237,0,0,237,0,0,237,0,0,0,0,0,0,0,0,0,4296,4296,0,0,0,0,0,0,0,0,0,0,0,
+237,0,0,237,0,0,237,0,0,237,0,0,0,0,0,0,0,0,4296,4296,0,0,0,0,0,0,0,0,0,0,0,0,
+237,0,0,237,0,0,237,0,0,237,0,0,0,0,0,0,0,0,0,4296,4296,0,0,0,0,0,4296,4296,4296,0,0,0,
+6292,0,0,0,0,0,6292,0,0,0,0,0,0,0,0,0,0,0,4296,4296,0,0,0,0,0,0,0,0,0,0,0,0,
+6292,0,0,0,0,0,6292,0,0,0,0,0,0,0,0,0,0,0,0,4296,4296,0,0,0,0,0,0,0,0,0,0,0,
+6292,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4296,4296,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4296,4296,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141
+  </data>
+ </layer>
+ <objectgroup id="3" name="Collectables">
+  <object id="1" gid="12465" x="24" y="88" width="8" height="8" />
+  <object id="2" gid="12465" x="72" y="88" width="8" height="8" />
+ </objectgroup>
+ <objectgroup id="4" name="Enemies">
+  <object id="3" name="Corvalis 74" type="Guardian" gid="14397" x="8" y="26" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/></properties></object>
+  <object id="5" name="Unefect 75" type="Guardian" gid="14365" x="32" y="28" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/></properties></object>
+  <object id="7" name="Unefect 76" type="Guardian" gid="14365" x="56" y="32" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="4" name="Route Corvalis 74" type="Route" x="16" y="8"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="3"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,104"/></object>
+  <object id="6" name="Route Unefect 75" type="Route" x="40" y="8"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="5"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,104"/></object>
+  <object id="8" name="Route Unefect 76" type="Route" x="64" y="8"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="7"/><property name="Speed" type="int" propertytype="Speed" value="8"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,104"/></object>
+ </objectgroup>
+</map>

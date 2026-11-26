@@ -43,6 +43,8 @@ Every trigger object in the Special layer uses these properties:
 | `TriggerMode` | `TriggerMode` enum | Optional | Whether multiple players can trigger independently: `Unique` (default) or `PerPlayer`. |
 | `RearmTicks` | int | Optional | Re-arm timer: the trigger returns to pending N physics ticks after completing, so it can fire again. 0/absent = one-shot. (`TeleportRoomBeam` has an implicit 150-tick default.) See [Re-arm](#re-arm-repeatable-triggers). |
 | `RearmOnRoomExit` | bool | Optional | Per-visit trigger: re-arms when the player leaves the trigger's room, and when the room is reset (single-player death respawn re-runs the set piece); in multiplayer the server re-arms it when the room's session ends (all players left). A `RearmOnRoomExit` trigger only **fires** while its room is occupied, so a room-independent condition (`RoomAllCollected` stays true once the items are gone) re-runs on the next visit instead of refiring remotely the moment it re-arms. |
+| `DependsOnAll` | string | Optional | A comma-separated list of names (`a,b,c`), every one of which must hold before this trigger's condition is evaluated. Each name is read as for `DependsOnCompletion`. Stored in the same 255-byte string field, so the whole list must fit in 255 bytes. Use one of `DependsOnCompletion` / `DependsOnAll`. See [DependsOnCompletion](#dependsoncompletion). |
+| `FireOnEnter` | bool | Optional | For a `CollisionWith` trigger: fire when the player MOVES INTO the rectangle (a door) instead of while he is in it. See [FireOnEnter](#fireonenter-doors). Not with `WholeRoom`. Spectrum Next: not ported. |
 | `WholeRoom` | bool | Optional | For a `CollisionWith` trigger: fire whenever the player is anywhere in this trigger's room, ignoring the object's rectangle. Lets a "player is in this room" gate be a small, selectable marker in Tiled instead of an un-editable full-room rect. No effect on other trigger types. |
 | `OnTile` | int (GID) | `ToggleSwitch` only | The ON (thrown) lever pose. The object's own GID is the OFF pose; `OnTile` is the tile shown while the switch is on. |
 | `Caption` | string | `ToggleSwitch` only | Label text; drawn as `<Caption> On` / `<Caption> Off` at `CaptionCell` in yellow ink on a red paper block (the ROM's top-row status text), e.g. `Trip Switch`. Omit for no caption. |
@@ -121,6 +123,67 @@ All three conditions must be satisfied before the action fires:
 3. The primary `TriggerType` condition is true.
 
 Dependencies can span rooms.  The converter validates the graph is acyclic at build time.
+
+A dependency name is satisfied when it names:
+
+- a trigger, and that trigger is COMPLETE;
+- a `ToggleSwitch` latch, while that switch is ON (a live gate);
+- `item:<collectible name>`, while that collectible is collected. The name is the
+  Collectables object's Tiled name, which must be unique within the map; it may be in
+  any room. The compiler resolves it to `item:<room id>:<index in the room's pickups>`
+  and fails the build if no collectible has that name. The same `item:` names work in
+  `SwitchShow` / `SwitchOpen`.
+
+Unknown names are never satisfied.
+
+**`DependsOnAll`** takes a comma-separated list of such names and is satisfied only
+when every one holds:
+
+```
+TriggerType  = CollisionWith
+DependsOnAll = "lever_a,lever_b,item:Brass Key"
+Action       = TeleportPlayerTo
+```
+
+**Multiplayer:** a client applies the host's `TRIGGER_FIRED` without re-checking the
+dependency (the host has already checked it, as with switch latches). Local fires and the
+server still check it.
+
+### FireOnEnter (doors)
+
+A plain `CollisionWith` trigger is level-triggered: it fires on any tick the player is
+inside its rectangle, testing his 8 px **cell** x (`player.x`, a multiple of 8) and his y.
+So a teleport that lands him inside another pad's rectangle fires that pad at once.
+`FireOnEnter` makes the trigger edge-triggered instead:
+
+- **Entry only.** It fires when the player moves into the rectangle from outside. He must
+  first be seen in the trigger's room outside it ("leaving" = one tick in the room outside
+  the rectangle).
+- **Placement is not movement.** A teleport (`TeleportPlayerTo`, `TeleportRoom`,
+  `TeleportRoomBeam`), a respawn and every room entry (walking in, a self-wrap, game start)
+  disarm every `FireOnEnter` zone, so arriving inside one never fires it. A teleport fired by
+  one disarms the rest at once, so there is at most one teleport per tick.
+- **Exact pixel.** The rectangle is tested on the sprite's pixel x (`x + 2 * frame`), not
+  the cell, so it can be 2 px wide (Willy moves 2 px a frame).
+- **Edge push.** A push against the room's left or right edge that the edge stops (no exit
+  that way) counts as 2 px further out for that tick. A rectangle at `x = -2`, width 2, is
+  "pushing left at the left edge"; one reaching x 248 is "pushing right at the right edge".
+  Close the room's exit on that side, or he walks off it instead.
+- **Repeatable.** It fires on every entry (an implicit 1-tick re-arm; `RearmTicks` only
+  lengthens how long it reads COMPLETE for dependents). With `RearmOnRoomExit`: once per visit.
+- **Multiplayer.** The entry latches are per client; the client sends one `TRIGGER_REQ` per
+  entry and retries after 20 ticks if the host stays silent. Use `Visibility = TriggeringPlayer`
+  for teleports.
+- **Spectrum Next:** not ported. A map using `FireOnEnter` must not be built for the Next yet
+  (`jswn_build` warns).
+
+```
+TriggerType  = CollisionWith
+FireOnEnter  = true
+Action       = TeleportPlayerTo
+Target       = (spawn point)
+Visibility   = TriggeringPlayer
+```
 
 ---
 
@@ -599,7 +662,9 @@ pending:
 Beware level-triggered conditions: a trigger whose condition stays true
 (`GameStart`, a satisfied `RoomAllCollected`) refires IMMEDIATELY after
 re-arming.  The JSW2 isle chain pairs `RearmOnRoomExit` with whole-room
-`CollisionWith` zones for exactly this reason.
+`CollisionWith` zones for exactly this reason.  A `CollisionWith` pad that
+teleports the player next to (or onto) another pad should use
+[`FireOnEnter`](#fireonenter-doors) rather than `RearmTicks`.
 
 #### PlaySound - Play a built-in sound
 
@@ -619,6 +684,19 @@ late joiner. Chain it with `Delay` + `TeleportRoom` for vehicle set-pieces
 TriggerType          = GameStart
 DependsOnCompletion  = "replay"
 Action               = RemovePlayer
+```
+
+Without `RearmTicks` the sprite stays hidden until a respawn. **With `RearmTicks` N** it is
+hidden only until the trigger re-arms, N ticks later. This is drawing only: input, physics,
+collisions and deaths are unchanged while hidden, and a death, a warp or a room change shows
+him again at once. In multiplayer other clients hide his remote sprite for the same ticks.
+Used by the JSW3 R177 doors (hidden for the 5-tick twinkle):
+
+```
+TriggerType          = GameStart
+DependsOnCompletion  = "jsw3_door_30_32"
+Action               = RemovePlayer
+RearmTicks           = 5
 ```
 
 #### DisablePlayerInput / EnablePlayerInput

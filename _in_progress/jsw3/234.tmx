@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="8" nextobjectid="45">
+ <properties>
+  <property name="Name" value="Overflow Tank"/>
+  <property name="Up" value=""/>
+  <property name="Right" value="293.tmx"/>
+  <property name="Down" value=""/>
+  <property name="Left" value="192.tmx"/>
+  <property name="Music" type="int" value="4"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="6145" source="tiles_hazard.tsx" />
+ <tileset firstgid="8193" source="tiles_decoration.tsx" />
+ <tileset firstgid="12289" source="collectibles.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+345,345,345,345,345,345,345,345,345,345,345,345,345,345,345,6152,345,345,345,345,345,345,345,345,345,345,345,345,345,345,345,345,
+345,0,0,0,0,0,0,0,0,345,345,345,345,345,345,6152,345,345,345,345,345,345,345,345,345,345,345,345,345,345,345,345,
+345,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+345,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+345,0,0,0,0,0,0,0,0,4318,4318,4318,4318,4318,4318,0,4318,4318,4318,4318,4318,4318,4318,4318,4318,4318,4318,4318,4318,4318,4318,4318,
+345,0,0,0,0,0,0,0,0,4318,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+345,345,345,345,345,345,0,0,4318,4318,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4318,4318,4318,4318,4318,4318,4318,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+345,345,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4318,0,0,0,0,0,0,0,0,0,0,0,
+345,345,4318,0,0,0,0,345,0,0,0,0,4318,0,0,0,4318,0,0,0,0,0,0,0,345,0,0,4318,4318,0,0,0,
+345,345,0,0,0,0,0,345,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,345,0,0,0,0,0,0,0,
+345,345,345,4318,0,0,4318,345,4398,4398,4398,4398,4398,4398,4398,4398,4398,4398,4398,4398,4398,4398,4398,4398,345,0,0,0,0,0,0,0,
+345,345,0,0,0,0,0,345,4140,4140,4140,4140,4140,4140,4140,4140,4140,4140,4140,4140,4140,4140,4140,4140,345,4140,4140,4140,4140,4140,4140,4140,
+345,345,0,0,0,0,4318,345,4140,4140,4140,4140,4140,4140,4140,4140,4140,4140,4140,4140,4140,4140,4140,4140,345,4140,4140,4140,4140,4140,4140,4140,
+345,345,345,345,345,345,345,345,345,345,345,345,345,345,345,345,345,345,345,345,345,345,345,345,345,345,345,345,345,345,345,345
+  </data>
+ </layer>
+ <objectgroup id="2" name="Special">
+  <object id="1" name="jsw3_sw_Gate" gid="9174" x="16" y="16" width="8" height="8"><properties><property name="Action" propertytype="Action" value="ToggleSwitch"/><property name="Name" value="jsw3_sw_Gate"/><property name="OnTile" type="int" value="9175"/><property name="TriggerType" propertytype="TriggerType" value="CollisionWith"/></properties></object>
+  <object id="2" name="jsw3_sluice" x="8" y="8" width="16" height="8"><properties><property name="Action" propertytype="Action" value="Complete"/><property name="Name" value="jsw3_sluice"/><property name="TriggerType" propertytype="TriggerType" value="CollisionWith"/></properties></object>
+ </objectgroup>
+ <objectgroup id="3" name="Collectables">
+  <object id="3" gid="12593" x="16" y="112" width="8" height="8" />
+  <object id="4" gid="12593" x="104" y="48" width="8" height="8" />
+ </objectgroup>
+ <objectgroup id="4" name="Enemies">
+  <object id="5" name="Mini 74" type="Guardian" gid="22574" x="120" y="72" width="8" height="8"><properties><property name="Color" type="color" value="#ffff0000"/></properties></object>
+  <object id="7" name="Ermitide 75" type="Guardian" gid="22632" x="208" y="56" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/></properties></object>
+  <object id="9" name="Cedric 76" type="Guardian" gid="16404" x="32" y="96" width="16" height="16"><properties><property name="Color" type="color" value="#ffff00ff"/></properties></object>
+  <object id="11" name="Olusego 77" type="Guardian" gid="14430" x="80" y="80" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/></properties></object>
+  <object id="43" name="Lift 79" type="Guardian" gid="14407" x="220" y="112" width="16" height="8"><properties><property name="SwitchOpen" value="jsw3_sluice"/></properties></object>
+  <object id="44" name="Lift 79 raised" type="Guardian" gid="14407" x="220" y="104" width="16" height="8"><properties><property name="SwitchShow" value="jsw3_sluice"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="6" name="Route Mini 74" type="Route" x="124" y="12"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="5"/><property name="Speed" type="int" propertytype="Speed" value="8"/><property name="Traversal" type="int" propertytype="Traversal" value="1"/><property name="ResetDelay" type="int" value="15"/></properties><polyline points="0,0 0,92"/></object>
+  <object id="8" name="Route Ermitide 75" type="Route" x="256" y="48"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="7"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -108,0"/></object>
+  <object id="10" name="Route Cedric 76" type="Route" x="40" y="56"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="9"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,64"/></object>
+  <object id="12" name="Route Olusego 77" type="Route" x="48" y="72"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="11"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 72,0"/></object>
+ </objectgroup>
+</map>

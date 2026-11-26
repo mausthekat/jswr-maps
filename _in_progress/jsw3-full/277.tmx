@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="8" nextobjectid="43">
+ <properties>
+  <property name="Name" value="Secrets Within Secrets"/>
+  <property name="Up" value=""/>
+  <property name="Right" value=""/>
+  <property name="Down" value="218.tmx"/>
+  <property name="Left" value=""/>
+  <property name="Music" type="int" value="7"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="6145" source="tiles_hazard.tsx" />
+ <tileset firstgid="12289" source="collectibles.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+95,95,95,95,95,95,95,95,95,95,95,95,95,95,95,95,95,95,95,95,95,95,95,95,95,95,95,95,95,95,95,95,
+95,0,0,6268,0,0,0,0,0,0,6268,0,0,6268,0,0,0,0,6268,0,0,0,0,6268,0,6268,0,0,0,0,0,95,
+95,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,95,
+95,0,0,0,0,0,0,6268,0,0,0,0,0,0,0,4202,4202,0,0,0,0,0,0,0,0,0,0,0,0,0,0,95,
+95,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,95,
+95,0,0,0,0,0,0,0,0,0,0,0,0,4202,4202,0,0,0,0,0,0,6268,0,0,0,0,0,0,0,0,4202,95,
+95,4202,0,0,0,0,0,0,0,0,0,6268,0,6268,0,0,0,0,4202,0,0,0,0,0,4202,0,0,0,0,0,6268,95,
+95,6268,0,0,0,0,0,4202,4202,0,0,0,0,0,0,0,0,0,6268,0,0,0,0,0,0,0,0,6268,0,0,0,95,
+95,0,0,0,0,0,0,0,0,6268,0,0,0,4202,4202,0,0,0,0,0,0,0,0,0,0,0,0,0,4202,4202,4202,95,
+95,4202,4202,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4202,0,0,0,0,0,0,0,95,
+95,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4202,0,0,0,0,0,6268,0,0,0,0,0,0,0,95,
+95,4202,4202,0,0,0,0,0,0,0,0,0,0,0,0,0,6268,0,0,0,0,0,0,0,0,0,0,0,0,0,0,95,
+95,0,6268,0,0,0,0,0,0,0,0,6268,0,4202,4202,0,0,0,0,0,6268,0,0,0,0,0,0,0,0,4202,4202,95,
+95,0,0,0,0,6268,0,4202,4202,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4202,4202,0,0,0,0,0,6268,95,
+95,0,0,4202,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4202,0,6268,0,0,0,0,0,6268,0,0,0,95,
+95,95,95,95,95,95,95,95,95,95,4202,4202,95,95,95,95,95,95,95,95,95,95,95,95,95,0,0,95,95,95,95,95
+  </data>
+ </layer>
+ <objectgroup id="3" name="Collectables">
+  <object id="1" gid="12685" x="240" y="16" width="8" height="8" />
+  <object id="2" gid="12685" x="8" y="16" width="8" height="8" />
+  <object id="3" gid="12685" x="240" y="80" width="8" height="8" />
+  <object id="4" gid="12685" x="112" y="56" width="8" height="8" />
+  <object id="5" gid="12685" x="8" y="120" width="8" height="8" />
+ </objectgroup>
+ <objectgroup id="4" name="Enemies">
+  <object id="35" name="Raddigun 106" type="Guardian" gid="14358" x="200" y="112" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="37" name="Wiriflech 107" type="Guardian" gid="16500" x="40" y="64" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="39" name="Inserator 108" type="Guardian" gid="14375" x="200" y="32" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="true"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="41" name="Inserator 109" type="Guardian" gid="14375" x="64" y="88" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="true"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="36" name="Route Raddigun 106" type="Route" x="208" y="128"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="35"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,-112"/></object>
+  <object id="38" name="Route Wiriflech 107" type="Route" x="48" y="104"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="37"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,-96"/></object>
+  <object id="40" name="Route Inserator 108" type="Route" x="248" y="24"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="39"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -112,0"/></object>
+  <object id="42" name="Route Inserator 109" type="Route" x="128" y="80"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="41"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -96,0"/></object>
+ </objectgroup>
+ <objectgroup id="6" name="Enemies-Nightmare">
+  <object id="6" name="Mini 129" type="Guardian" gid="22596" x="64" y="120" width="8" height="8"><properties><property name="Color" type="color" value="#ffff0000"/><property name="NightmareOn" type="int" value="2"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="7" name="Mini 130" type="Guardian" gid="22596" x="200" y="72" width="8" height="8"><properties><property name="Color" type="color" value="#ffff0000"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="8" name="Mini 131" type="Guardian" gid="22596" x="48" y="24" width="8" height="8"><properties><property name="Color" type="color" value="#ffff0000"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="9" name="Mini 132" type="Guardian" gid="22596" x="168" y="64" width="8" height="8"><properties><property name="Color" type="color" value="#ffff0000"/><property name="NightmareOn" type="int" value="2"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="10" name="Mini 133" type="Guardian" gid="22596" x="112" y="96" width="8" height="8"><properties><property name="Color" type="color" value="#ffff0000"/><property name="NightmareOn" type="int" value="2"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="11" name="Mini 134" type="Guardian" gid="22596" x="8" y="88" width="8" height="8"><properties><property name="Color" type="color" value="#ffff0000"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="12" name="Mini 135" type="Guardian" gid="22596" x="88" y="16" width="8" height="8"><properties><property name="Color" type="color" value="#ffff0000"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="13" name="Mini 136" type="Guardian" gid="22596" x="152" y="16" width="8" height="8"><properties><property name="Color" type="color" value="#ffff0000"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="14" name="Mini 137" type="Guardian" gid="22596" x="56" y="72" width="8" height="8"><properties><property name="Color" type="color" value="#ffff0000"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="15" name="Grota 138" type="Guardian" gid="16424" x="120" y="24" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="17" name="Grota 139" type="Guardian" gid="16424" x="120" y="120" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="19" name="Grota 140" type="Guardian" gid="16424" x="8" y="72" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="21" name="Grota 141" type="Guardian" gid="16424" x="232" y="72" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="23" name="Grota 142" type="Guardian" gid="16424" x="176" y="40" width="16" height="16"><properties><property name="Color" type="color" value="#ffff0000"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="25" name="Grota 143" type="Guardian" gid="16424" x="144" y="104" width="16" height="16"><properties><property name="Color" type="color" value="#ffff0000"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="27" name="Grota 144" type="Guardian" gid="16424" x="32" y="56" width="16" height="16"><properties><property name="Color" type="color" value="#ffff0000"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="29" name="Grota 145" type="Guardian" gid="16424" x="56" y="72" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="31" name="Grota 146" type="Guardian" gid="16424" x="184" y="72" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="33" name="Grota 147" type="Guardian" gid="16424" x="104" y="72" width="16" height="16"><properties><property name="Color" type="color" value="#ffff0000"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="7" name="Routes-Nightmare">
+  <object id="16" name="Route Grota 138" type="Route" x="264" y="16"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="15"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -296,0"/></object>
+  <object id="18" name="Route Grota 139" type="Route" x="-32" y="112"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="17"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 296,0"/></object>
+  <object id="20" name="Route Grota 140" type="Route" x="-32" y="64"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="19"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 296,0"/></object>
+  <object id="22" name="Route Grota 141" type="Route" x="-32" y="64"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="21"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 296,0"/></object>
+  <object id="24" name="Route Grota 142" type="Route" x="-32" y="32"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="23"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 296,0"/></object>
+  <object id="26" name="Route Grota 143" type="Route" x="264" y="96"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="25"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -296,0"/></object>
+  <object id="28" name="Route Grota 144" type="Route" x="-32" y="48"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="27"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 296,0"/></object>
+  <object id="30" name="Route Grota 145" type="Route" x="-32" y="64"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="29"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 296,0"/></object>
+  <object id="32" name="Route Grota 146" type="Route" x="-32" y="64"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="31"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 296,0"/></object>
+  <object id="34" name="Route Grota 147" type="Route" x="264" y="64"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="33"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -296,0"/></object>
+ </objectgroup>
+</map>

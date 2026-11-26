@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="8" nextobjectid="43">
+ <properties>
+  <property name="Name" value="Eugene's Lair"/>
+  <property name="Up" value=""/>
+  <property name="Right" value=""/>
+  <property name="Down" value="251.tmx"/>
+  <property name="Left" value="004.tmx"/>
+  <property name="Music" type="int" value="7"/>
+  <property name="WillySuit" type="int" propertytype="WillySuit" value="4"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="6145" source="tiles_hazard.tsx" />
+ <tileset firstgid="10241" source="tiles_conveyor.tsx" />
+ <tileset firstgid="12289" source="collectibles.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+50,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6276,0,0,0,0,0,0,0,0,0,0,50,
+50,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,
+50,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,
+6344,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,
+6346,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6331,0,0,0,0,0,0,50,
+50,4201,4201,4201,4201,4201,4201,4201,4201,4201,4201,4201,4201,4201,0,0,0,0,4201,4201,4201,4201,4201,4201,4201,4201,4201,4201,0,0,0,50,
+50,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4201,4201,50,
+50,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6331,0,0,0,0,0,0,0,0,0,50,
+50,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10282,10282,10282,10282,10282,10282,10282,10282,10282,10282,0,0,0,50,
+50,0,0,0,4201,4201,4201,4201,4201,4201,4201,4201,4201,4201,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,
+50,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,
+50,0,0,4201,4201,4201,4201,4201,4201,4201,4201,4201,4201,4201,0,0,0,0,4201,4201,4201,4201,4201,4201,4201,0,0,0,0,0,4201,50,
+50,0,0,0,0,0,0,0,50,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,
+50,4201,4201,0,0,0,0,0,50,0,0,0,0,0,50,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,
+50,0,0,0,0,6331,0,0,50,0,0,0,0,0,50,0,0,0,50,50,50,50,50,50,6331,6331,0,0,0,0,0,50,
+4201,4201,4201,4201,4201,4201,4201,4201,50,50,50,50,50,50,50,0,0,50,50,50,50,50,50,50,4201,4201,4201,4201,4201,4201,4201,50
+  </data>
+ </layer>
+ <objectgroup id="2" name="Special">
+  <object id="6" name="Open Floor 85" x="128" y="124" width="8" height="8"><properties><property name="Action" propertytype="Action" value="StartGuardian"/><property name="Name" value="jsw3_gate_R115_85"/><property name="RearmOnRoomExit" type="bool" value="true"/><property name="Target" type="object" value="4"/><property name="TriggerType" propertytype="TriggerType" value="RoomAllCollected"/></properties></object>
+ </objectgroup>
+ <objectgroup id="3" name="Collectables">
+  <object id="1" gid="12833" x="232" y="64" width="8" height="8" />
+  <object id="2" gid="12833" x="240" y="16" width="8" height="8" />
+  <object id="3" gid="12833" x="56" y="104" width="8" height="8" />
+ </objectgroup>
+ <objectgroup id="4" name="Enemies">
+  <object id="4" name="Floor 85" type="Guardian" gid="22643" x="120" y="128" width="16" height="8"><properties><property name="Color" type="color" value="#ffffffff"/><property name="Flags" propertytype="GuardianFlags" value="START_FROZEN_L"/></properties></object>
+  <object id="7" name="Eugene 86" type="Guardian" gid="14415" x="120" y="16" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/></properties></object>
+  <object id="9" name="Carsie 87" type="Guardian" gid="14437" x="96" y="40" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/></properties></object>
+  <object id="11" name="Carsie 88" type="Guardian" gid="14437" x="32" y="72" width="16" height="16"><properties><property name="Color" type="color" value="#ff0000ff"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="5" name="Route Floor 85" type="Route" x="128" y="124"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="4"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="2"/></properties><polyline points="0,0 -48,0"/></object>
+  <object id="8" name="Route Eugene 86" type="Route" x="128" y="0"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="7"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,104"/></object>
+  <object id="10" name="Route Carsie 87" type="Route" x="114" y="32"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="9"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -108,0"/></object>
+  <object id="12" name="Route Carsie 88" type="Route" x="30" y="64"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="11"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 84,0"/></object>
+ </objectgroup>
+</map>

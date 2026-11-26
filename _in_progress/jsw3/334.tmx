@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="9" nextobjectid="31">
+ <properties>
+  <property name="Name" value="Twisting And Turning"/>
+  <property name="Up" value="153.tmx"/>
+  <property name="Right" value="288.tmx"/>
+  <property name="Down" value="170.tmx"/>
+  <property name="Left" value=""/>
+  <property name="Music" type="int" value="5"/>
+ </properties>
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="8193" source="tiles_decoration.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="8" name="Background" width="32" height="16">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8233,8233,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8233,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8233,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,8233,0,0,0,0,0,8233,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8233,0,0,0,0,0,0,0,0,8233,8233,
+0,0,0,0,0,0,0,8233,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8233,0,0,0,0,0,0,
+0,0,0,0,0,0,0,8233,0,0,0,0,0,0,0,0,0,0,0,8233,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,8233,0,0,0,0,8233,0,0,0,8233,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,8233,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,8233,8233,0,0,8233,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+  </data>
+ </layer>
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,8240,8233,8233,8233,8233,8233,8243,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,8233,8233,8233,8233,8233,8233,8233,8243,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,8247,8233,8233,8233,8233,8233,8233,8233,8233,8243,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,8233,8237,0,8240,4189,4189,8233,8233,8233,8233,8243,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,8240,0,0,0,8240,8233,8233,8233,8233,8233,8233,8237,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8247,8243,8247,8233,8233,8233,8233,4189,8233,8243,0,0,0,0,8247,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8247,8233,4189,8233,8233,8233,8233,8233,8233,8233,8233,8233,8233,8233,8233,8243,0,
+0,0,0,0,0,0,0,0,0,0,8240,8243,0,8247,8233,8233,8233,8233,8233,8237,0,0,0,0,0,0,0,0,0,0,8240,8233,
+0,0,0,0,0,0,8240,4189,8243,8247,8233,8233,8233,4189,8233,8233,8233,8233,8233,8243,0,0,0,0,0,0,0,0,0,0,8247,8233,
+0,0,0,0,0,0,0,8240,8233,8233,8233,8233,8233,8233,8233,8233,8233,8233,8233,8233,8233,4189,8233,8233,8233,8233,8233,8233,8233,8233,4189,4189,
+0,0,0,0,0,0,8240,4189,8237,0,0,0,0,0,0,0,0,8240,8233,8237,0,0,0,0,8240,4189,8237,0,0,0,8240,8233,
+0,0,0,0,0,0,0,4189,8243,0,0,0,0,0,0,0,0,8247,8233,4189,8237,0,0,0,0,8240,8243,0,0,0,0,0,
+0,0,0,0,0,0,0,4189,8233,8233,8233,8233,4189,8233,8233,8233,4189,8233,8237,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,4189,8233,8233,8233,8233,8233,8233,8237,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,8240,8233,8233,8233,8233,8233,8233,8243,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,8233,8233,4189,4189,8233,8233,4189,8243,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+  </data>
+ </layer>
+ <objectgroup id="2" name="Special">
+  <object id="1" name="Testament 93" type="Decoration" gid="16484" x="80" y="120" width="16" height="16"></object>
+ </objectgroup>
+ <objectgroup id="4" name="Enemies">
+  <object id="2" name="Nhardin 73" type="Guardian" gid="22635" x="40" y="56" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/></properties></object>
+  <object id="4" name="Plou 74" type="Guardian" gid="16455" x="192" y="72" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="6" name="Plou 75" type="Guardian" gid="16455" x="80" y="96" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="3" name="Route Nhardin 73" type="Route" x="0" y="48"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="2"/><property name="Speed" type="int" propertytype="Speed" value="8"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 96,0"/></object>
+  <object id="5" name="Route Plou 74" type="Route" x="242" y="64"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="4"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -84,0"/></object>
+  <object id="7" name="Route Plou 75" type="Route" x="70" y="88"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="6"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 68,0"/></object>
+ </objectgroup>
+</map>

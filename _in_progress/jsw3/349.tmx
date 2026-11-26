@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="8" nextobjectid="48">
+ <properties>
+  <property name="Name" value="The Warehouse"/>
+  <property name="Up" value="010.tmx"/>
+  <property name="Right" value="290.tmx"/>
+  <property name="Down" value=""/>
+  <property name="Left" value=""/>
+  <property name="Music" type="int" value="7"/>
+  <property name="WillySuit" type="int" propertytype="WillySuit" value="4"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="6145" source="tiles_hazard.tsx" />
+ <tileset firstgid="10241" source="tiles_conveyor.tsx" />
+ <tileset firstgid="12289" source="collectibles.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+174,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,174,
+174,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,174,
+174,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,174,
+174,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,174,
+174,0,0,0,0,6331,0,0,0,6331,0,0,0,0,6331,6331,0,0,0,0,0,6331,0,0,6331,0,0,0,0,0,0,174,
+174,4335,4335,4335,4335,4335,4335,4335,4335,4335,0,0,4335,4335,4335,4335,4335,4335,4335,0,0,4335,4335,4335,4335,4335,4335,0,0,0,0,174,
+174,4335,4335,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,174,
+174,4335,4335,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6219,0,0,0,0,174,
+174,4335,4335,0,0,0,0,0,0,0,0,0,0,0,10329,10329,10329,10329,6219,0,0,4335,4335,4335,4335,4335,4335,0,0,0,0,174,
+174,4335,4335,0,0,4335,4335,4335,0,0,0,0,0,4335,4335,4335,4335,4335,4335,0,0,0,0,0,0,0,0,0,0,4335,4335,174,
+174,4335,4335,0,0,4335,4335,4335,0,0,0,0,4335,4335,4335,4335,4335,4335,4335,0,4335,4335,6219,4335,4335,4335,4335,0,0,4335,4335,174,
+174,4335,4335,0,0,0,4335,4335,4335,6219,0,0,4335,4335,4335,4335,4335,4335,4335,4335,4335,4335,4335,4335,4335,4335,4335,0,0,4335,4335,174,
+174,0,4335,0,0,4335,4335,4335,4335,4335,0,0,4335,4335,4335,4335,4335,4335,4335,6219,4335,4335,4335,4335,4335,4335,4335,0,0,4335,4335,174,
+174,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6344,
+174,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4319,4319,0,0,6346,
+174,4319,4319,4319,4319,4319,4319,4319,4319,4319,4319,4319,4319,4319,4319,4319,4319,4319,4319,4319,4319,4319,4319,4319,4319,4319,4319,4319,4319,4319,4319,4319
+  </data>
+ </layer>
+ <objectgroup id="2" name="Special">
+  <object id="1" name="Testament 116" type="Decoration" gid="16484" x="16" y="40" width="16" height="16"></object>
+  <object id="47" name="Open Lift 89" x="248" y="44" width="8" height="8"><properties><property name="Action" propertytype="Action" value="StartGuardian"/><property name="Name" value="jsw3_gate_R349_89"/><property name="RearmOnRoomExit" type="bool" value="true"/><property name="Target" type="object" value="45"/><property name="TriggerType" propertytype="TriggerType" value="RoomAllCollected"/></properties></object>
+ </objectgroup>
+ <objectgroup id="3" name="Collectables">
+  <object id="2" gid="12625" x="8" y="8" width="8" height="8" />
+  <object id="3" gid="12625" x="8" y="104" width="8" height="8" />
+  <object id="4" gid="12625" x="152" y="88" width="8" height="8" />
+ </objectgroup>
+ <objectgroup id="4" name="Enemies">
+  <object id="5" name="Pynsette 91" type="Guardian" gid="14343" x="40" y="120" width="16" height="16"><properties><property name="Color" type="color" value="#ffff0000"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="7" name="Pynsette 92" type="Guardian" gid="14343" x="96" y="120" width="16" height="16"><properties><property name="Color" type="color" value="#ffFF00FF"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="9" name="Predene 93" type="Guardian" gid="14424" x="24" y="88" width="16" height="16"><properties><property name="Color" type="color" value="#ff0000ff"/></properties></object>
+  <object id="11" name="Predene 94" type="Guardian" gid="14424" x="80" y="80" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/></properties></object>
+  <object id="13" name="Predene 95" type="Guardian" gid="14424" x="152" y="64" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/></properties></object>
+  <object id="15" name="Predene 96" type="Guardian" gid="14424" x="216" y="24" width="16" height="16"><properties><property name="Color" type="color" value="#ffff00ff"/></properties></object>
+  <object id="45" name="Lift 89" type="Guardian" gid="14407" x="240" y="48" width="16" height="8"><properties><property name="Flags" propertytype="GuardianFlags" value="START_FROZEN_L"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="6" name="Route Pynsette 91" type="Route" x="12" y="112"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="5"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 68,0"/></object>
+  <object id="8" name="Route Pynsette 92" type="Route" x="96" y="112"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="7"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 110,0"/></object>
+  <object id="10" name="Route Predene 93" type="Route" x="32" y="48"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="9"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,68"/></object>
+  <object id="12" name="Route Predene 94" type="Route" x="88" y="116"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="11"/><property name="Speed" type="int" propertytype="Speed" value="6"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,-112"/></object>
+  <object id="14" name="Route Predene 95" type="Route" x="160" y="0"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="13"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,80"/></object>
+  <object id="16" name="Route Predene 96" type="Route" x="224" y="4"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="15"/><property name="Speed" type="int" propertytype="Speed" value="8"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,104"/></object>
+  <object id="46" name="Route Lift 89" type="Route" x="248" y="44"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="45"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="2"/></properties><polyline points="0,0 0,-8"/></object>
+ </objectgroup>
+</map>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="9" nextobjectid="43">
+ <properties>
+  <property name="Name" value="The Security Guard"/>
+  <property name="Up" value="127.tmx"/>
+  <property name="Right" value="105.tmx"/>
+  <property name="Down" value="147.tmx"/>
+  <property name="Left" value="102.tmx"/>
+  <property name="Music" type="int" value="1"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="2049" source="tiles_stairs.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="8193" source="tiles_decoration.tsx" />
+ <tileset firstgid="10241" source="tiles_conveyor.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+90,2230,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+90,90,2230,0,0,0,0,0,0,0,8193,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+90,90,90,2230,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+90,90,90,90,2230,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+90,90,90,90,90,2230,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+90,90,90,90,90,90,2118,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+90,90,90,0,0,0,0,2118,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+90,90,90,0,0,0,0,0,2118,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+90,90,90,0,0,4134,4134,4134,4134,4134,4134,0,0,4134,0,0,4134,0,0,4134,4134,4134,4134,0,0,4134,4134,4134,4134,4134,4134,4134,
+90,90,90,0,0,90,90,90,90,90,90,0,0,90,0,0,90,0,0,90,90,90,90,0,0,90,90,90,90,90,90,90,
+243,0,0,0,0,0,0,0,90,90,90,0,0,90,0,0,90,0,0,90,90,90,90,0,0,90,90,90,90,90,90,90,
+243,0,0,0,0,0,0,0,90,90,90,0,0,90,0,0,90,0,0,90,90,90,90,0,0,90,90,0,0,0,0,0,
+0,0,0,0,0,0,0,0,90,90,90,0,0,90,0,0,90,0,0,90,90,90,90,0,0,90,90,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10253,10253,10253,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,90,90,90,
+90,90,0,0,0,0,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90
+  </data>
+ </layer>
+ <objectgroup id="2" name="Special">
+  <object id="1" name="Vault 78" type="Decoration" gid="16495" x="0" y="120" width="8" height="24"><properties><property name="Color" type="color" value="#ffFFFF00"/><property name="SwitchOpen" value="jsw3_sw_Vault"/></properties></object>
+ </objectgroup>
+ <objectgroup id="8" name="Special-Switched">
+  <object id="42" gid="243" x="0" y="112" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_sw_Vault"/></properties></object>
+ </objectgroup>
+ <objectgroup id="4" name="Enemies">
+  <object id="2" name="Ornstein 73" type="Guardian" gid="2147498033" x="88" y="100" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/></properties></object>
+  <object id="4" name="Ornstein 74" type="Guardian" gid="2147498033" x="112" y="82" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/></properties></object>
+  <object id="6" name="Ornstein 75" type="Guardian" gid="2147498033" x="136" y="72" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/></properties></object>
+  <object id="8" name="Ornstein 76" type="Guardian" gid="2147498033" x="184" y="100" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="3" name="Route Ornstein 73" type="Route" x="96" y="44"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="2"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,76"/></object>
+  <object id="5" name="Route Ornstein 74" type="Route" x="120" y="40"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="4"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,80"/></object>
+  <object id="7" name="Route Ornstein 75" type="Route" x="144" y="48"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="6"/><property name="Speed" type="int" propertytype="Speed" value="8"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,64"/></object>
+  <object id="9" name="Route Ornstein 76" type="Route" x="192" y="44"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="8"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,76"/></object>
+ </objectgroup>
+</map>
