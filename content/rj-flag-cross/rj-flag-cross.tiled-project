@@ -107,6 +107,11 @@
             "name": "MapCode",
             "type": "string",
             "value": "RJFC"
+        },
+        {
+            "name": "MapVersion",
+            "type": "int",
+            "value": 1
         }
     ],
     "propertyTypes": [

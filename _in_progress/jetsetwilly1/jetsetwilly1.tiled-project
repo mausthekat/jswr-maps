@@ -107,6 +107,11 @@
             "name": "MapCode",
             "type": "string",
             "value": "0JSC"
+        },
+        {
+            "name": "MapVersion",
+            "type": "int",
+            "value": 1
         }
     ],
     "propertyTypes": [

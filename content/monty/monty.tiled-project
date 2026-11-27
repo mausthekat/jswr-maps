@@ -107,6 +107,11 @@
             "name": "MapCode",
             "type": "string",
             "value": "MNTY"
+        },
+        {
+            "name": "MapVersion",
+            "type": "int",
+            "value": 1
         }
     ],
     "propertyTypes": [

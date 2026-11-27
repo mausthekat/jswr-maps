@@ -18,6 +18,11 @@
             "value": ""
         },
         {
+            "name": "MapVersion",
+            "type": "int",
+            "value": 1
+        },
+        {
             "name": "Author",
             "type": "string",
             "value": ""

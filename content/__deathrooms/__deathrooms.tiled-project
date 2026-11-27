@@ -107,6 +107,11 @@
             "propertytype": "Tune",
             "type": "int",
             "value": 17
+        },
+        {
+            "name": "MapVersion",
+            "type": "int",
+            "value": 1
         }
     ],
     "propertyTypes": [

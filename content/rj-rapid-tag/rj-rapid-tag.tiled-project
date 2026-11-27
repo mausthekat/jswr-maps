@@ -114,6 +114,11 @@
             "name": "MapCode",
             "type": "string",
             "value": "RJRT"
+        },
+        {
+            "name": "MapVersion",
+            "type": "int",
+            "value": 1
         }
     ],
     "propertyTypes": [
