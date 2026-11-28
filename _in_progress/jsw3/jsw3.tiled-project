@@ -51,7 +51,7 @@
         {
             "name": "MapCode",
             "type": "string",
-            "value": "3JSO"
+            "value": "3JSW"
         },
         {
             "name": "MapName",
@@ -62,7 +62,7 @@
             "name": "MovementType",
             "propertytype": "MovementType",
             "type": "int",
-            "value": 0
+            "value": 3
         },
         {
             "name": "OriginalArrows",
@@ -95,7 +95,7 @@
         {
             "name": "SoftLifts",
             "type": "bool",
-            "value": true
+            "value": false
         },
         {
             "name": "SpStartingLives",
@@ -107,6 +107,11 @@
             "propertytype": "Tune",
             "type": "int",
             "value": 18
+        },
+        {
+            "name": "MapVersion",
+            "type": "int",
+            "value": 1
         }
     ],
     "propertyTypes": [
@@ -227,7 +232,8 @@
             "values": [
                 "JSWR",
                 "JSW2",
-                "JSW1"
+                "JSW1",
+                "JSW3"
             ],
             "valuesAsFlags": false
         },
@@ -620,6 +626,19 @@
                 "1",
                 "2",
                 "3"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "id": 29,
+            "name": "EntryEdge",
+            "storageType": "string",
+            "type": "enum",
+            "values": [
+                "Left",
+                "Right",
+                "Top",
+                "Bottom"
             ],
             "valuesAsFlags": false
         }

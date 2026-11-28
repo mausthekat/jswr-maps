@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="8" nextobjectid="51">
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="8" nextobjectid="54">
  <properties>
   <property name="Name" value="The Lift - Second Floor"/>
   <property name="Up" value="185.tmx"/>
@@ -37,7 +37,7 @@
   </data>
  </layer>
  <objectgroup id="2" name="Special">
-  <object id="49" name="Start Lift 73" x="168" y="120" width="8" height="8"><properties><property name="Action" propertytype="Action" value="StartGuardian"/><property name="Name" value="jsw3_lift_R184_73"/><property name="Target" type="object" value="48"/><property name="TriggerType" propertytype="TriggerType" value="CollisionWith"/><property name="WholeRoom" type="bool" value="true"/><property name="DependsOnAll" value="jsw3_sw_Lift1,jsw3_sw_Lift2"/><property name="RearmOnRoomExit" type="bool" value="true"/></properties></object>
+  <object id="51" name="Rising Lift 73" x="168" y="120" width="16" height="8"><properties><property name="Action" propertytype="Action" value="Complete"/><property name="EnteredFrom" propertytype="EntryEdge" value="Bottom"/><property name="Name" value="jsw3_rising_R184"/><property name="RearmOnRoomExit" type="bool" value="true"/><property name="SessionType" type="int" propertytype="SessionType" value="1"/><property name="TriggerType" propertytype="TriggerType" value="CollisionWith"/><property name="WholeRoom" type="bool" value="true"/></properties></object>
  </objectgroup>
  <objectgroup id="3" name="Collectables">
   <object id="1" gid="12293" x="240" y="16" width="8" height="8" />
@@ -45,12 +45,15 @@
  <objectgroup id="4" name="Enemies">
   <object id="2" name="Bocrejya 74" type="Guardian" gid="16397" x="80" y="104" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="false"/></properties></object>
   <object id="41" name="Bocrejya 117" type="Guardian" gid="16397" x="208" y="40" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="false"/></properties></object>
-  <object id="48" name="Lift 73" type="Guardian" gid="14407" x="168" y="128" width="16" height="8"><properties><property name="Flags" propertytype="GuardianFlags" value="START_FROZEN_L"/></properties></object>
+  <object id="48" name="Lift 73" type="Guardian" gid="14407" x="168" y="24" width="16" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Lift1,jsw3_sw_Lift2"/><property name="SwitchOpen" value="jsw3_rising_R184"/></properties></object>
+  <object id="49" name="Lift 73 parked" type="Guardian" gid="14407" x="168" y="128" width="16" height="8"><properties><property name="SwitchOpen" value="jsw3_sw_Lift1,jsw3_sw_Lift2"/></properties></object>
+  <object id="50" name="Lift 73 rising" type="Guardian" gid="14407" x="168" y="129" width="16" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Lift1,jsw3_sw_Lift2,jsw3_rising_R184"/></properties></object>
  </objectgroup>
  <objectgroup color="#00ffff" id="5" name="Routes">
   <object id="3" name="Route Bocrejya 74" type="Route" x="88" y="120"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="2"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,-48"/></object>
   <object id="42" name="Route Bocrejya 117" type="Route" x="216" y="0"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="41"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,48"/></object>
-  <object id="50" name="Route Lift 73" type="Route" x="176" y="0"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="48"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,136"/></object>
+  <object id="52" name="Route Lift 73" type="Route" x="176" y="0"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="48"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,136"/></object>
+  <object id="53" name="Route Lift 73 rising" type="Route" x="176" y="136"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="50"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,-136"/></object>
  </objectgroup>
  <objectgroup id="6" name="Enemies-Nightmare">
   <object id="4" name="Mini 76" type="Guardian" gid="22552" x="224" y="120" width="8" height="8"><properties><property name="Color" type="color" value="#ff00ffff"/><property name="NightmareOn" type="int" value="2"/><property name="EasyOff" type="bool" value="false"/></properties></object>

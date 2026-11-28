@@ -172,7 +172,8 @@
                 "ALWAYS_DEADLY",
                 "START_FROZEN_L",
                 "FIXED_FACING",
-                "START_FROZEN_R"
+                "START_FROZEN_R",
+                "LIFT"
             ],
             "valuesAsFlags": true
         },
@@ -185,7 +186,8 @@
                 "MIRROR_TRIGGER",
                 "DARK_ROOM",
                 "UNDERWATER",
-                "LOW_GRAVITY"
+                "LOW_GRAVITY",
+                "REVERSE_GRAVITY"
             ],
             "valuesAsFlags": true
         },
@@ -308,7 +310,8 @@
                 "hazard",
                 "decoration",
                 "conveyor",
-                "collapsible"
+                "collapsible",
+                "slope"
             ],
             "valuesAsFlags": false
         },
@@ -444,7 +447,8 @@
             "values": [
                 "JSWR",
                 "JSW2",
-                "JSW1"
+                "JSW1",
+                "JSW3"
             ],
             "valuesAsFlags": false
         },
@@ -620,6 +624,19 @@
                 "1",
                 "2",
                 "3"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "id": 29,
+            "name": "EntryEdge",
+            "storageType": "string",
+            "type": "enum",
+            "values": [
+                "Left",
+                "Right",
+                "Top",
+                "Bottom"
             ],
             "valuesAsFlags": false
         }
