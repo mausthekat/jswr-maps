@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="8" nextobjectid="47">
+ <properties>
+  <property name="Name" value="Dug Scullery"/>
+  <property name="Up" value=""/>
+  <property name="Right" value="075.tmx"/>
+  <property name="Down" value=""/>
+  <property name="Left" value="024.tmx"/>
+  <property name="Music" type="int" value="1"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+206,206,206,206,181,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+206,206,206,181,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+4200,4200,4200,4200,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4200,4200,4200,4200,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+4200,4200,4200,4200,4200,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4200,4200,4200,4200,4200,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+4200,4200,4200,4200,4200,4200,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4200,4200,4200,4200,4200,4200,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200,4200
+  </data>
+ </layer>
+ <objectgroup id="4" name="Enemies">
+  <object id="1" name="Rotel 78" type="Guardian" gid="14349" x="48" y="104" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/></properties></object>
+  <object id="3" name="Kirick 79" type="Guardian" gid="16430" x="192" y="104" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/></properties></object>
+  <object id="5" name="Glastein 80" type="Guardian" gid="14400" x="120" y="64" width="16" height="16"><properties><property name="Color" type="color" value="#ffff0000"/></properties></object>
+  <object id="7" name="Spum 81" type="Guardian" gid="16479" x="128" y="120" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/></properties></object>
+  <object id="37" name="Hover 73" type="Guardian" gid="22531" x="88" y="48" width="16" height="8"><properties><property name="Flags" propertytype="GuardianFlags" value="LIFT"/><property name="CarriesSideways" type="bool" value="true"/></properties></object>
+  <object id="39" name="Hover 74" type="Guardian" gid="22531" x="184" y="48" width="16" height="8"><properties><property name="Flags" propertytype="GuardianFlags" value="LIFT"/><property name="CarriesSideways" type="bool" value="true"/></properties></object>
+  <object id="41" name="Hover 75" type="Guardian" gid="22531" x="72" y="72" width="16" height="8"><properties><property name="Flags" propertytype="GuardianFlags" value="LIFT"/><property name="CarriesSideways" type="bool" value="true"/></properties></object>
+  <object id="43" name="Hover 76" type="Guardian" gid="22531" x="144" y="72" width="16" height="8"><properties><property name="Flags" propertytype="GuardianFlags" value="LIFT"/><property name="CarriesSideways" type="bool" value="true"/></properties></object>
+  <object id="45" name="Hover 77" type="Guardian" gid="22531" x="120" y="96" width="16" height="8"><properties><property name="Flags" propertytype="GuardianFlags" value="LIFT"/><property name="CarriesSideways" type="bool" value="true"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="2" name="Route Rotel 78" type="Route" x="56" y="120"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="1"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,-72"/></object>
+  <object id="4" name="Route Kirick 79" type="Route" x="200" y="120"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="3"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,-72"/></object>
+  <object id="6" name="Route Glastein 80" type="Route" x="128" y="88"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="5"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,-64"/></object>
+  <object id="8" name="Route Spum 81" type="Route" x="64" y="112"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="7"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 128,0"/></object>
+  <object id="38" name="Route Hover 73" type="Route" x="32" y="44"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="37"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 88,0"/></object>
+  <object id="40" name="Route Hover 74" type="Route" x="224" y="44"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="39"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -88,0"/></object>
+  <object id="42" name="Route Hover 75" type="Route" x="120" y="68"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="41"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -56,0"/></object>
+  <object id="44" name="Route Hover 76" type="Route" x="136" y="68"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="43"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 56,0"/></object>
+  <object id="46" name="Route Hover 77" type="Route" x="72" y="92"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="45"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 112,0"/></object>
+ </objectgroup>
+</map>

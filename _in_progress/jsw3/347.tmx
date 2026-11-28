@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="8" nextobjectid="70">
+ <properties>
+  <property name="Name" value="Waiting For A Bus"/>
+  <property name="Up" value=""/>
+  <property name="Right" value="310.tmx"/>
+  <property name="Down" value=""/>
+  <property name="Left" value="193.tmx"/>
+  <property name="Music" type="int" value="6"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="8193" source="tiles_decoration.tsx" />
+ <layer id="6" name="Background" width="32" height="16">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,8214,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,8214,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,8214,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+  </data>
+ </layer>
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,8427,8428,8429,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,8430,8431,8432,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+377,377,377,377,377,377,377,377,377,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+377,377,377,377,377,377,377,377,377,212,233,212,233,212,233,212,233,212,233,212,233,212,233,212,233,212,233,212,233,212,233,212,
+377,377,377,377,377,377,377,377,377,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+  </data>
+ </layer>
+ <objectgroup id="2" name="Special">
+  <object id="1" name="jsw3_bus_region" x="72" y="40" width="184" height="72"><properties><property name="CellsPerTick" type="int" value="1"/><property name="DestRoom" type="int" value="310"/><property name="DestTile" value="13,11"/><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="DurationTicks" type="int" value="124"/><property name="TicksPerCell" type="int" value="3"/></properties></object>
+  <object id="2" name="jsw3_bus_ride" x="70" y="0" width="186" height="128"><properties><property name="Action" propertytype="Action" value="ScrollRegion"/><property name="DependsOnCompletion" value="jsw3_sw_Bus"/><property name="Name" value="jsw3_bus_ride"/><property name="RearmOnRoomExit" type="bool" value="true"/><property name="SessionType" type="int" propertytype="SessionType" value="1"/><property name="Target" type="object" value="1"/><property name="TriggerType" propertytype="TriggerType" value="CollisionWith"/></properties></object>
+  <object id="3" name="jsw3_bus_light_0" x="64" y="80" width="8" height="8"><properties><property name="Action" propertytype="Action" value="HideTile"/><property name="DependsOnCompletion" value="jsw3_sw_Bus"/><property name="RearmOnRoomExit" type="bool" value="true"/><property name="SessionType" type="int" propertytype="SessionType" value="1"/><property name="Target" type="object" value="2"/><property name="TriggerType" propertytype="TriggerType" value="CollisionWith"/></properties></object>
+  <object id="4" name="jsw3_bus_light_1" x="120" y="80" width="8" height="8"><properties><property name="Action" propertytype="Action" value="HideTile"/><property name="DependsOnCompletion" value="jsw3_sw_Bus"/><property name="RearmOnRoomExit" type="bool" value="true"/><property name="SessionType" type="int" propertytype="SessionType" value="1"/><property name="Target" type="object" value="2"/><property name="TriggerType" propertytype="TriggerType" value="CollisionWith"/></properties></object>
+ </objectgroup>
+ <objectgroup id="7" name="Special-Switched">
+  <object id="5" gid="9209" x="72" y="48" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="6" gid="9210" x="80" y="48" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="7" gid="9211" x="88" y="48" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="8" gid="9212" x="96" y="48" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="9" gid="9213" x="104" y="48" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="10" gid="9214" x="112" y="48" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="11" gid="9215" x="72" y="56" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="12" gid="9216" x="80" y="56" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="13" gid="9217" x="88" y="56" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="14" gid="9218" x="96" y="56" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="15" gid="9219" x="104" y="56" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="16" gid="9220" x="112" y="56" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="17" gid="9221" x="72" y="64" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="18" gid="9222" x="80" y="64" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="19" gid="9223" x="88" y="64" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="20" gid="9224" x="96" y="64" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="21" gid="9225" x="104" y="64" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="22" gid="9226" x="112" y="64" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="23" gid="9227" x="72" y="72" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="24" gid="9228" x="80" y="72" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="25" gid="9229" x="88" y="72" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="26" gid="9230" x="96" y="72" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="27" gid="9231" x="104" y="72" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="28" gid="9232" x="112" y="72" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="29" gid="9233" x="72" y="80" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="30" gid="9234" x="80" y="80" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="31" gid="9235" x="88" y="80" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="32" gid="9236" x="96" y="80" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="33" gid="9237" x="104" y="80" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="34" gid="9238" x="112" y="80" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="35" gid="8433" x="40" y="88" width="8" height="8"><properties><property name="Layer" value="Overlay"/><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="36" gid="8434" x="48" y="88" width="8" height="8"><properties><property name="Layer" value="Overlay"/><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="37" gid="156" x="48" y="88" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_sw_Bus"/></properties></object>
+  <object id="38" gid="8435" x="56" y="88" width="8" height="8"><properties><property name="Layer" value="Overlay"/><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="39" gid="8213" x="64" y="88" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="40" gid="9239" x="72" y="88" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="41" gid="9240" x="80" y="88" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="42" gid="9241" x="88" y="88" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="43" gid="9242" x="96" y="88" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="44" gid="9243" x="104" y="88" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="45" gid="9244" x="112" y="88" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="46" gid="8221" x="120" y="88" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="47" gid="8436" x="40" y="96" width="8" height="8"><properties><property name="Layer" value="Overlay"/><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="48" gid="8437" x="48" y="96" width="8" height="8"><properties><property name="Layer" value="Overlay"/><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="49" gid="156" x="48" y="96" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_sw_Bus"/></properties></object>
+  <object id="50" gid="8438" x="56" y="96" width="8" height="8"><properties><property name="Layer" value="Overlay"/><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="51" gid="9245" x="72" y="96" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="52" gid="9246" x="80" y="96" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="53" gid="9247" x="88" y="96" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="54" gid="9248" x="96" y="96" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="55" gid="9249" x="104" y="96" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="56" gid="9250" x="112" y="96" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="57" gid="156" x="48" y="104" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_sw_Bus"/></properties></object>
+  <object id="58" gid="9251" x="72" y="104" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="59" gid="9252" x="80" y="104" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="60" gid="9253" x="88" y="104" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="61" gid="9254" x="96" y="104" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="62" gid="9255" x="104" y="104" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="63" gid="9256" x="112" y="104" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="64" gid="452" x="72" y="112" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="65" gid="453" x="80" y="112" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="66" gid="454" x="88" y="112" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="67" gid="455" x="96" y="112" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="68" gid="456" x="104" y="112" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+  <object id="69" gid="457" x="112" y="112" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Bus"/></properties></object>
+ </objectgroup>
+</map>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="9" nextobjectid="33">
+ <properties>
+  <property name="Name" value="Tree Root"/>
+  <property name="Up" value=""/>
+  <property name="Right" value=""/>
+  <property name="Down" value="302.tmx"/>
+  <property name="Left" value="373.tmx"/>
+  <property name="Music" type="int" value="6"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="2049" source="tiles_stairs.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="6145" source="tiles_hazard.tsx" />
+ <tileset firstgid="8193" source="tiles_decoration.tsx" />
+ <tileset firstgid="10241" source="tiles_conveyor.tsx" />
+ <tileset firstgid="12289" source="collectibles.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+139,139,139,139,0,0,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,
+139,139,139,139,0,0,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,
+139,139,139,139,0,0,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,
+139,139,139,139,0,0,139,139,139,139,0,0,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,
+139,139,139,139,0,0,139,392,392,392,0,0,392,392,392,392,0,0,0,0,139,139,0,0,0,0,0,0,0,0,139,139,
+139,139,139,139,0,0,139,392,392,392,0,0,392,392,392,392,0,0,0,0,139,139,0,0,0,0,0,0,0,0,139,139,
+139,139,139,139,0,0,139,139,139,139,0,0,0,0,0,0,0,0,0,0,139,139,0,0,0,0,0,0,0,0,139,139,
+139,139,139,139,0,0,139,139,139,139,0,0,0,0,0,0,0,0,0,0,139,139,0,0,0,0,0,0,0,0,139,139,
+0,0,0,0,0,0,0,0,0,0,4126,4126,0,0,0,0,0,0,0,0,139,139,0,0,0,0,0,0,0,0,139,139,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2204,139,139,
+10277,10277,10277,10277,10277,10277,10277,10277,10277,10277,10277,10277,10277,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2204,139,139,139,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4126,4126,4126,4126,4126,4126,4126,4126,4126,4126,0,0,2204,139,139,139,139,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2094,139,139,139,139,139,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2094,0,0,0,0,139,139,
+0,0,0,0,0,0,6303,0,0,0,0,6303,0,0,0,6303,0,0,0,0,0,6303,0,0,2094,0,0,0,0,0,139,139,
+139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,139,0,0,139,139
+  </data>
+ </layer>
+ <layer id="8" name="Overlay" width="32" height="16">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,8211,8211,8211,0,0,8211,8211,8211,8211,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,8211,8211,8211,0,0,8211,8211,8211,8211,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+  </data>
+ </layer>
+ <objectgroup id="2" name="Special">
+  <object id="1" name="Testament 100" type="Decoration" gid="16484" x="16" y="120" width="16" height="16"></object>
+ </objectgroup>
+ <objectgroup id="3" name="Collectables">
+  <object id="2" gid="12801" x="80" y="32" width="8" height="8" />
+  <object id="3" gid="12801" x="232" y="40" width="8" height="8" />
+ </objectgroup>
+ <objectgroup id="4" name="Enemies">
+  <object id="4" name="Raddigun 79" type="Guardian" gid="14358" x="32" y="42" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/></properties></object>
+  <object id="6" name="Graig 80" type="Guardian" gid="14364" x="104" y="76" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/></properties></object>
+  <object id="8" name="Glastein 81" type="Guardian" gid="14400" x="200" y="92" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/></properties></object>
+  <object id="10" name="Marakhi 82" type="Guardian" gid="14351" x="152" y="88" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="5" name="Route Raddigun 79" type="Route" x="40" y="80"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="4"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,-80"/></object>
+  <object id="7" name="Route Graig 80" type="Route" x="112" y="48"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="6"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,64"/></object>
+  <object id="9" name="Route Glastein 81" type="Route" x="208" y="32"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="8"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,64"/></object>
+  <object id="11" name="Route Marakhi 82" type="Route" x="118" y="80"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="10"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 84,0"/></object>
+ </objectgroup>
+</map>

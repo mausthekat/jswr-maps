@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="8" nextobjectid="35">
+ <properties>
+  <property name="Name" value="Main Entrance (The Sewer)"/>
+  <property name="Up" value="239.tmx"/>
+  <property name="Right" value="234.tmx"/>
+  <property name="Down" value=""/>
+  <property name="Left" value="213.tmx"/>
+  <property name="Music" type="int" value="4"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="12289" source="collectibles.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,262,0,0,216,216,216,216,216,216,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,216,216,216,216,216,216,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,216,4311,4329,4348,4292,216,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,216,4381,0,0,4364,216,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,216,0,0,0,0,216,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4292,216,0,0,0,0,216,
+216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,0,0,0,0,0,0,0,0,216,
+0,0,4348,4292,216,216,216,4311,4329,0,4348,4292,216,216,216,4311,4329,0,4348,4292,216,216,216,0,0,0,0,0,0,0,0,0,
+0,0,0,4364,216,216,216,4381,0,0,0,4364,216,216,216,4381,0,0,0,4364,216,216,216,216,0,0,0,0,0,0,0,0,
+0,0,0,0,216,216,216,0,0,0,0,0,216,216,216,0,0,0,0,0,216,216,216,216,216,216,216,0,0,0,4292,216,
+0,0,0,0,216,216,216,0,0,0,0,0,216,216,216,0,0,0,0,0,216,216,216,4311,4329,0,0,0,0,0,4292,216,
+0,0,0,0,216,216,216,0,0,0,0,0,216,216,216,0,0,0,0,0,216,216,216,4381,0,0,0,0,0,0,4292,216,
+0,0,0,0,216,216,216,0,0,0,0,0,216,216,216,0,0,0,0,0,216,216,216,0,0,0,0,0,0,0,4292,216,
+0,0,0,0,216,216,216,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4292,216,
+0,0,0,0,216,216,216,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4292,216,
+216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216
+  </data>
+ </layer>
+ <objectgroup id="2" name="Special">
+  <object id="1" name="Testament 94" type="Decoration" gid="16484" x="168" y="48" width="16" height="16"></object>
+ </objectgroup>
+ <objectgroup id="3" name="Collectables">
+  <object id="2" gid="12581" x="24" y="120" width="8" height="8" />
+ </objectgroup>
+ <objectgroup id="4" name="Enemies">
+  <object id="3" name="Tomble 74" type="Guardian" gid="14350" x="92" y="120" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="true"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="5" name="Aptyx 75" type="Guardian" gid="14374" x="224" y="96" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="4" name="Route Tomble 74" type="Route" x="56" y="112"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="3"/><property name="Speed" type="int" propertytype="Speed" value="12"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 154,0"/></object>
+  <object id="6" name="Route Aptyx 75" type="Route" x="232" y="32"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="5"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,80"/></object>
+ </objectgroup>
+ <objectgroup id="6" name="Enemies-Nightmare">
+  <object id="7" name="Mini 76" type="Guardian" gid="22569" x="80" y="48" width="8" height="8"><properties><property name="Color" type="color" value="#ffffff00"/><property name="NightmareOn" type="int" value="2"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="8" name="Mini 77" type="Guardian" gid="22569" x="160" y="48" width="8" height="8"><properties><property name="Color" type="color" value="#ffffff00"/><property name="NightmareOn" type="int" value="2"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="9" name="Mini 78" type="Guardian" gid="22569" x="96" y="48" width="8" height="8"><properties><property name="Color" type="color" value="#ffffff00"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="10" name="Mini 79" type="Guardian" gid="22569" x="136" y="120" width="8" height="8"><properties><property name="Color" type="color" value="#ffffff00"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="11" name="Mini 80" type="Guardian" gid="22569" x="200" y="120" width="8" height="8"><properties><property name="Color" type="color" value="#ffffff00"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="12" name="Mini 81" type="Guardian" gid="22569" x="208" y="120" width="8" height="8"><properties><property name="Color" type="color" value="#ffffff00"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="13" name="Borbil 82" type="Guardian" gid="16398" x="120" y="48" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="15" name="Borbil 83" type="Guardian" gid="16398" x="32" y="48" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="17" name="Kyoo 84" type="Guardian" gid="16438" x="96" y="24" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="19" name="Kyoo 85" type="Guardian" gid="16438" x="200" y="72" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="21" name="Raddigun 86" type="Guardian" gid="14358" x="224" y="38" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Delay" type="int" value="1"/></properties></object>
+  <object id="23" name="Raddigun 88" type="Guardian" gid="14358" x="80" y="96" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="25" name="Raddigun 89" type="Guardian" gid="14358" x="120" y="104" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="27" name="Raddigun 90" type="Guardian" gid="14358" x="144" y="88" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="29" name="Raddigun 91" type="Guardian" gid="14358" x="56" y="104" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="31" name="Kyoo 92" type="Guardian" gid="16438" x="196" y="100" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="33" name="Raddigun 93" type="Guardian" gid="14358" x="16" y="100" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="7" name="Routes-Nightmare">
+  <object id="14" name="Route Borbil 82" type="Route" x="104" y="40"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="13"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 56,0"/></object>
+  <object id="16" name="Route Borbil 83" type="Route" x="80" y="40"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="15"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -78,0"/></object>
+  <object id="18" name="Route Kyoo 84" type="Route" x="16" y="16"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="17"/><property name="Speed" type="int" propertytype="Speed" value="8"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 168,0"/></object>
+  <object id="20" name="Route Kyoo 85" type="Route" x="244" y="64"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="19"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -48,0"/></object>
+  <object id="22" name="Route Raddigun 86" type="Route" x="232" y="40"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="21"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,-25"/></object>
+  <object id="24" name="Route Raddigun 88" type="Route" x="88" y="120"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="23"/><property name="Speed" type="int" propertytype="Speed" value="8"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,-56"/></object>
+  <object id="26" name="Route Raddigun 89" type="Route" x="128" y="64"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="25"/><property name="Speed" type="int" propertytype="Speed" value="8"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,56"/></object>
+  <object id="28" name="Route Raddigun 90" type="Route" x="152" y="62"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="27"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,54"/></object>
+  <object id="30" name="Route Raddigun 91" type="Route" x="64" y="112"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="29"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,-48"/></object>
+  <object id="32" name="Route Kyoo 92" type="Route" x="244" y="92"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="31"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -56,0"/></object>
+  <object id="34" name="Route Raddigun 93" type="Route" x="24" y="120"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="33"/><property name="Speed" type="int" propertytype="Speed" value="10"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,-56"/></object>
+ </objectgroup>
+</map>

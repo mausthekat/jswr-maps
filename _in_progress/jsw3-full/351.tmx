@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="8" nextobjectid="21">
+ <properties>
+  <property name="Name" value="Washy Time"/>
+  <property name="Up" value=""/>
+  <property name="Right" value="263.tmx"/>
+  <property name="Down" value=""/>
+  <property name="Left" value="162.tmx"/>
+  <property name="Music" type="int" value="4"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="6145" source="tiles_hazard.tsx" />
+ <tileset firstgid="8193" source="tiles_decoration.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+96,96,96,96,96,96,96,96,96,96,96,96,96,96,96,96,96,96,96,96,96,96,96,96,96,96,96,96,96,96,96,96,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9167,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+96,96,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4390,0,0,0,0,0,0,0,0,
+96,96,0,4390,0,0,0,0,0,4390,0,0,0,0,0,0,0,0,4390,0,0,0,0,0,0,0,0,0,0,0,96,96,
+96,96,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,96,96,
+96,96,0,0,0,0,0,0,0,4390,0,0,0,0,0,0,0,0,4390,0,0,0,0,0,0,4390,0,0,0,0,96,96,
+96,96,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,96,96,
+96,96,0,0,0,0,0,0,0,0,0,0,4390,0,0,0,0,0,4390,0,0,0,0,0,0,0,0,4390,0,0,96,96,
+96,96,0,0,0,0,0,4390,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,96,96,
+96,96,0,4390,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4390,0,96,96,
+96,96,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,96,96,
+96,96,0,0,0,0,4390,0,0,0,4390,0,0,0,0,4390,0,0,0,4390,0,0,0,0,4390,0,0,0,0,0,96,96,
+96,96,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,6164,96,96
+  </data>
+ </layer>
+ <objectgroup id="2" name="Special">
+  <object id="1" name="Switch 83" x="144" y="8" width="8" height="8"><properties><property name="Action" propertytype="Action" value="Complete"/><property name="Name" value="jsw3_sw_Water1"/><property name="TriggerType" propertytype="TriggerType" value="CollisionWith"/></properties></object>
+ </objectgroup>
+ <objectgroup id="7" name="Special-Switched">
+  <object id="20" gid="9166" x="144" y="16" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Water1"/></properties></object>
+ </objectgroup>
+ <objectgroup id="4" name="Enemies">
+  <object id="2" name="Unse 74" type="Guardian" gid="14370" x="204" y="80" width="16" height="16"><properties><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="false"/><property name="FreeMove" type="bool" value="true"/><property name="MoveX" type="int" value="0"/><property name="MoveY" type="int" value="-1"/><property name="Speed" type="int" value="4"/><property name="BoundL" type="int" value="-32"/><property name="BoundR" type="int" value="-32"/><property name="BoundT" type="int" value="-6"/><property name="BoundB" type="int" value="118"/><property name="Respawn" type="int" value="39"/></properties></object>
+  <object id="3" name="Unse 75" type="Guardian" gid="14370" x="132" y="128" width="16" height="16"><properties><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="true"/><property name="FreeMove" type="bool" value="true"/><property name="MoveX" type="int" value="0"/><property name="MoveY" type="int" value="-1"/><property name="Speed" type="int" value="4"/><property name="BoundL" type="int" value="-32"/><property name="BoundR" type="int" value="-32"/><property name="BoundT" type="int" value="-6"/><property name="BoundB" type="int" value="118"/><property name="Respawn" type="int" value="24"/></properties></object>
+  <object id="4" name="Unse 76" type="Guardian" gid="14370" x="156" y="24" width="16" height="16"><properties><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="false"/><property name="FreeMove" type="bool" value="true"/><property name="MoveX" type="int" value="0"/><property name="MoveY" type="int" value="-1"/><property name="Speed" type="int" value="4"/><property name="BoundL" type="int" value="-32"/><property name="BoundR" type="int" value="-32"/><property name="BoundT" type="int" value="-6"/><property name="BoundB" type="int" value="118"/><property name="Respawn" type="int" value="19"/></properties></object>
+  <object id="5" name="Unse 77" type="Guardian" gid="14370" x="36" y="56" width="16" height="16"><properties><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="false"/><property name="FreeMove" type="bool" value="true"/><property name="MoveX" type="int" value="0"/><property name="MoveY" type="int" value="-1"/><property name="Speed" type="int" value="4"/><property name="BoundL" type="int" value="-32"/><property name="BoundR" type="int" value="-32"/><property name="BoundT" type="int" value="-6"/><property name="BoundB" type="int" value="118"/><property name="Respawn" type="int" value="11"/></properties></object>
+  <object id="6" name="Unse 79" type="Guardian" gid="14370" x="84" y="0" width="16" height="16"><properties><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="false"/><property name="FreeMove" type="bool" value="true"/><property name="MoveX" type="int" value="0"/><property name="MoveY" type="int" value="-1"/><property name="Speed" type="int" value="4"/><property name="BoundL" type="int" value="-32"/><property name="BoundR" type="int" value="-32"/><property name="BoundT" type="int" value="-6"/><property name="BoundB" type="int" value="118"/><property name="Respawn" type="int" value="50"/></properties></object>
+  <object id="7" name="Unse 80" type="Guardian" gid="14370" x="172" y="0" width="16" height="16"><properties><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="true"/><property name="FreeMove" type="bool" value="true"/><property name="MoveX" type="int" value="0"/><property name="MoveY" type="int" value="-1"/><property name="Speed" type="int" value="4"/><property name="BoundL" type="int" value="-32"/><property name="BoundR" type="int" value="-32"/><property name="BoundT" type="int" value="-6"/><property name="BoundB" type="int" value="118"/><property name="Respawn" type="int" value="46"/></properties></object>
+  <object id="8" name="Unse 81" type="Guardian" gid="14370" x="108" y="72" width="16" height="16"><properties><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="false"/><property name="FreeMove" type="bool" value="true"/><property name="MoveX" type="int" value="0"/><property name="MoveY" type="int" value="-1"/><property name="Speed" type="int" value="4"/><property name="BoundL" type="int" value="-32"/><property name="BoundR" type="int" value="-32"/><property name="BoundT" type="int" value="-6"/><property name="BoundB" type="int" value="118"/><property name="Respawn" type="int" value="40"/></properties></object>
+  <object id="9" name="Unse 82" type="Guardian" gid="14370" x="60" y="104" width="16" height="16"><properties><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="true"/><property name="FreeMove" type="bool" value="true"/><property name="MoveX" type="int" value="0"/><property name="MoveY" type="int" value="-1"/><property name="Speed" type="int" value="4"/><property name="BoundL" type="int" value="-32"/><property name="BoundR" type="int" value="-32"/><property name="BoundT" type="int" value="-6"/><property name="BoundB" type="int" value="118"/><property name="Respawn" type="int" value="5"/></properties></object>
+ </objectgroup>
+ <objectgroup id="5" name="Enemies-Nightmare">
+  <object id="10" name="Koek 84" type="Guardian" gid="14381" x="168" y="80" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="MoveX" type="float" value="1.5"/><property name="MoveY" type="int" value="1"/><property name="Speed" type="int" value="4"/><property name="BoundL" type="int" value="16"/><property name="BoundR" type="int" value="224"/><property name="BoundT" type="int" value="8"/><property name="BoundB" type="int" value="104"/></properties></object>
+  <object id="11" name="Koek 85" type="Guardian" gid="14381" x="64" y="40" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="13" name="Koek 86" type="Guardian" gid="14381" x="112" y="104" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="MoveX" type="int" value="-2"/><property name="MoveY" type="float" value="-1.5"/><property name="Speed" type="int" value="4"/><property name="BoundL" type="int" value="16"/><property name="BoundR" type="int" value="224"/><property name="BoundT" type="int" value="8"/><property name="BoundB" type="int" value="104"/></properties></object>
+  <object id="14" name="Malooma 87" type="Guardian" gid="14394" x="200" y="48" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="16" name="Malooma 88" type="Guardian" gid="14394" x="120" y="40" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="18" name="Malooma 89" type="Guardian" gid="14394" x="32" y="88" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="6" name="Routes-Nightmare">
+  <object id="12" name="Route Koek 85" type="Route" x="72" y="32"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="11"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="3"/></properties><polyline points="0,0 -48,48 -16,80 80,-16 160,64 144,80 48,-16 -48,80 48,-16 144,80 160,64 80,-16 -16,80 -48,48 16,-16 112,80 160,32 112,-16 16,80 -48,16 -16,-16 80,80 160,0 144,-16 48,80 -48,-16 48,80 144,-16 160,0 80,80 -16,-16 -48,16 16,80 112,-16 160,32 112,80 16,-16"/></object>
+  <object id="15" name="Route Malooma 87" type="Route" x="208" y="40"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="14"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="3"/></properties><polyline points="0,0 -24,-24 -120,72 -184,8 -152,-24 -56,72 24,-8 8,-24 -88,72 -184,-24 -88,72 8,-24 24,-8 -56,72 -152,-24 -184,8 -120,72 -24,-24 24,24 -24,72 -120,-24 -184,40 -152,72 -56,-24 24,56 8,72 -88,-24 -184,72 -88,-24 8,72 24,56 -56,-24 -152,72 -184,40 -120,-24 -24,72 24,24"/></object>
+  <object id="17" name="Route Malooma 88" type="Route" x="128" y="32"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="16"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="3"/></properties><polyline points="0,0 -80,80 -104,56 -32,-16 64,80 104,40 48,-16 -48,80 -104,24 -64,-16 32,80 104,8 80,-16 -16,80 -104,-8 -96,-16 0,80 96,-16 104,-8 16,80 -80,-16 -104,8 -32,80 64,-16 104,24 48,80 -48,-16 -104,40 -64,80 32,-16 104,56 80,80 -16,-16 -104,72 -96,80 0,-16 96,80 104,72 16,-16"/></object>
+  <object id="19" name="Route Malooma 89" type="Route" x="40" y="80"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="18"/><property name="Speed" type="int" propertytype="Speed" value="6"/><property name="Traversal" type="int" propertytype="Traversal" value="3"/></properties><polyline points="0,0 64,-64 160,32 192,0 128,-64 32,32 -16,-16 32,-64 128,32 192,-32 160,-64 64,32 -16,-48 0,-64 96,32 192,-64 96,32 0,-64 -16,-48 64,32 160,-64 192,-32 128,32 32,-64 -16,-16 32,32 128,-64 192,0 160,32 64,-64 -16,16 0,32 96,-64 192,32 96,-64 0,32 -16,16"/></object>
+ </objectgroup>
+</map>

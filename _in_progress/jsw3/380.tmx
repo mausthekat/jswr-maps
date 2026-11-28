@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="8" nextobjectid="20">
+ <properties>
+  <property name="Name" value="Wonga's Spillage Tray"/>
+  <property name="Up" value="375.tmx"/>
+  <property name="Right" value="374.tmx"/>
+  <property name="Down" value="222.tmx"/>
+  <property name="Left" value=""/>
+  <property name="Music" type="int" value="4"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="2049" source="tiles_stairs.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+77,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+77,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+77,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+77,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+77,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+77,0,0,0,0,0,0,0,0,0,0,0,0,77,0,0,0,0,0,77,0,0,0,0,0,0,0,0,0,0,0,0,
+77,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+77,0,0,0,0,0,0,0,0,0,77,77,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+77,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+77,0,0,0,0,0,77,77,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+77,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+77,0,0,0,0,0,0,0,0,0,77,77,0,0,0,0,2192,292,2243,0,0,0,0,0,0,0,0,0,0,0,0,0,
+77,0,0,0,0,0,2192,292,2243,0,0,0,0,2192,292,292,292,292,292,2243,0,0,0,0,2192,292,2243,0,0,0,0,77,
+77,0,0,0,0,2192,292,292,292,2243,0,0,2192,292,292,292,292,292,292,292,292,292,292,292,292,292,292,2243,0,0,0,77,
+77,0,0,0,2192,292,292,292,292,292,292,292,292,292,292,292,292,292,292,292,292,292,292,292,292,292,292,292,2243,0,0,77,
+77,0,0,2192,77,77,77,77,77,77,77,77,77,77,77,77,77,77,77,77,77,77,77,77,77,77,77,77,77,77,77,77
+  </data>
+ </layer>
+ <objectgroup id="4" name="Enemies">
+  <object id="11" name="Vurgyre 73" type="Guardian" gid="14360" x="48" y="25" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/></properties></object>
+  <object id="13" name="Vurgyre 74" type="Guardian" gid="14360" x="80" y="54" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="12" name="Route Vurgyre 73" type="Route" x="56" y="0"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="11"/><property name="Speed" type="int" propertytype="Speed" value="6"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,70"/></object>
+  <object id="14" name="Route Vurgyre 74" type="Route" x="88" y="56"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="13"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,-56"/></object>
+ </objectgroup>
+</map>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="8" nextobjectid="50">
+ <properties>
+  <property name="Name" value="Inside The Gigatree"/>
+  <property name="Up" value="208.tmx"/>
+  <property name="Right" value="206.tmx"/>
+  <property name="Down" value="017.tmx"/>
+  <property name="Left" value="273.tmx"/>
+  <property name="Music" type="int" value="6"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="2049" source="tiles_stairs.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,8,0,0,0,0,4338,4338,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4338,8,8,8,8,8,8,8,2133,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,4338,4338,0,0,8,0,0,0,0,0,0,0,2133,0,0,0,0,0,
+8,8,8,8,8,8,8,8,8,8,8,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,0,2133,0,0,0,0,
+0,4401,0,0,4401,0,0,4401,0,0,8,4338,0,0,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,4401,0,0,4401,0,0,4401,0,0,8,0,0,0,0,0,4338,4338,8,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,4401,0,0,4401,0,0,4401,0,0,8,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,4401,0,0,4401,0,0,4401,0,0,8,0,0,0,4338,4338,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,4401,0,0,4401,0,0,4401,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,4401,0,0,4401,0,0,4401,0,0,8,4338,0,0,0,0,0,0,8,8,8,8,8,8,8,8,8,8,8,8,8,8,
+0,4401,0,0,4401,0,0,4401,0,0,8,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,4401,0,0,4401,0,0,4401,0,0,8,0,0,0,0,0,4338,4338,8,0,0,0,0,0,0,0,0,0,0,0,0,0
+  </data>
+ </layer>
+ <objectgroup id="4" name="Enemies">
+  <object id="1" name="Belial 73" type="Guardian" gid="14398" x="16" y="100" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/></properties></object>
+  <object id="3" name="Belial 74" type="Guardian" gid="14398" x="40" y="100" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/></properties></object>
+  <object id="5" name="Belial 75" type="Guardian" gid="14398" x="64" y="100" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/></properties></object>
+  <object id="7" name="Deb 76" type="Guardian" gid="14347" x="144" y="40" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="9" name="Graig 77" type="Guardian" gid="14364" x="96" y="52" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/></properties></object>
+  <object id="11" name="Pluck 78" type="Guardian" gid="14368" x="40" y="56" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/></properties></object>
+  <object id="13" name="Pluck 79" type="Guardian" gid="14368" x="208" y="104" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="2" name="Route Belial 73" type="Route" x="24" y="64"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="1"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,64"/></object>
+  <object id="4" name="Route Belial 74" type="Route" x="48" y="64"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="3"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,64"/></object>
+  <object id="6" name="Route Belial 75" type="Route" x="72" y="64"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="5"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,64"/></object>
+  <object id="8" name="Route Deb 76" type="Route" x="260" y="32"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="7"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -128,0"/></object>
+  <object id="10" name="Route Graig 77" type="Route" x="104" y="0"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="9"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,120"/></object>
+  <object id="12" name="Route Pluck 78" type="Route" x="98" y="48"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="11"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -100,0"/></object>
+  <object id="14" name="Route Pluck 79" type="Route" x="250" y="96"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="13"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -124,0"/></object>
+ </objectgroup>
+</map>

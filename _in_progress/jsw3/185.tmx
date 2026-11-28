@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="9" nextobjectid="51">
+ <properties>
+  <property name="Name" value="The Lift - Third Floor"/>
+  <property name="Up" value="182.tmx"/>
+  <property name="Right" value="033.tmx"/>
+  <property name="Down" value="184.tmx"/>
+  <property name="Left" value="107.tmx"/>
+  <property name="Music" type="int" value="1"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="2049" source="tiles_stairs.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="8193" source="tiles_decoration.tsx" />
+ <tileset firstgid="12289" source="collectibles.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+18,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,18,0,0,0,0,18,0,0,0,0,0,0,18,
+18,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,18,0,0,0,0,18,0,0,0,0,0,0,18,
+18,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,18,0,0,0,0,18,0,0,0,0,0,0,18,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+18,4214,2114,0,0,0,4214,4214,4214,4214,4214,4214,4214,4214,4214,4214,4214,4214,4214,18,4368,0,0,4368,18,4214,4214,4214,4214,4214,4214,4214,
+18,0,0,2114,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,18,0,0,0,0,18,0,0,0,0,0,0,18,
+18,0,0,0,2114,0,0,0,0,0,0,0,0,0,0,0,0,0,0,18,0,0,0,0,18,0,0,0,0,0,0,18,
+18,0,0,0,0,2114,0,0,0,0,0,0,0,0,0,0,0,0,0,18,0,0,0,0,18,0,0,0,0,0,0,18,
+18,0,0,0,0,0,2114,0,0,0,0,4214,4214,4214,4214,0,0,0,4214,18,0,0,0,0,18,0,0,0,0,0,0,18,
+18,0,0,0,0,0,0,2114,0,0,0,0,0,0,0,4214,0,0,0,18,0,0,0,0,18,0,8343,8344,0,0,0,18,
+18,0,0,0,0,0,0,0,2114,0,0,0,0,0,0,0,0,0,0,18,0,0,0,0,18,0,8347,8348,0,0,0,18,
+0,0,0,0,0,0,0,0,0,2114,0,0,0,0,0,0,4214,0,0,18,0,0,0,0,18,0,0,0,0,0,0,18,
+0,0,0,0,0,0,0,0,0,0,2114,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,2114,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+4214,4214,4214,4214,4214,4214,4214,4214,4214,4214,4214,4214,4214,4214,4214,0,0,4214,4214,18,4368,0,0,4368,18,4214,4214,4214,4214,4214,4214,4214
+  </data>
+ </layer>
+ <objectgroup id="2" name="Special">
+  <object id="46" name="Rising Lift 76" x="168" y="120" width="16" height="8"><properties><property name="Action" propertytype="Action" value="Complete"/><property name="EnteredFrom" propertytype="EntryEdge" value="Bottom"/><property name="Name" value="jsw3_rising_R185"/><property name="RearmOnRoomExit" type="bool" value="true"/><property name="SessionType" type="int" propertytype="SessionType" value="1"/><property name="TriggerType" propertytype="TriggerType" value="CollisionWith"/><property name="WholeRoom" type="bool" value="true"/></properties></object>
+ </objectgroup>
+ <objectgroup id="8" name="Special-Switched">
+  <object id="49" gid="4368" x="168" y="48" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_sw_Lift1,jsw3_sw_Lift2"/></properties></object>
+  <object id="50" gid="4368" x="176" y="48" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_sw_Lift1,jsw3_sw_Lift2"/></properties></object>
+ </objectgroup>
+ <objectgroup id="3" name="Collectables">
+  <object id="1" gid="12293" x="144" y="64" width="8" height="8" />
+ </objectgroup>
+ <objectgroup id="4" name="Enemies">
+  <object id="2" name="Mebbit 73" type="Guardian" gid="16440" x="104" y="64" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="43" name="Lift 76" type="Guardian" gid="14407" x="168" y="24" width="16" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Lift1,jsw3_sw_Lift2"/><property name="SwitchOpen" value="jsw3_rising_R185"/></properties></object>
+  <object id="44" name="Lift 76 parked" type="Guardian" gid="14407" x="168" y="128" width="16" height="8"><properties><property name="SwitchOpen" value="jsw3_sw_Lift1,jsw3_sw_Lift2"/></properties></object>
+  <object id="45" name="Lift 76 rising" type="Guardian" gid="14407" x="168" y="129" width="16" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Lift1,jsw3_sw_Lift2,jsw3_rising_R185"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="3" name="Route Mebbit 73" type="Route" x="76" y="56"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="2"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 76,0"/></object>
+  <object id="47" name="Route Lift 76" type="Route" x="176" y="0"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="43"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,136"/></object>
+  <object id="48" name="Route Lift 76 rising" type="Route" x="176" y="136"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="45"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,-136"/></object>
+ </objectgroup>
+</map>

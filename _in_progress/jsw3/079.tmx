@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="8" nextobjectid="51">
+ <properties>
+  <property name="Name" value="The Creeping"/>
+  <property name="Up" value=""/>
+  <property name="Right" value="257.tmx"/>
+  <property name="Down" value=""/>
+  <property name="Left" value="221.tmx"/>
+  <property name="Music" type="int" value="4"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="2049" source="tiles_stairs.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="6145" source="tiles_hazard.tsx" />
+ <tileset firstgid="12289" source="collectibles.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,
+88,88,88,88,88,88,88,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,88,
+88,88,88,88,88,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,88,88,0,88,
+88,88,88,88,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,88,88,88,88,88,0,0,88,
+88,88,88,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,88,88,88,88,88,88,88,0,0,0,0,88,
+88,88,88,0,0,0,0,0,0,6224,0,0,0,6224,6224,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+88,88,0,0,0,2093,4157,4157,4157,4157,4157,4157,4157,4157,4157,4157,4157,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,2093,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2093,88,88,
+0,0,0,2093,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2093,6224,88,88,
+88,88,88,0,0,0,0,0,0,0,0,0,2093,4157,4157,4157,4157,4157,4157,0,0,0,0,0,0,0,0,2093,0,88,88,88,
+88,88,88,0,0,0,0,0,0,0,0,2093,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2093,0,0,88,88,88,
+88,88,88,4157,4157,0,0,0,0,0,2093,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2093,0,0,0,88,88,88,
+88,88,88,0,0,0,0,0,0,2093,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2093,0,0,0,0,88,88,88,
+88,88,88,0,0,0,0,0,2093,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,88,88,88,88,
+88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,6224,6224,6224,6224,6224,6224,88,88,88,88,
+88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,88,4405,4405,4405,4405,4405,4405,4405,4405,88,88,88,88
+  </data>
+ </layer>
+ <objectgroup id="3" name="Collectables">
+  <object id="1" gid="12709" x="136" y="16" width="8" height="8" />
+  <object id="2" gid="12709" x="224" y="104" width="8" height="8" />
+  <object id="3" gid="12709" x="240" y="32" width="8" height="8" />
+ </objectgroup>
+ <objectgroup id="4" name="Enemies">
+  <object id="14" name="Aircon 73" type="Guardian" gid="16385" x="24" y="112" width="16" height="8"><properties><property name="Color" type="color" value="#ff00ffff"/></properties></object>
+  <object id="15" name="Balumb 74" type="Guardian" gid="16392" x="178" y="56" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="17" name="Koek 75" type="Guardian" gid="14381" x="120" y="72" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="19" name="Nhardin 89" type="Guardian" gid="22635" x="112" y="24" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/></properties></object>
+  <object id="21" name="Plou 90" type="Guardian" gid="16455" x="144" y="112" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="16" name="Route Balumb 74" type="Route" x="248" y="48"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="15"/><property name="Speed" type="int" propertytype="Speed" value="6"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -112,0"/></object>
+  <object id="18" name="Route Koek 75" type="Route" x="170" y="64"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="17"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -110,0"/></object>
+  <object id="20" name="Route Nhardin 89" type="Route" x="68" y="16"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="19"/><property name="Speed" type="int" propertytype="Speed" value="8"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 136,0"/></object>
+  <object id="22" name="Route Plou 90" type="Route" x="88" y="104"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="21"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 104,0"/></object>
+ </objectgroup>
+</map>

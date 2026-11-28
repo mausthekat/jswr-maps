@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="8" nextobjectid="36">
+ <properties>
+  <property name="Name" value="Moon River"/>
+  <property name="Up" value=""/>
+  <property name="Right" value="212.tmx"/>
+  <property name="Down" value=""/>
+  <property name="Left" value="130.tmx"/>
+  <property name="Music" type="int" value="3"/>
+  <property name="WillySuit" type="int" propertytype="WillySuit" value="1"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="2049" source="tiles_stairs.tsx" />
+ <tileset firstgid="6145" source="tiles_hazard.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,235,235,2124,0,0,0,0,0,0,0,0,0,235,235,2124,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,2124,0,0,0,0,0,0,0,0,0,0,0,2124,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,2124,0,0,0,0,0,0,0,0,0,0,0,2124,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,2124,0,0,0,0,0,0,0,0,0,0,0,2124,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,2124,0,0,0,0,0,0,0,0,0,0,0,2223,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,2223,0,0,0,0,0,0,0,0,0,0,235,2223,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,235,2223,0,0,0,0,0,0,0,0,0,235,235,2223,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,235,235,2223,0,0,0,0,0,0,0,2176,235,235,235,2223,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,2176,235,235,235,2223,0,0,0,0,0,2176,235,235,235,235,235,235,235,235,235,235,235,
+0,0,0,0,0,0,0,0,0,2176,235,235,235,235,235,2223,0,0,0,2176,235,235,235,235,235,235,235,235,235,235,235,235,
+235,235,235,235,6348,6348,235,235,235,235,235,235,235,235,235,235,6348,6348,235,235,235,235,235,235,235,235,235,235,235,235,235,235
+  </data>
+ </layer>
+ <objectgroup id="4" name="Enemies">
+  <object id="1" name="Coctonic 74" type="Guardian" gid="16407" x="40" y="120" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="3" name="Ermitide 75" type="Guardian" gid="22632" x="72" y="32" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/></properties></object>
+  <object id="5" name="Orgar 76" type="Guardian" gid="16450" x="192" y="64" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/></properties></object>
+  <object id="7" name="Roldo 77" type="Guardian" gid="16461" x="100" y="76" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="2" name="Route Coctonic 74" type="Route" x="12" y="112"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="1"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 62,0"/></object>
+  <object id="4" name="Route Ermitide 75" type="Route" x="44" y="24"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="3"/><property name="Speed" type="int" propertytype="Speed" value="6"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 116,0"/></object>
+  <object id="6" name="Route Orgar 76" type="Route" x="200" y="36"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="5"/><property name="Speed" type="int" propertytype="Speed" value="8"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,56"/></object>
+  <object id="8" name="Route Roldo 77" type="Route" x="144" y="104"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="7"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -72,-72"/></object>
+ </objectgroup>
+</map>

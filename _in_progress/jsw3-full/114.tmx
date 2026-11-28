@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="7" nextobjectid="25">
+ <properties>
+  <property name="Name" value="Entrance To Hades?"/>
+  <property name="Up" value="003.tmx"/>
+  <property name="Right" value="173.tmx"/>
+  <property name="Down" value="348.tmx"/>
+  <property name="Left" value="218.tmx"/>
+  <property name="Music" type="int" value="7"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="8193" source="tiles_decoration.tsx" />
+ <tileset firstgid="12289" source="collectibles.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+23,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+23,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+23,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4167,0,0,4167,0,4167,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4167,0,0,4167,0,4167,0,0,0,0,0,0,0,0,0,0,
+0,0,4192,4192,0,0,0,0,0,0,0,0,0,0,0,0,4167,4167,4167,4167,0,4167,0,0,0,0,0,0,0,0,0,0,
+23,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4167,0,0,4167,0,4167,0,0,0,0,0,0,0,0,0,0,
+23,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4167,0,0,4167,0,4167,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,4192,4192,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+23,23,0,0,0,0,0,4167,0,0,0,4167,0,0,4167,0,0,4167,4167,0,0,4167,4167,4167,0,0,4167,0,0,4167,0,0,
+23,23,0,0,0,0,0,4167,4167,0,4167,4167,0,4167,0,4167,0,4167,0,4167,0,0,4167,0,0,4167,0,4167,0,4167,0,0,
+23,23,0,0,0,4192,0,4167,0,4167,0,4167,0,4167,0,4167,0,4167,4167,0,0,0,4167,0,0,4167,0,4167,0,4167,0,0,
+23,23,0,0,0,0,0,4167,0,0,0,4167,0,4167,0,4167,0,4167,0,4167,0,0,4167,0,0,4167,4167,4167,0,4167,0,0,
+23,23,0,0,0,0,0,4167,0,0,0,4167,0,0,4167,0,0,4167,0,4167,0,0,4167,0,0,4167,0,4167,0,4167,4167,4167,
+23,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+23,23,0,0,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23
+  </data>
+ </layer>
+ <objectgroup id="2" name="Special">
+  <object id="1" name="False 114T 73" x="-14" y="10" width="29" height="29"><properties><property name="Action" propertytype="Action" value="Complete"/><property name="Name" value="jsw3_fw_R114_73"/><property name="TriggerType" propertytype="TriggerType" value="CollisionWith"/></properties></object>
+  <object id="2" name="False 114B 74" x="-14" y="42" width="29" height="29"><properties><property name="Action" propertytype="Action" value="Complete"/><property name="Name" value="jsw3_fw_R114_74"/><property name="TriggerType" propertytype="TriggerType" value="CollisionWith"/></properties></object>
+  <object id="3" name="Testament 83" type="Decoration" gid="16484" x="40" y="120" width="16" height="16"></object>
+ </objectgroup>
+ <objectgroup id="6" name="Special-Switched">
+  <object id="17" gid="8509" x="0" y="32" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_fw_R114_73"/></properties></object>
+  <object id="18" gid="8513" x="8" y="32" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_fw_R114_73"/></properties></object>
+  <object id="19" gid="8510" x="0" y="40" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_fw_R114_73"/></properties></object>
+  <object id="20" gid="8514" x="8" y="40" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_fw_R114_73"/></properties></object>
+  <object id="21" gid="8511" x="0" y="64" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_fw_R114_74"/></properties></object>
+  <object id="22" gid="8515" x="8" y="64" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_fw_R114_74"/></properties></object>
+  <object id="23" gid="8512" x="0" y="72" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_fw_R114_74"/></properties></object>
+  <object id="24" gid="8516" x="8" y="72" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_fw_R114_74"/></properties></object>
+ </objectgroup>
+ <objectgroup id="3" name="Collectables">
+  <object id="4" gid="12721" x="128" y="64" width="8" height="8" />
+  <object id="5" gid="12721" x="152" y="64" width="8" height="8" />
+  <object id="6" gid="12721" x="168" y="64" width="8" height="8" />
+ </objectgroup>
+ <objectgroup id="4" name="Enemies-Nightmare">
+  <object id="7" name="Kolputhet 78" type="Guardian" gid="16434" x="176" y="56" width="32" height="40"><properties><property name="Color" type="color" value="#ffffffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="9" name="Kolputhet 79" type="Guardian" gid="16434" x="104" y="112" width="32" height="40"><properties><property name="Color" type="color" value="#ffffffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="11" name="Nhardin 80" type="Guardian" gid="22635" x="148" y="72" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="13" name="Ornstein 81" type="Guardian" gid="2147498033" x="40" y="56" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="15" name="Ornstein 82" type="Guardian" gid="2147498033" x="16" y="96" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes-Nightmare">
+  <object id="8" name="Route Kolputhet 78" type="Route" x="256" y="36"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="7"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -200,0"/></object>
+  <object id="10" name="Route Kolputhet 79" type="Route" x="56" y="92"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="9"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 200,0"/></object>
+  <object id="12" name="Route Nhardin 80" type="Route" x="256" y="64"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="11"/><property name="Speed" type="int" propertytype="Speed" value="8"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -200,0"/></object>
+  <object id="14" name="Route Ornstein 81" type="Route" x="48" y="16"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="13"/><property name="Speed" type="int" propertytype="Speed" value="6"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,64"/></object>
+  <object id="16" name="Route Ornstein 82" type="Route" x="24" y="120"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="15"/><property name="Speed" type="int" propertytype="Speed" value="6"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,-48"/></object>
+ </objectgroup>
+</map>

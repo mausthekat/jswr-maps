@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="9" nextobjectid="52">
+ <properties>
+  <property name="Name" value="Test Tubes"/>
+  <property name="Up" value="177.tmx"/>
+  <property name="Right" value=""/>
+  <property name="Down" value=""/>
+  <property name="Left" value="133.tmx"/>
+  <property name="Music" type="int" value="4"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="8193" source="tiles_decoration.tsx" />
+ <tileset firstgid="12289" source="collectibles.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+351,0,113,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,351,
+351,0,312,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,351,
+351,351,351,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,351,
+351,0,0,0,0,0,0,0,0,0,0,0,0,0,195,219,219,240,0,0,0,0,0,0,0,0,0,0,0,0,0,351,
+351,0,0,0,0,0,0,0,0,0,0,0,0,0,0,340,392,0,0,0,0,0,0,0,0,0,0,0,0,0,0,351,
+351,0,0,0,0,0,0,0,0,0,0,0,0,0,0,340,392,0,0,0,0,0,0,195,219,219,240,0,0,0,0,351,
+351,0,0,0,0,0,0,0,195,219,219,240,0,0,0,340,392,0,0,0,0,0,0,0,340,392,0,0,0,0,113,351,
+0,0,0,0,0,0,0,0,0,340,392,0,0,0,0,340,392,0,0,195,219,219,240,0,340,392,0,0,0,0,312,351,
+0,0,0,0,195,219,219,240,0,340,392,0,0,0,113,340,392,0,0,0,340,119,0,0,340,392,0,0,0,0,351,351,
+351,4281,0,0,0,340,119,0,0,340,392,0,0,0,312,340,392,0,113,0,340,119,0,0,340,392,0,0,0,0,0,351,
+351,0,0,0,0,392,392,392,0,392,392,0,0,392,392,392,392,0,392,0,392,392,392,0,392,392,0,0,0,113,0,351,
+351,113,0,0,0,392,392,392,0,392,392,0,0,392,392,392,392,0,392,0,392,392,392,0,392,392,0,0,0,312,0,351,
+351,312,0,0,0,351,351,351,351,351,351,351,351,351,351,351,351,351,351,351,351,351,351,351,351,351,351,0,0,312,0,351,
+351,312,113,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,312,0,351,
+351,312,312,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,312,0,351,
+351,351,351,351,351,351,351,351,351,351,351,351,351,351,351,351,351,351,351,351,351,351,351,351,351,351,351,351,351,351,351,351
+  </data>
+ </layer>
+ <layer id="8" name="Overlay" width="32" height="16">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8209,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8209,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8209,0,0,0,0,0,0,0,0,8209,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,8209,0,0,0,0,0,8209,0,0,0,0,0,0,0,0,8209,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,8209,0,0,0,0,0,8209,0,0,0,0,0,0,0,0,8209,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,8209,0,0,0,0,0,8209,0,0,0,0,0,0,0,0,8209,0,0,0,0,0,0,
+0,0,0,0,0,8251,8209,8207,0,8251,8209,0,0,8207,8246,8251,8209,0,8246,0,8251,8209,8207,0,8251,8209,0,0,0,0,0,0,
+0,0,0,0,0,8251,8209,8246,0,8251,8209,0,0,8246,8246,8251,8209,0,8246,0,8251,8209,8246,0,8251,8209,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+  </data>
+ </layer>
+ <objectgroup id="3" name="Collectables">
+  <object id="1" gid="12577" x="144" y="72" width="8" height="8" />
+  <object id="2" gid="12577" x="208" y="96" width="8" height="8" />
+  <object id="3" gid="12577" x="88" y="96" width="8" height="8" />
+ </objectgroup>
+ <objectgroup id="4" name="Enemies">
+  <object id="4" name="Koek 76" type="Guardian" gid="14381" x="96" y="56" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/></properties></object>
+  <object id="6" name="Koek 77" type="Guardian" gid="14381" x="216" y="72" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/></properties></object>
+  <object id="8" name="Riboc 78" type="Guardian" gid="16459" x="168" y="40" width="16" height="16"><properties><property name="Color" type="color" value="#ffff00ff"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="10" name="Riboc 79" type="Guardian" gid="16459" x="44" y="48" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="5" name="Route Koek 76" type="Route" x="104" y="80"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="4"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,-76"/></object>
+  <object id="7" name="Route Koek 77" type="Route" x="224" y="12"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="6"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,100"/></object>
+  <object id="9" name="Route Riboc 78" type="Route" x="144" y="32"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="8"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 72,0"/></object>
+  <object id="11" name="Route Riboc 79" type="Route" x="84" y="40"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="10"/><property name="Speed" type="int" propertytype="Speed" value="6"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -76,0"/></object>
+ </objectgroup>
+</map>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="11" nextobjectid="26">
+ <properties>
+  <property name="Name" value="The Bathroom"/>
+  <property name="Up" value=""/>
+  <property name="Right" value="199.tmx"/>
+  <property name="Down" value=""/>
+  <property name="Left" value="185.tmx"/>
+  <property name="Music" type="int" value="1"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="2049" source="tiles_stairs.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="8193" source="tiles_decoration.tsx" />
+ <tileset firstgid="10241" source="tiles_conveyor.tsx" />
+ <tileset firstgid="12289" source="collectibles.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+13,13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,13,
+13,13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,13,
+13,13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,13,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+4288,4288,4288,4288,4288,4288,4288,4288,4288,4288,4288,4288,4288,0,0,0,2078,13,4288,4288,4288,4288,4288,4288,4288,4288,4288,4288,4288,4288,13,13,
+13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2078,0,13,0,0,0,0,0,0,0,0,0,0,0,0,13,13,
+13,0,0,0,0,0,0,0,0,0,0,0,0,0,2078,0,0,13,0,0,0,0,0,0,0,0,0,0,0,0,13,13,
+13,0,0,0,0,0,0,0,0,0,0,0,0,2078,0,0,0,13,0,0,0,0,0,0,0,0,0,0,0,0,13,13,
+13,0,0,0,0,0,0,0,0,0,0,0,2078,0,0,0,0,13,0,0,0,0,0,0,0,0,0,0,0,0,13,13,
+13,0,0,0,0,0,0,0,0,0,0,2078,0,0,0,0,0,13,0,0,0,0,0,0,0,0,0,0,0,0,13,13,
+13,0,0,0,0,0,0,0,0,0,2078,0,0,0,0,0,0,13,0,0,0,0,0,0,0,0,0,0,0,0,13,13,
+13,0,0,0,0,0,0,0,0,2078,0,0,0,0,0,0,0,13,0,0,0,0,0,0,0,0,0,0,0,0,13,13,
+0,0,0,0,0,0,4288,4288,4288,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,13,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10241,10241,10241,10241,0,0,0,0,0,0,13,13,
+4288,4288,4288,4288,4288,4288,4288,4288,4288,4288,4288,4288,4288,4288,4288,4288,4288,4288,4448,4449,4288,4288,4288,4288,4288,4288,4288,4288,4288,4288,13,13
+  </data>
+ </layer>
+ <layer id="8" name="Overlay" width="32" height="16">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8659,8662,0,0,0,0,0,0,0,0,0,0,0,0
+  </data>
+ </layer>
+ <objectgroup id="2" name="Special">
+  <object id="1" name="False 033 14" x="226" y="10" width="29" height="29"><properties><property name="Action" propertytype="Action" value="Complete"/><property name="Name" value="jsw3_fw_R033_14"/><property name="TriggerType" propertytype="TriggerType" value="CollisionWith"/></properties></object>
+ </objectgroup>
+ <objectgroup id="9" name="Special-Switched">
+  <object id="21" gid="8489" x="240" y="32" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_fw_R033_14"/></properties></object>
+  <object id="22" gid="8491" x="248" y="32" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_fw_R033_14"/></properties></object>
+  <object id="23" gid="8490" x="240" y="40" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_fw_R033_14"/></properties></object>
+  <object id="24" gid="8492" x="248" y="40" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_fw_R033_14"/></properties></object>
+ </objectgroup>
+ <objectgroup id="3" name="Collectables">
+  <object id="2" gid="12289" x="184" y="112" width="8" height="8" />
+ </objectgroup>
+ <objectgroup id="10" name="Spawn">
+  <object id="25" template="templates/spawn_player.tx" x="156" y="120"/>
+ </objectgroup>
+ <objectgroup id="4" name="Enemies">
+  <object id="3" name="Toilet 3" type="Guardian" gid="14390" x="224" y="120" width="16" height="16"><properties></properties></object>
+  <object id="4" name="Tomble 72" type="Guardian" gid="14350" x="120" y="40" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="5" name="Route Tomble 72" type="Route" x="234" y="32"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="4"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -238,0"/></object>
+ </objectgroup>
+</map>

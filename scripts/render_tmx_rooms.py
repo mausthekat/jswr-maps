@@ -246,12 +246,15 @@ def render_room_to_image(tmx_path: Path, tileset_suffix: str = "") -> Optional[I
     """
     try:
         tilesets = load_tilesets(tmx_path, tileset_suffix=tileset_suffix)
-        if not tilesets:
-            print(f"  No tilesets loaded for {tmx_path.name}")
-            return None
-
         tile_rows = parse_tmx_tiles(tmx_path)
         bg_color = get_background_color(tmx_path)
+        if not tilesets:
+            # A room with no tiles at all (JSW3's R126 "...Free Fallin'", R379) references no
+            # tileset; it is a real room, drawn as its empty background at the base tile size.
+            if not any(gid for row in tile_rows for gid in row):
+                return Image.new('RGBA', (ROOM_WIDTH * TILE_WIDTH, ROOM_HEIGHT * TILE_HEIGHT), bg_color)
+            print(f"  No tilesets loaded for {tmx_path.name}")
+            return None
 
         # Pick the dominant tile dimensions from the first tile-bearing
         # tileset (in practice all variant tilesets in a single map are

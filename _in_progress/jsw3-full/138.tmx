@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="6" nextobjectid="4">
+ <properties>
+  <property name="Name" value="Goon Ma Wie?"/>
+  <property name="Up" value="127.tmx"/>
+  <property name="Right" value="127.tmx"/>
+  <property name="Down" value=""/>
+  <property name="Left" value="307.tmx"/>
+  <property name="Music" type="int" value="6"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="2049" source="tiles_stairs.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="8193" source="tiles_decoration.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="20481" source="tiles_slope.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9285,9286,9287,9288,9289,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9290,9291,9292,9293,9294,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9295,9296,9297,9298,9299,0,0,0,0,0,0,0,0,
+4249,4249,2154,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9300,9301,9302,9303,9304,0,0,0,0,0,0,0,0,
+0,0,0,2154,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9305,9306,9307,9308,9309,0,0,0,0,0,0,0,0,
+0,0,0,0,2154,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9310,480,481,9311,9312,0,0,0,0,0,0,0,0,
+0,0,0,0,0,2154,0,0,0,0,0,0,0,0,0,0,0,0,0,0,20502,482,483,392,0,0,0,0,0,0,0,0,
+4249,4249,4249,4249,4249,4249,2154,0,0,0,0,0,0,0,0,0,0,0,0,0,9313,9314,9315,392,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,2154,0,0,0,0,0,0,0,0,0,0,0,0,9316,9317,9318,392,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,2154,0,0,0,0,0,0,2062,330,330,330,330,484,9319,9320,392,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,4249,4249,4249,4249,4249,4249,330,330,330,330,330,330,330,330,330,0,0,0,0,0,0,0,0,
+330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,0,0,0,0,0,
+330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,0,0,
+330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330
+  </data>
+ </layer>
+ <objectgroup id="2" name="Special">
+  <object id="1" name="jsw3_balloon_region" x="152" y="0" width="32" height="88"><properties><property name="CellsPerTick" type="int" value="1"/><property name="DestRoom" type="int" value="127"/><property name="DestTile" value="10,3"/><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="DurationTicks" type="int" value="108"/><property name="TicksPerCell" type="int" value="9"/></properties></object>
+  <object id="2" name="jsw3_balloon" x="168" y="80" width="8" height="1"><properties><property name="Action" propertytype="Action" value="ScrollRegion"/><property name="Name" value="jsw3_balloon"/><property name="RearmOnRoomExit" type="bool" value="true"/><property name="SessionType" type="int" propertytype="SessionType" value="1"/><property name="Target" type="object" value="1"/><property name="TriggerType" propertytype="TriggerType" value="CollisionWith"/></properties></object>
+ </objectgroup>
+ <objectgroup id="4" name="Enemies-Nightmare">
+  <object id="3" name="Koog 76" type="Guardian" gid="16436" x="72" y="96" width="48" height="56"><properties><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+ </objectgroup>
+</map>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="10" nextobjectid="32">
+ <properties>
+  <property name="Name" value="Hollow Deck"/>
+  <property name="Up" value="261.tmx"/>
+  <property name="Right" value="254.tmx"/>
+  <property name="Down" value=""/>
+  <property name="Left" value="117.tmx"/>
+  <property name="Music" type="int" value="2"/>
+  <property name="WillySuit" type="int" propertytype="WillySuit" value="1"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="8193" source="tiles_decoration.tsx" />
+ <tileset firstgid="12289" source="collectibles.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="7" name="Background" width="32" height="16">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8291,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+  </data>
+ </layer>
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+179,390,390,390,390,390,390,390,390,390,390,390,390,390,390,0,0,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,
+163,0,0,0,8291,0,0,0,0,0,8291,0,0,0,0,0,4334,0,0,0,0,0,8291,0,0,0,0,0,8291,0,0,0,
+163,0,0,0,8291,0,0,0,0,0,8291,0,0,0,0,0,4334,0,0,0,0,0,8291,0,0,0,0,0,8291,0,0,0,
+163,0,0,0,8291,0,0,0,0,0,8291,0,0,0,0,0,4334,0,0,0,0,0,8291,0,0,0,0,0,8291,0,0,0,
+163,0,0,0,8291,0,0,0,0,0,8291,0,0,0,0,0,4334,0,0,0,0,0,8291,0,0,0,0,0,8291,0,0,0,
+163,0,0,0,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,0,0,0,
+0,0,0,0,8291,0,0,0,0,0,8291,0,0,0,0,0,8291,0,0,0,0,0,8291,0,0,0,0,0,4334,0,0,0,
+0,0,0,0,8291,0,0,0,0,0,8291,0,0,0,0,0,8291,0,0,0,0,0,8291,0,0,0,0,0,4334,0,0,0,
+4203,4203,4203,4203,4334,4203,4203,4203,4203,4203,4334,4203,4203,4203,4203,4203,4334,4203,4203,4203,4203,4203,4334,4203,4203,4203,4203,4203,4334,4203,4203,4203,
+0,0,0,0,8291,0,0,0,0,0,8291,0,0,0,0,0,8291,0,0,0,0,0,8291,0,0,0,0,0,8291,0,0,0,
+0,0,0,0,8291,0,0,0,0,0,8291,0,0,0,0,0,8291,0,0,0,0,0,8291,0,0,0,0,0,8291,0,0,0,
+0,0,0,0,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,4334,0,0,0,
+0,0,0,0,8291,0,0,0,0,0,4334,0,0,0,0,0,8291,0,0,0,0,0,8291,0,0,0,0,0,8291,0,0,0,
+0,0,0,0,8291,0,0,0,0,0,4334,0,0,0,0,0,8291,0,0,0,0,0,8291,0,0,0,0,0,8291,0,0,0,
+0,0,0,0,8291,0,0,0,0,0,4334,0,0,0,0,0,8291,0,0,0,0,0,8291,0,0,0,0,0,8291,0,0,0,
+390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390
+  </data>
+ </layer>
+ <layer id="8" name="Overlay" width="32" height="16">
+  <data encoding="csv">
+0,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,0,0,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258,8258
+  </data>
+ </layer>
+ <objectgroup id="2" name="Special">
+  <object id="1" name="False 149 76" x="106" y="-14" width="29" height="21"><properties><property name="Action" propertytype="Action" value="Complete"/><property name="Name" value="jsw3_fw_R149_76"/><property name="TriggerType" propertytype="TriggerType" value="CollisionWith"/></properties></object>
+ </objectgroup>
+ <objectgroup id="9" name="Special-Switched">
+  <object id="30" gid="8531" x="120" y="8" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_fw_R149_76"/></properties></object>
+  <object id="31" gid="8532" x="128" y="8" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_fw_R149_76"/></properties></object>
+ </objectgroup>
+ <objectgroup id="3" name="Collectables">
+  <object id="2" gid="12541" x="40" y="16" width="8" height="8" />
+  <object id="3" gid="12541" x="216" y="80" width="8" height="8" />
+ </objectgroup>
+ <objectgroup id="4" name="Enemies">
+  <object id="4" name="Surge 77" type="Guardian" gid="16482" x="128" y="104" width="8" height="16"><properties><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="false"/><property name="FreeMove" type="bool" value="true"/><property name="MoveX" type="int" value="0"/><property name="MoveY" type="int" value="-1"/><property name="Speed" type="int" value="16"/><property name="BoundL" type="int" value="-32"/><property name="BoundR" type="int" value="-32"/><property name="BoundT" type="int" value="-16"/><property name="BoundB" type="int" value="132"/><property name="Respawn" type="int" value="20"/></properties></object>
+  <object id="5" name="Surge 78" type="Guardian" gid="16482" x="176" y="0" width="8" height="16"><properties><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="true"/><property name="FreeMove" type="bool" value="true"/><property name="MoveX" type="int" value="0"/><property name="MoveY" type="int" value="1"/><property name="Speed" type="int" value="16"/><property name="BoundL" type="int" value="-32"/><property name="BoundR" type="int" value="-32"/><property name="BoundT" type="int" value="-16"/><property name="BoundB" type="int" value="132"/><property name="Respawn" type="int" value="5"/></properties></object>
+  <object id="6" name="Surge 79" type="Guardian" gid="16482" x="80" y="32" width="8" height="16"><properties><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="true"/><property name="FreeMove" type="bool" value="true"/><property name="MoveX" type="int" value="0"/><property name="MoveY" type="int" value="1"/><property name="Speed" type="int" value="16"/><property name="BoundL" type="int" value="-32"/><property name="BoundR" type="int" value="-32"/><property name="BoundT" type="int" value="-16"/><property name="BoundB" type="int" value="132"/><property name="Respawn" type="int" value="10"/></properties></object>
+  <object id="7" name="Surge 80" type="Guardian" gid="16482" x="224" y="56" width="8" height="16"><properties><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="false"/><property name="FreeMove" type="bool" value="true"/><property name="MoveX" type="int" value="0"/><property name="MoveY" type="int" value="-1"/><property name="Speed" type="int" value="16"/><property name="BoundL" type="int" value="-32"/><property name="BoundR" type="int" value="-32"/><property name="BoundT" type="int" value="-16"/><property name="BoundB" type="int" value="132"/><property name="Respawn" type="int" value="3"/></properties></object>
+  <object id="8" name="Surge 81" type="Guardian" gid="16482" x="32" y="80" width="8" height="16"><properties><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="false"/><property name="FreeMove" type="bool" value="true"/><property name="MoveX" type="int" value="0"/><property name="MoveY" type="int" value="-1"/><property name="Speed" type="int" value="16"/><property name="BoundL" type="int" value="-32"/><property name="BoundR" type="int" value="-32"/><property name="BoundT" type="int" value="-16"/><property name="BoundB" type="int" value="132"/><property name="Respawn" type="int" value="1"/></properties></object>
+ </objectgroup>
+ <objectgroup id="5" name="Enemies-Nightmare">
+  <object id="9" name="Mini 84" type="Guardian" gid="22578" x="152" y="120" width="8" height="8"><properties><property name="Color" type="color" value="#ffff00ff"/><property name="NightmareOn" type="int" value="2"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="10" name="Mini 85" type="Guardian" gid="22578" x="64" y="120" width="8" height="8"><properties><property name="Color" type="color" value="#ffff00ff"/><property name="NightmareOn" type="int" value="2"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="11" name="Mini 86" type="Guardian" gid="22578" x="200" y="64" width="8" height="8"><properties><property name="Color" type="color" value="#ffff00ff"/><property name="NightmareOn" type="int" value="2"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="12" name="Mini 87" type="Guardian" gid="22578" x="96" y="64" width="8" height="8"><properties><property name="Color" type="color" value="#ffff00ff"/><property name="NightmareOn" type="int" value="2"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="13" name="Mini 88" type="Guardian" gid="22578" x="120" y="120" width="8" height="8"><properties><property name="Color" type="color" value="#ffff00ff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="14" name="Mini 89" type="Guardian" gid="22578" x="104" y="120" width="8" height="8"><properties><property name="Color" type="color" value="#ffff00ff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="15" name="Mini 90" type="Guardian" gid="22578" x="88" y="64" width="8" height="8"><properties><property name="Color" type="color" value="#ffff00ff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="16" name="Mini 91" type="Guardian" gid="22578" x="48" y="64" width="8" height="8"><properties><property name="Color" type="color" value="#ffff00ff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="17" name="Mini 92" type="Guardian" gid="22578" x="24" y="64" width="8" height="8"><properties><property name="Color" type="color" value="#ffff00ff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="18" name="Mini 93" type="Guardian" gid="22578" x="232" y="120" width="8" height="8"><properties><property name="Color" type="color" value="#ffff00ff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="19" name="Mini 94" type="Guardian" gid="22578" x="192" y="120" width="8" height="8"><properties><property name="Color" type="color" value="#ffff00ff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="20" name="Mini 95" type="Guardian" gid="22578" x="184" y="120" width="8" height="8"><properties><property name="Color" type="color" value="#ffff00ff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="21" name="Mini 96" type="Guardian" gid="22578" x="40" y="120" width="8" height="8"><properties><property name="Color" type="color" value="#ffff00ff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="22" name="Mini 97" type="Guardian" gid="22578" x="144" y="64" width="8" height="8"><properties><property name="Color" type="color" value="#ffff00ff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="23" name="Mini 98" type="Guardian" gid="22578" x="160" y="64" width="8" height="8"><properties><property name="Color" type="color" value="#ffff00ff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="24" name="Tycho 99" type="Guardian" gid="16492" x="128" y="40" width="8" height="8"><properties><property name="Color" type="color" value="#ffff0000"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="26" name="Tycho 100" type="Guardian" gid="16492" x="80" y="104" width="8" height="8"><properties><property name="Color" type="color" value="#ffff0000"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="28" name="Tycho 101" type="Guardian" gid="16492" x="176" y="72" width="8" height="8"><properties><property name="Color" type="color" value="#ffff0000"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="6" name="Routes-Nightmare">
+  <object id="25" name="Route Tycho 99" type="Route" x="-16" y="36"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="24"/><property name="Speed" type="int" propertytype="Speed" value="8"/><property name="Traversal" type="int" propertytype="Traversal" value="1"/><property name="ResetDelay" type="int" value="5"/></properties><polyline points="0,0 288,0"/></object>
+  <object id="27" name="Route Tycho 100" type="Route" x="-16" y="100"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="26"/><property name="Speed" type="int" propertytype="Speed" value="8"/><property name="Traversal" type="int" propertytype="Traversal" value="1"/><property name="ResetDelay" type="int" value="5"/></properties><polyline points="0,0 288,0"/></object>
+  <object id="29" name="Route Tycho 101" type="Route" x="-16" y="68"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="28"/><property name="Speed" type="int" propertytype="Speed" value="8"/><property name="Traversal" type="int" propertytype="Traversal" value="1"/><property name="ResetDelay" type="int" value="5"/></properties><polyline points="0,0 288,0"/></object>
+ </objectgroup>
+</map>

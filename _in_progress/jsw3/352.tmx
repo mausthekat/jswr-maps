@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="8" nextobjectid="53">
+ <properties>
+  <property name="Name" value="Waste Disposal"/>
+  <property name="Up" value="159.tmx"/>
+  <property name="Right" value="378.tmx"/>
+  <property name="Down" value="243.tmx"/>
+  <property name="Left" value="318.tmx"/>
+  <property name="Music" type="int" value="1"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="2049" source="tiles_stairs.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="20481" source="tiles_slope.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+0,0,0,0,0,199,199,199,199,199,199,199,199,20489,0,0,0,199,199,199,199,199,199,199,199,199,199,0,0,0,0,0,
+0,0,0,0,0,199,199,199,199,199,199,199,199,0,0,0,0,199,199,199,199,199,199,199,199,199,199,0,0,0,0,0,
+199,199,199,199,199,199,199,199,199,199,199,199,20489,0,0,0,2194,199,199,199,199,199,199,199,199,199,199,199,199,199,199,199,
+0,0,0,0,0,20499,199,199,199,199,199,199,0,0,0,4273,4273,199,199,199,199,199,199,20489,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,20499,199,199,199,199,199,0,0,0,0,0,199,199,199,199,199,20489,0,0,0,0,0,0,0,0,0,
+199,199,199,2244,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2194,199,199,199,199,199,199,
+199,199,199,199,2244,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2194,199,199,199,199,199,199,199,
+199,199,199,199,199,199,199,199,199,199,199,199,0,0,4273,0,0,199,199,199,199,199,199,199,199,199,199,199,199,199,199,199,
+199,199,199,199,199,199,199,199,199,199,199,199,0,0,0,0,0,199,199,199,199,199,199,199,199,199,199,199,199,199,199,199,
+199,199,199,199,199,199,199,199,199,199,199,199,0,0,0,0,0,20499,199,199,199,199,199,199,199,199,199,199,199,199,199,199,
+199,199,199,199,199,199,199,199,199,199,199,199,0,0,0,0,0,0,0,0,0,0,20499,199,199,199,199,199,199,199,199,199,
+199,199,199,199,199,199,199,199,199,199,199,199,0,0,4273,2244,0,0,0,0,0,0,0,199,199,199,199,199,199,199,199,199,
+199,199,199,199,199,199,199,199,199,199,199,199,0,0,0,199,199,199,199,199,199,0,0,199,199,199,199,199,199,199,199,199,
+199,199,199,199,199,199,199,199,199,199,199,199,0,0,0,0,0,0,0,0,0,0,0,0,0,199,199,199,199,199,199,199,
+199,199,199,199,199,199,199,199,199,199,199,199,0,0,0,0,0,0,0,0,0,0,0,0,0,199,199,199,199,199,199,199,
+199,199,199,199,199,199,199,199,199,199,199,199,2244,0,0,199,199,199,199,199,199,199,199,199,199,199,199,199,199,199,199,199
+  </data>
+ </layer>
+ <objectgroup id="4" name="Enemies">
+  <object id="1" name="Glonus 3" type="Guardian" gid="16421" x="96" y="56" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/></properties></object>
+  <object id="3" name="Penfold 4" type="Guardian" gid="16453" x="136" y="120" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/></properties></object>
+  <object id="5" name="Sherbel 5" type="Guardian" gid="16465" x="155" y="56" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="2" name="Route Glonus 3" type="Route" x="104" y="24"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="1"/><property name="Speed" type="int" propertytype="Speed" value="8"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,96"/></object>
+  <object id="4" name="Route Penfold 4" type="Route" x="120" y="112"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="3"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 80,0"/></object>
+  <object id="6" name="Route Sherbel 5" type="Route" x="186" y="48"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="5"/><property name="Speed" type="int" propertytype="Speed" value="6"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -136,0"/></object>
+ </objectgroup>
+</map>

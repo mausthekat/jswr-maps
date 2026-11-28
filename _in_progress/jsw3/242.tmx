@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="9" nextobjectid="38">
+ <properties>
+  <property name="Name" value="Plinth"/>
+  <property name="Up" value="065.tmx"/>
+  <property name="Right" value="341.tmx"/>
+  <property name="Down" value="040.tmx"/>
+  <property name="Left" value="219.tmx"/>
+  <property name="Music" type="int" value="3"/>
+  <property name="WillySuit" type="int" propertytype="WillySuit" value="1"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="2049" source="tiles_stairs.tsx" />
+ <tileset firstgid="8193" source="tiles_decoration.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+327,327,327,327,327,0,0,0,0,0,0,0,0,0,0,0,0,2122,0,0,0,0,0,0,0,0,0,327,327,327,327,327,
+327,327,327,327,327,0,0,0,0,0,0,0,0,0,0,0,0,0,2122,0,0,0,0,0,0,0,0,327,327,327,327,327,
+327,327,327,327,327,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2122,0,0,0,0,0,0,0,0,0,0,0,0,
+327,327,327,327,327,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2122,0,0,0,0,0,0,0,0,0,0,0,
+327,327,327,327,327,0,0,0,0,0,0,0,0,0,8396,8397,8398,8399,0,0,0,2122,0,0,0,0,0,0,0,0,0,0,
+327,327,327,327,327,0,0,0,0,0,0,0,0,0,8400,8401,8402,8403,0,0,0,0,2122,0,0,0,0,0,0,0,0,0,
+327,327,327,327,327,0,0,0,0,0,0,0,0,0,8404,8405,8406,8407,0,0,0,0,0,2122,0,0,0,0,0,0,0,0,
+327,327,327,327,327,0,0,0,0,0,0,0,0,0,8408,8409,8410,8411,0,0,0,0,0,0,327,327,327,327,0,0,327,327,
+327,327,327,327,327,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,327,327,
+327,327,327,327,327,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,327,327,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,327,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,327,327,327,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,2205,327,327,327,327,327,0,0,0,0,327,327,327,327,327,2250,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,2205,327,327,327,327,327,327,0,0,0,0,327,327,327,327,327,327,2250,0,0,0,0,0,0,0,
+327,327,327,327,327,327,327,327,327,327,327,327,327,327,327,0,0,327,327,327,327,327,327,327,327,327,327,327,327,327,327,327
+  </data>
+ </layer>
+ <objectgroup id="8" name="Special-Switched">
+  <object id="22" gid="36" x="80" y="96" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Plinth"/></properties></object>
+  <object id="23" gid="64" x="88" y="96" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Plinth"/></properties></object>
+  <object id="24" gid="64" x="96" y="96" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Plinth"/></properties></object>
+  <object id="25" gid="36" x="104" y="96" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_sw_Plinth"/></properties></object>
+  <object id="26" gid="64" x="112" y="96" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_sw_Plinth"/></properties></object>
+  <object id="27" gid="64" x="120" y="96" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_sw_Plinth"/></properties></object>
+  <object id="28" gid="64" x="128" y="96" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_sw_Plinth"/></properties></object>
+  <object id="29" gid="64" x="136" y="96" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_sw_Plinth"/></properties></object>
+  <object id="30" gid="85" x="144" y="96" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_sw_Plinth"/></properties></object>
+  <object id="31" gid="64" x="152" y="96" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Plinth"/></properties></object>
+  <object id="32" gid="64" x="160" y="96" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Plinth"/></properties></object>
+  <object id="33" gid="85" x="168" y="96" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Plinth"/></properties></object>
+  <object id="34" gid="5" x="80" y="104" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Plinth"/></properties></object>
+  <object id="35" gid="5" x="104" y="104" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_sw_Plinth"/></properties></object>
+  <object id="36" gid="5" x="144" y="104" width="8" height="8"><properties><property name="SwitchOpen" value="jsw3_sw_Plinth"/></properties></object>
+  <object id="37" gid="5" x="168" y="104" width="8" height="8"><properties><property name="SwitchShow" value="jsw3_sw_Plinth"/></properties></object>
+ </objectgroup>
+ <objectgroup id="4" name="Enemies">
+  <object id="1" name="Cedric 74" type="Guardian" gid="16404" x="56" y="80" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/></properties></object>
+  <object id="3" name="Cribben 75" type="Guardian" gid="14341" x="192" y="96" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/></properties></object>
+  <object id="5" name="Ermitide 76" type="Guardian" gid="22632" x="96" y="88" width="16" height="16"><properties><property name="Color" type="color" value="#ffff00ff"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="2" name="Route Cedric 74" type="Route" x="64" y="104"><properties><property name="Direction" type="int" propertytype="Direction" value="0"/><property name="Guardian" type="object" value="1"/><property name="Speed" type="int" propertytype="Speed" value="6"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,-64"/></object>
+  <object id="4" name="Route Cribben 75" type="Route" x="200" y="64"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="3"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,48"/></object>
+  <object id="6" name="Route Ermitide 76" type="Route" x="184" y="80"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="5"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -108,0"/></object>
+ </objectgroup>
+</map>

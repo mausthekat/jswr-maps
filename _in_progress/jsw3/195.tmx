@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="6" nextobjectid="48">
+ <properties>
+  <property name="Name" value="Manager's Office"/>
+  <property name="Up" value="265.tmx"/>
+  <property name="Right" value="119.tmx"/>
+  <property name="Down" value=""/>
+  <property name="Left" value=""/>
+  <property name="Music" type="int" value="5"/>
+  <property name="Flags" propertytype="RoomFlags" value="REVERSE_GRAVITY"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="2049" source="tiles_stairs.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="6145" source="tiles_hazard.tsx" />
+ <tileset firstgid="8193" source="tiles_decoration.tsx" />
+ <tileset firstgid="12289" source="collectibles.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+173,173,4179,4179,0,0,0,0,4179,4179,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,173,173,
+173,173,0,0,0,0,0,0,0,0,0,0,0,0,4179,4179,173,173,173,173,173,173,173,173,173,173,173,173,173,173,173,173,
+173,173,0,0,0,0,0,0,0,0,0,0,0,2125,0,0,173,173,173,173,173,173,173,173,173,173,173,173,173,173,173,173,
+173,173,0,0,0,0,0,0,0,0,0,0,2125,0,0,0,173,173,0,0,91,91,0,91,91,0,0,0,0,0,0,0,
+173,173,0,0,0,0,0,0,0,0,0,2125,0,0,0,0,173,173,0,0,91,0,0,0,0,0,0,0,0,0,0,0,
+173,173,0,0,0,0,0,0,0,0,2125,0,0,0,0,0,173,173,8249,0,0,0,0,0,0,0,0,0,0,0,0,173,
+173,173,0,0,0,0,0,0,0,2125,0,0,0,0,0,0,173,173,8249,0,0,0,0,0,0,0,0,0,0,0,0,173,
+173,173,0,0,0,0,0,0,2125,0,0,0,0,0,0,0,173,173,0,0,0,0,0,0,0,6319,0,0,0,0,0,173,
+173,173,173,173,173,173,173,2125,0,0,0,173,173,173,173,173,173,173,173,173,173,173,173,173,173,173,173,173,173,173,173,173,
+173,173,173,173,173,173,2240,0,0,0,0,173,173,173,173,173,173,173,173,173,173,173,173,173,173,173,173,173,173,173,173,173,
+173,173,0,0,0,0,0,0,0,0,0,0,0,6323,0,0,0,0,6323,0,0,0,6323,6323,0,0,0,6323,0,0,0,0,
+173,173,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+173,173,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+173,173,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+173,2240,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+  </data>
+ </layer>
+ <objectgroup id="2" name="Special">
+  <object id="1" name="Testament 126" type="Decoration" gid="22646" x="24" y="96" width="16" height="16"></object>
+ </objectgroup>
+ <objectgroup id="3" name="Collectables">
+  <object id="2" gid="12473" x="16" y="112" width="8" height="8" />
+  <object id="3" gid="12473" x="120" y="48" width="8" height="8" />
+  <object id="4" gid="12473" x="152" y="40" width="8" height="8" />
+  <object id="5" gid="12473" x="240" y="56" width="8" height="8" />
+ </objectgroup>
+</map>

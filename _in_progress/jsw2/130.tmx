@@ -7,7 +7,7 @@
   <property name="Left" type="file" value="129.tmx"/>
   <property name="Up" type="file" value=""/>
   <property name="Right" type="file" value="129.tmx"/>
-  <property name="Down" type="file" value=""/>
+  <property name="Down" type="file" value="130.tmx"/>
   <property name="Rope" type="bool" value="false"/>
   <property name="SpecialCode" type="int" value="0"/>
  </properties>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="8" nextobjectid="84">
+ <properties>
+  <property name="Name" value="Skylab Landing Bay"/>
+  <property name="Up" value="029.tmx"/>
+  <property name="Right" value="228.tmx"/>
+  <property name="Down" value=""/>
+  <property name="Left" value=""/>
+  <property name="Music" type="int" value="7"/>
+  <property name="WillySuit" type="int" propertytype="WillySuit" value="4"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="6145" source="tiles_hazard.tsx" />
+ <tileset firstgid="10241" source="tiles_conveyor.tsx" />
+ <tileset firstgid="12289" source="collectibles.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+79,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,79,
+79,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,79,
+79,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,79,
+79,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,79,
+399,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,79,
+79,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4139,4159,0,0,0,0,0,0,0,0,0,0,0,0,0,0,79,
+79,0,0,4139,4159,0,0,0,0,0,0,4139,4159,0,0,0,0,0,0,4139,4159,0,0,0,0,0,0,4139,4159,0,0,79,
+79,0,0,0,0,0,0,4139,4159,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4139,4159,0,0,0,0,0,0,79,
+79,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,79,
+79,0,0,0,0,4139,4159,0,0,0,0,0,0,4139,4159,0,0,0,0,0,0,4139,4159,0,0,0,0,0,0,4139,4159,79,
+6344,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,79,
+6346,0,0,0,0,0,0,0,0,4139,4159,0,0,0,0,10286,10286,10286,10286,10286,10286,0,0,0,0,4139,4159,0,0,0,0,79,
+79,4139,4159,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,79,
+79,0,0,0,0,0,0,0,0,0,0,4139,4159,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6344,
+79,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6346,
+79,79,79,79,79,79,79,79,79,79,79,79,79,79,79,79,79,79,79,79,79,79,79,79,79,79,79,79,79,79,79,79
+  </data>
+ </layer>
+ <objectgroup id="2" name="Special">
+  <object id="83" name="Open Lift 75" x="0" y="36" width="8" height="8"><properties><property name="Action" propertytype="Action" value="StartGuardian"/><property name="Name" value="jsw3_gate_R292_75"/><property name="RearmOnRoomExit" type="bool" value="true"/><property name="Target" type="object" value="81"/><property name="TriggerType" propertytype="TriggerType" value="RoomAllCollected"/></properties></object>
+ </objectgroup>
+ <objectgroup id="3" name="Collectables">
+  <object id="1" name="R2921" gid="12849" x="128" y="64" width="8" height="8" />
+  <object id="2" name="R2922" gid="12849" x="216" y="64" width="8" height="8" />
+  <object id="3" name="R2923" gid="12849" x="184" y="24" width="8" height="8" />
+ </objectgroup>
+ <objectgroup id="4" name="Enemies">
+  <object id="6" name="Norlise 80" type="Guardian" gid="14414" x="8" y="16" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/><property name="Speed" type="int" value="4"/><property name="Fall" value="8:80,24:32,40:56,56:40,72:72"/><property name="FallSpeedMin" type="int" value="2"/><property name="FallSpeedMax" type="int" value="6"/><property name="FallSpeedStep" type="int" value="2"/><property name="FallPause" type="int" value="9"/><property name="FallHideMin" type="int" value="5"/><property name="FallHideMax" type="int" value="31"/><property name="FallReappear" type="int" value="-120"/><property name="FallColors" value="#ffffff,#ffff00,#00ffff"/><property name="FallHarmlessLanded" type="bool" value="true"/><property name="FallLandingFrames" type="int" value="8"/></properties></object>
+  <object id="7" name="Norlise 85" type="Guardian" gid="14414" x="88" y="16" width="16" height="16"><properties><property name="Speed" type="int" value="2"/><property name="Fall" value="88:32,104:56,120:24,136:72,152:32"/><property name="FallSpeedMin" type="int" value="2"/><property name="FallSpeedMax" type="int" value="6"/><property name="FallSpeedStep" type="int" value="2"/><property name="FallPause" type="int" value="9"/><property name="FallHideMin" type="int" value="5"/><property name="FallHideMax" type="int" value="31"/><property name="FallReappear" type="int" value="-120"/><property name="FallColors" value="#ffffff,#ffff00,#00ffff"/><property name="FallHarmlessLanded" type="bool" value="true"/><property name="FallLandingFrames" type="int" value="8"/></properties></object>
+  <object id="8" name="Norlise 89" type="Guardian" gid="14414" x="168" y="16" width="16" height="16"><properties><property name="Speed" type="int" value="4"/><property name="Fall" value="168:56,184:40,200:72,216:32,232:56"/><property name="FallSpeedMin" type="int" value="2"/><property name="FallSpeedMax" type="int" value="6"/><property name="FallSpeedStep" type="int" value="2"/><property name="FallPause" type="int" value="9"/><property name="FallHideMin" type="int" value="5"/><property name="FallHideMax" type="int" value="31"/><property name="FallReappear" type="int" value="-120"/><property name="FallColors" value="#ffffff,#ffff00,#00ffff"/><property name="FallHarmlessLanded" type="bool" value="true"/><property name="FallLandingFrames" type="int" value="8"/></properties></object>
+  <object id="81" name="Lift 75" type="Guardian" gid="14407" x="-8" y="40" width="16" height="8"><properties><property name="Flags" propertytype="GuardianFlags" value="START_FROZEN_L"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="82" name="Route Lift 75" type="Route" x="0" y="36"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="81"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="2"/></properties><polyline points="0,0 8,0"/></object>
+ </objectgroup>
+</map>

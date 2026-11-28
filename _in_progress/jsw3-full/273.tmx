@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map class="Room" version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="32" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#000000" nextlayerid="8" nextobjectid="33">
+ <properties>
+  <property name="Name" value="Salient Fishwood"/>
+  <property name="Up" value=""/>
+  <property name="Right" value="167.tmx"/>
+  <property name="Down" value="364.tmx"/>
+  <property name="Left" value="223.tmx"/>
+  <property name="Music" type="int" value="6"/>
+ </properties>
+ <tileset firstgid="1" source="tiles_solid.tsx" />
+ <tileset firstgid="2049" source="tiles_stairs.tsx" />
+ <tileset firstgid="4097" source="tiles_platform.tsx" />
+ <tileset firstgid="8193" source="tiles_decoration.tsx" />
+ <tileset firstgid="12289" source="collectibles.tsx" />
+ <tileset firstgid="14337" source="guardians.tsx" />
+ <tileset firstgid="16385" source="jsw3_guardians.tsx" />
+ <tileset firstgid="22529" source="jsw3_guardians_extra.tsx" />
+ <layer id="1" name="Tiles" width="32" height="16">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,374,374,374,0,0,0,4124,374,374,374,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,4124,374,374,0,0,0,0,0,0,4124,0,0,0,0,0,0,0,0,0,0,0,0,0,
+374,374,374,374,0,0,0,0,0,0,4124,4124,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,374,374,374,374,374,
+4124,0,0,374,374,374,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,374,374,374,374,374,374,0,0,4400,0,
+0,0,4124,374,4124,374,374,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,374,0,4400,0,0,4400,0,0,4400,0,
+0,0,0,4124,4124,4124,374,374,374,0,0,0,0,0,0,0,0,0,0,0,0,0,374,0,4400,0,0,8295,0,0,4400,0,
+0,0,0,0,0,4124,4124,0,374,374,374,374,0,0,0,0,0,0,0,374,374,374,374,0,4400,0,0,8295,0,0,4400,0,
+0,0,0,0,0,0,0,4124,4124,0,0,0,0,0,0,0,374,374,374,374,0,4400,0,0,4400,0,0,4400,0,0,4400,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4124,4124,0,4124,4400,0,0,4400,0,0,4400,0,0,4400,0,
+0,0,0,0,0,0,0,0,0,0,2082,374,374,0,0,0,0,0,4124,4124,0,4400,0,0,4400,0,0,4400,0,0,4400,0,
+0,0,0,0,0,0,0,0,0,2082,0,0,0,0,0,0,0,0,0,0,0,4400,0,0,4400,0,0,4400,0,0,4400,0
+  </data>
+ </layer>
+ <objectgroup id="3" name="Collectables">
+  <object id="1" gid="12653" x="152" y="8" width="8" height="8" />
+ </objectgroup>
+ <objectgroup id="4" name="Enemies">
+  <object id="5" name="Belial 74" type="Guardian" gid="14398" x="176" y="120" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="7" name="Belial 75" type="Guardian" gid="14398" x="200" y="112" width="16" height="16"><properties><property name="Color" type="color" value="#ffffff00"/><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="9" name="Belial 76" type="Guardian" gid="14398" x="224" y="104" width="16" height="16"><properties><property name="Color" type="color" value="#ffff00ff"/><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="11" name="Cetus 77" type="Guardian" gid="16405" x="72" y="24" width="16" height="16"><properties><property name="Color" type="color" value="#ffff00ff"/><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="13" name="Andre 78" type="Guardian" gid="14352" x="112" y="96" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/><property name="NightmareOn" type="int" value="0"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="15" name="Bullet 80" type="Guardian" gid="14408" x="192" y="40" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/><property name="NightmareOn" type="int" value="-1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="5" name="Routes">
+  <object id="6" name="Route Belial 74" type="Route" x="184" y="96"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="5"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,32"/></object>
+  <object id="8" name="Route Belial 75" type="Route" x="208" y="80"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="7"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,48"/></object>
+  <object id="10" name="Route Belial 76" type="Route" x="232" y="64"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="9"/><property name="Speed" type="int" propertytype="Speed" value="6"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,64"/></object>
+  <object id="12" name="Route Cetus 77" type="Route" x="52" y="16"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="11"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 132,0"/></object>
+  <object id="14" name="Route Andre 78" type="Route" x="120" y="24"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="13"/><property name="Speed" type="int" propertytype="Speed" value="8"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,92"/></object>
+  <object id="16" name="Route Bullet 80" type="Route" x="272" y="32"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="15"/><property name="Speed" type="int" propertytype="Speed" value="16"/><property name="Traversal" type="int" propertytype="Traversal" value="1"/><property name="ResetDelay" type="int" value="200"/></properties><polyline points="0,0 -280,0"/></object>
+ </objectgroup>
+ <objectgroup id="6" name="Enemies-Nightmare">
+  <object id="2" name="Sterk 97" type="Guardian" gid="14404" x="224" y="32" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="4" name="Rotel 98" type="Guardian" gid="14349" x="217" y="96" width="16" height="16"><properties><property name="Color" type="color" value="#ffff0000"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="17" name="Mini 81" type="Guardian" gid="22542" x="184" y="64" width="8" height="8"><properties><property name="Color" type="color" value="#ff0000ff"/><property name="NightmareOn" type="int" value="2"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="18" name="Mini 82" type="Guardian" gid="22542" x="56" y="80" width="8" height="8"><properties><property name="Color" type="color" value="#ff0000ff"/><property name="NightmareOn" type="int" value="2"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="19" name="Mini 83" type="Guardian" gid="22542" x="144" y="96" width="8" height="8"><properties><property name="Color" type="color" value="#ff0000ff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="20" name="Mini 84" type="Guardian" gid="22542" x="104" y="40" width="8" height="8"><properties><property name="Color" type="color" value="#ff0000ff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="21" name="Mini 85" type="Guardian" gid="22542" x="216" y="56" width="8" height="8"><properties><property name="Color" type="color" value="#ff0000ff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="22" name="Mini 87" type="Guardian" gid="22542" x="16" y="56" width="8" height="8"><properties><property name="Color" type="color" value="#ff0000ff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+  <object id="23" name="Drex 90" type="Guardian" gid="14379" x="142" y="88" width="16" height="16"><properties><property name="Color" type="color" value="#ffff00ff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="25" name="Drex 91" type="Guardian" gid="14379" x="24" y="48" width="16" height="16"><properties><property name="Color" type="color" value="#ffffffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="27" name="Drex 92" type="Guardian" gid="14379" x="152" y="40" width="16" height="16"><properties><property name="Color" type="color" value="#ff00ffff"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="29" name="Simmons 94" type="Guardian" gid="16478" x="96" y="16" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/><property name="Flags" propertytype="GuardianFlags" value="FIXED_FACING"/></properties></object>
+  <object id="31" name="Sterk 95" type="Guardian" gid="14404" x="104" y="120" width="16" height="16"><properties><property name="Color" type="color" value="#ff00dc00"/><property name="NightmareOn" type="int" value="1"/><property name="EasyOff" type="bool" value="false"/></properties></object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="7" name="Routes-Nightmare">
+  <object id="3" name="Route Sterk 97" type="Route" x="232" y="6"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="2"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,44"/></object>
+  <object id="24" name="Route Drex 90" type="Route" x="176" y="80"><properties><property name="Direction" type="int" propertytype="Direction" value="2"/><property name="Guardian" type="object" value="23"/><property name="Speed" type="int" propertytype="Speed" value="6"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 -100,0"/></object>
+  <object id="26" name="Route Drex 91" type="Route" x="0" y="40"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="25"/><property name="Speed" type="int" propertytype="Speed" value="4"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 84,0"/></object>
+  <object id="28" name="Route Drex 92" type="Route" x="112" y="32"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="27"/><property name="Speed" type="int" propertytype="Speed" value="8"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 104,0"/></object>
+  <object id="30" name="Route Simmons 94" type="Route" x="26" y="8"><properties><property name="Direction" type="int" propertytype="Direction" value="3"/><property name="Guardian" type="object" value="29"/><property name="Speed" type="int" propertytype="Speed" value="10"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 196,0"/></object>
+  <object id="32" name="Route Sterk 95" type="Route" x="112" y="92"><properties><property name="Direction" type="int" propertytype="Direction" value="1"/><property name="Guardian" type="object" value="31"/><property name="Speed" type="int" propertytype="Speed" value="2"/><property name="Traversal" type="int" propertytype="Traversal" value="0"/></properties><polyline points="0,0 0,36"/></object>
+ </objectgroup>
+</map>
